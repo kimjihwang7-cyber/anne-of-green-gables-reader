@@ -1,0 +1,703 @@
+{
+  "chapter": 35,
+  "title_en": "The Winter at Queen’s",
+  "title_ko": "퀸스 학원에서 보낸 겨울",
+  "summary_ko": "새 친구들과의 우정과 길버트를 향한 한층 성숙해진 경쟁심, 그리고 기말시험을 앞둔 봄날의 설렘 속에서 앤은 빛나는 미래를 꿈꾸며 성장해 갑니다.",
+  "paragraphs": [
+    {
+      "en": "Anne’s homesickness gradually faded, mostly thanks to her weekend visits home. While the mild weather lasted, the Avonlea students took the new branch railway to Carmody every Friday night. Diana and several other young people from Avonlea usually waited there to meet them, and they all walked home together in a cheerful group. Walking across the autumn hills in the crisp, golden air while the lights of Avonlea twinkled in the distance felt magical to Anne. Those Friday evening walks were easily the happiest and dearest hours of her whole week.",
+      "ko": "집을 그리워하던 앤의 향수병은 주말마다 집에 다녀오면서 조금씩 사라졌어요. 날씨가 춥지 않고 온화한 동안, 에이번리 학생들은 금요일 밤마다 새로 놓인 지선 기차를 타고 카모디까지 갔죠. 그러면 다이애나와 에이번리 친구들이 역에 마중 나와 기다리고 있었고, 다들 들뜬 무리를 지어 집까지 걸어갔어요. 선선한 황금빛 공기 속에서 가을 언덕을 가로질러 걷다 보면, 저 멀리 에이번리의 따뜻한 집 불빛들이 반짝였죠. 앤에게 그 금요일 저녁의 나들이는 일주일 통틀어 가장 행복하고 소중한 시간이었어요.",
+      "vocab": [
+        {
+          "lemma": "homesickness",
+          "level": "고1핵심",
+          "meaning": "향수병, 고향을 그리워하는 마음",
+          "pos": "명사",
+          "tip": "home(집) + sick(아픈) + -ness(명사형)가 합쳐진 단어예요.",
+          "word": "homesickness"
+        },
+        {
+          "lemma": "gradually",
+          "level": "수능빈출",
+          "meaning": "점차, 서서히",
+          "pos": "부사",
+          "tip": "step-by-step처럼 단계적으로 조금씩 변할 때 쓰는 수능 단골 부사예요.",
+          "word": "gradually"
+        },
+        {
+          "lemma": "cheerful",
+          "level": "중학필수",
+          "meaning": "명랑한, 쾌활한",
+          "pos": "형용사",
+          "tip": "cheer(응원, 기운) + -ful(가득한)로 밝고 들뜬 분위기를 나타내요.",
+          "word": "cheerful"
+        },
+        {
+          "lemma": "in the distance",
+          "level": "고1핵심",
+          "meaning": "멀리서, 저편에",
+          "pos": "전치사구",
+          "tip": "at a distance는 '약간 떨어져서', in the distance는 '저 멀리'라는 뉘앙스로 구분해요.",
+          "word": "in the distance"
+        }
+      ]
+    },
+    {
+      "en": "Gilbert Blythe almost always walked with Ruby Gillis and carried her school bag for her. Ruby was a very pretty young lady who now considered herself completely grown up. In town, she wore her skirts as long as her mother allowed and pinned her hair up like an adult, though she had to let it down at home. She had large, bright-blue eyes, clear glowing skin, and a lively, attractive appearance. She laughed often, had an easygoing personality, and openly enjoyed the pleasant things in life.",
+      "ko": "길버트 블라이스는 거의 언제나 루비 길리스와 나란히 걸으며 가방을 들어주곤 했어요. 루비는 꽤 예쁜 아가씨였고, 이제는 자기가 완전히 다 컸다고 생각했죠. 엄마가 허락하는 선에서 치마를 최대한 길게 입고, 읍내에 있을 땐 어른처럼 머리를 틀어 올렸어요. 물론 집에 돌아갈 때는 다시 풀어야 했지만요. 크고 맑은 파란 눈과 화사한 피부, 생기 있고 눈에 띄는 외모를 가진 루비는 잘 웃고 성격도 서글서글해서, 인생의 즐거운 일들을 솔직하게 만끽하는 아이였어요.",
+      "vocab": [
+        {
+          "lemma": "consider",
+          "level": "고1핵심",
+          "meaning": "~라고 여기다, 생각하다",
+          "pos": "동사",
+          "tip": "'consider + 목적어 + 목적격보어' 구조로 '~을 …라고 여기다'처럼 자주 쓰여요.",
+          "word": "considered"
+        },
+        {
+          "lemma": "allow",
+          "level": "중학필수",
+          "meaning": "허락하다, 허용하다",
+          "pos": "동사",
+          "tip": "allow + 목적어 + to부정사 구문으로 독해에 정말 자주 나와요.",
+          "word": "allowed"
+        },
+        {
+          "lemma": "appearance",
+          "level": "고1핵심",
+          "meaning": "외모, 겉모습",
+          "pos": "명사",
+          "tip": "appear(나타나다, 보이다)의 명사형으로 '겉으로 보이는 모습'과 '출현' 두 뜻을 꼭 챙기세요.",
+          "word": "appearance"
+        },
+        {
+          "lemma": "personality",
+          "level": "고1핵심",
+          "meaning": "성격, 인품",
+          "pos": "명사",
+          "tip": "appearance(외모)와 짝으로 자주 비교되는 핵심 어휘예요.",
+          "word": "personality"
+        }
+      ]
+    },
+    {
+      "en": "“Still, I wouldn’t think she’s the type of girl Gilbert would like,” Jane whispered to Anne. Anne agreed privately, though she would never have admitted it—not even for the Avery scholarship. She couldn’t help imagining how nice it would be to have a friend like Gilbert to joke with, chat with, and share ideas about books, studies, and big dreams. She knew Gilbert had real ambitions, and Ruby Gillis didn’t seem like someone who could have meaningful talks about them.",
+      "ko": "“근데 내 생각엔 루비가 길버트가 좋아할 만한 타입은 아닌 것 같아.” 제인이 앤에게 속삭였어요. 앤도 속으론 똑같이 생각했지만, 에이버리 장학금을 준다고 해도 그 말을 입 밖으로 내지는 않았을 거예요. 그래도 길버트 같은 친구가 있으면 얼마나 좋을까 하는 생각은 자꾸 들었죠. 농담도 주고받고, 책이나 공부, 장래의 큰 꿈에 대해 이야기를 나눌 수 있을 테니까요. 앤이 알기로 길버트는 야망이 있는 아이였고, 루비 길리스는 그런 진지한 대화를 나눌 만한 사람처럼 보이지 않았거든요.",
+      "vocab": [
+        {
+          "lemma": "whisper",
+          "level": "중학필수",
+          "meaning": "속삭이다",
+          "pos": "동사",
+          "tip": "h가 묵음이라 [위스퍼]로 발음하는 점만 주의하면 쉬워요.",
+          "word": "whispered"
+        },
+        {
+          "lemma": "admit",
+          "level": "수능빈출",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "'입장을 허락하다'라는 뜻도 있어서 문맥에 따라 두 뜻을 구분해야 해요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "ambition",
+          "level": "수능빈출",
+          "meaning": "야망, 포부, 큰 꿈",
+          "pos": "명사",
+          "tip": "형용사형 ambitious(야심 찬)도 함께 알아두면 좋아요.",
+          "word": "ambitions"
+        },
+        {
+          "lemma": "meaningful",
+          "level": "고1핵심",
+          "meaning": "의미 있는, 뜻깊은",
+          "pos": "형용사",
+          "tip": "반대말은 meaningless(의미 없는)예요.",
+          "word": "meaningful"
+        }
+      ]
+    },
+    {
+      "en": "There was nothing foolish or romantic in Anne’s thoughts about Gilbert. Whenever she thought about boys at all, she simply saw them as potential good friends. If she and Gilbert had been close, she wouldn’t have cared how many other friends he had or who he walked with. Anne had a natural gift for friendship and already had plenty of girlfriends. Still, she felt that having a boy as a friend might broaden her view of the world and give her fresh perspectives. Anne couldn’t have explained that feeling so clearly in words, of course. Yet she imagined that if Gilbert ever walked home with her from the train across the crisp fields and quiet fern-lined paths, they would have lively, fascinating talks about the new world opening up before them. Gilbert was a smart young guy with original ideas and a strong determination to make the most of life. Meanwhile, Ruby Gillis told Jane Andrews that she didn’t understand half of what Gilbert said. She complained that he talked just like Anne Shirley in one of her serious moods, and she saw no fun in worrying about books when you didn’t have to. Frank Stockley had way more energy and charm, Ruby added, yet he wasn’t nearly as handsome as Gilbert, so she really couldn’t decide which boy she liked better!",
+      "ko": "길버트에 대한 앤의 생각에는 유치한 연애 감정 같은 건 조금도 없었어요. 앤은 남자아이들을 떠올릴 때면 그저 좋은 동료나 친구가 될 수 있는 존재로만 여겼죠. 만약 길버트와 친구 사이였더라도, 그가 다른 친구를 몇 명이나 사귀든 누구랑 걸어가든 신경 쓰지 않았을 거예요. 우정을 쌓는 데 천부적인 재능이 있던 앤에겐 이미 여자 친구들이 넘쳐났지만, 남자 친구와의 우정도 세상을 바라보는 시야를 넓히고 새로운 관점을 주는 좋은 경험일 거라는 막연한 생각이 있었어요. 물론 앤이 자기 마음을 그렇게 또렷한 말로 정리해서 설명할 수는 없었지만요. 그래도 기차역에서 집까지 상쾌한 들판과 고사리 우거진 오솔길을 따라 길버트와 함께 걸었다면, 눈앞에 펼쳐진 새로운 세상과 각자의 희망, 꿈에 대해 유쾌하고 흥미진진한 대화를 참 많이 나눴을 거라고 상상하곤 했어요. 길버트는 자기만의 생각이 뚜렷하고, 인생에서 최고의 것을 얻고 또 최고의 것을 쏟아붓겠다는 단단한 의지를 가진 영리한 소년이었거든요. 한편 루비 길리스는 제인 앤드루스에게 길버트 블라이스가 하는 말의 절반도 못 알아듣겠다고 털어놓았어요. 길버트는 꼭 앤 셜리가 진지병에 걸렸을 때처럼 말하는데, 자기는 굳이 안 그래도 될 때 책 같은 걸로 머리 싸매는 게 하나도 재미없다고 했죠. 게다가 프랭크 스토클리가 훨씬 더 박력 있고 센스 있긴 한데, 외모는 길버트 반도 못 따라와서 대체 누굴 더 좋아하는지 도저히 못 고르겠다고 하더군요!",
+      "vocab": [
+        {
+          "lemma": "potential",
+          "level": "수능빈출",
+          "meaning": "잠재적인, ~가 될 가능성이 있는",
+          "pos": "형용사",
+          "tip": "명사로 '잠재력'이라는 뜻도 매우 자주 쓰이는 수능 최빈출 단어예요.",
+          "word": "potential"
+        },
+        {
+          "lemma": "perspective",
+          "level": "수능빈출",
+          "meaning": "관점, 시각",
+          "pos": "명사",
+          "tip": "viewpoint나 standpoint와 바꿔 쓸 수 있는 고급 어휘예요.",
+          "word": "perspectives"
+        },
+        {
+          "lemma": "fascinating",
+          "level": "고1핵심",
+          "meaning": "매우 흥미로운, 매력적인",
+          "pos": "형용사",
+          "tip": "interesting보다 훨씬 강한 느낌으로 '완전히 빠져들게 만드는' 뉘앙스예요.",
+          "word": "fascinating"
+        },
+        {
+          "lemma": "determination",
+          "level": "수능빈출",
+          "meaning": "결심, 굳은 의지",
+          "pos": "명사",
+          "tip": "determine(결정하다, 결심하다)의 명사형이에요.",
+          "word": "determination"
+        }
+      ]
+    },
+    {
+      "en": "At the Academy, Anne slowly gathered a small circle of thoughtful, imaginative, and ambitious friends just like herself. She soon became very close with the “rose-red” girl, Stella Maynard, and the “dream girl,” Priscilla Grant. To her surprise, pale, gentle-looking Priscilla turned out to be full of playful tricks and fun. Meanwhile, bright, dark-eyed Stella carried a heart full of gentle dreams and fantasies—just as airy and colorful as Anne’s own.",
+      "ko": "학원 생활을 하면서 앤의 곁에는 자기처럼 생각이 깊고 상상력이 풍부하며 꿈이 큰 친구들이 하나둘 모였어요. ‘장밋빛’ 소녀 스텔라 메이나드와 ‘꿈꾸는 소녀’ 프리실라 그랜트와는 금세 아주 친한 사이가 되었죠. 창백하고 얌전해 보이던 프리실라는 알고 보니 유쾌한 장난기로 꽉 찬 아이였고, 반대로 맑고 까만 눈동자를 가진 생기발랄한 스텔라는 마음속에 앤 못지않게 아련하고 다채로운 꿈과 상상을 품고 있었답니다.",
+      "vocab": [
+        {
+          "lemma": "imaginative",
+          "level": "고1핵심",
+          "meaning": "상상력이 풍부한",
+          "pos": "형용사",
+          "tip": "imaginary(상상의, 가상의)와 헷갈리기 쉬우니 뜻을 꼭 구별해 두세요!",
+          "word": "imaginative"
+        },
+        {
+          "lemma": "turn out",
+          "level": "수능빈출",
+          "meaning": "~인 것으로 드러나다, 판명되다",
+          "pos": "숙어",
+          "tip": "'turn out to be ~'는 반전 결과를 말할 때 쓰는 내신·수능 핵심 숙어예요.",
+          "word": "turned out"
+        },
+        {
+          "lemma": "playful",
+          "level": "고1핵심",
+          "meaning": "장난기 많은, 유쾌한",
+          "pos": "형용사",
+          "tip": "play(놀다) + -ful이 붙어 '장난치고 노는 걸 좋아하는' 뜻이 돼요.",
+          "word": "playful"
+        },
+        {
+          "lemma": "fantasy",
+          "level": "고1핵심",
+          "meaning": "공상, 환상, 상상",
+          "pos": "명사",
+          "tip": "복수형으로 바뀔 때 y가 ies로 변해 fantasies가 돼요.",
+          "word": "fantasies"
+        }
+      ]
+    },
+    {
+      "en": "After the Christmas break, the Avonlea students stopped going home on Fridays and focused seriously on their studies. By now, all the Queen’s students had found their natural places, and each class had developed its own clear character. Several facts were widely accepted across the school. Everyone agreed that the race for the gold medal was basically down to three rivals: Gilbert Blythe, Anne Shirley, and Lewis Wilson. The Avery scholarship was much harder to predict, with any one of six students having a real chance to win. As for the bronze medal in math, people considered it practically guaranteed for a chubby, funny country boy with a bumpy forehead and a patched coat.",
+      "ko": "크리스마스 방학이 끝나자 에이번리 학생들은 금요일마다 집에 가는 일을 그만두고 본격적인 공부에 파묻혔어요. 이쯤 되자 퀸스 학원 학생들 모두 각자의 실력에 맞는 자리에 차츰 자리를 잡았고, 반마다 뚜렷한 개성과 분위기가 자리 잡았죠. 학교 안에는 누구나 인정하는 몇 가지 사실이 있었어요. 우선 최고 영예인 금메달 경쟁은 사실상 길버트 블라이스, 앤 셜리, 루이스 윌슨 세 명으로 좁혀졌다는 거였어요. 에이버리 장학금은 조금 더 안갯속이라, 후보 여섯 명 중 누가 타도 이상하지 않은 상황이었죠. 수학 동메달은 이마가 울퉁불퉁하고 기운 코트를 입은, 통통하고 우스꽝스러운 시골 출신 남학생이 이미 따 놓은 당상이나 다름없었답니다.",
+      "vocab": [
+        {
+          "lemma": "focus",
+          "level": "중학필수",
+          "meaning": "집중하다",
+          "pos": "동사",
+          "tip": "전치사 on과 짝을 이루어 'focus on ~' 형태로 자주 쓰여요.",
+          "word": "focused"
+        },
+        {
+          "lemma": "accept",
+          "level": "고1핵심",
+          "meaning": "받아들이다, 인정하다",
+          "pos": "동사",
+          "tip": "여기서는 'be widely accepted(널리 인정되다)'처럼 수동태로 쓰였어요.",
+          "word": "accepted"
+        },
+        {
+          "lemma": "predict",
+          "level": "수능빈출",
+          "meaning": "예측하다, 예언하다",
+          "pos": "동사",
+          "tip": "pre-(미리) + dict(말하다)로 '앞일을 미리 말하다 → 예측하다'예요.",
+          "word": "predict"
+        },
+        {
+          "lemma": "guarantee",
+          "level": "수능빈출",
+          "meaning": "보장된, 확실한",
+          "pos": "형용사",
+          "tip": "동사 guarantee(보장하다)의 과거분사가 형용사처럼 쓰여 '거의 확실한' 뜻이 되었어요.",
+          "word": "guaranteed"
+        }
+      ]
+    },
+    {
+      "en": "Ruby Gillis was voted the prettiest first-year girl at the Academy. In the second-year classes, Stella Maynard took the top prize for beauty, though a small, picky group preferred Anne Shirley. Everyone who knew fashion agreed that Ethel Marr wore the most stylish hairstyles, while plain, steady, hardworking Jane Andrews earned top honors in home economics. Even Josie Pye gained a certain reputation as the sharpest-tongued girl in the entire school. All in all, Miss Stacy’s former students proved they could hold their own in this much bigger world.",
+      "ko": "루비 길리스는 1학년에서 가장 예쁜 여학생으로 뽑혔고, 2학년에서는 스텔라 메이나드가 미모 1등의 영예를 안았어요. 물론 소수지만 안목 까다로운 몇몇은 앤 셜리의 편을 들기도 했죠. 머리 모양이 제일 세련된 건 단연 에텔 마르라는 데 패션 좀 안다는 모두가 동의했고, 수수하지만 성실하고 묵묵히 노력하는 제인 앤드루스는 가정 과목에서 최우수 성적을 거뒀어요. 심지어 조시 파이조차 퀸스 학원에서 가장 독설을 잘 날리는 아가씨로 나름의 유명세를 얻었죠. 이만하면 스테이시 선생님의 옛 제자들이 학원이라는 훨씬 더 넓은 무대에서도 제 몫을 톡톡히 해냈다고 할 만하지 않나요?",
+      "vocab": [
+        {
+          "lemma": "prefer",
+          "level": "중학필수",
+          "meaning": "더 좋아하다, 선호하다",
+          "pos": "동사",
+          "tip": "과거형을 만들 때 단모음+단자음이라 r을 한 번 더 써서 preferred가 돼요.",
+          "word": "preferred"
+        },
+        {
+          "lemma": "hardworking",
+          "level": "고1핵심",
+          "meaning": "부지런한, 열심히 노력하는",
+          "pos": "형용사",
+          "tip": "diligent나 conscientious와 같은 뜻으로 성실한 사람을 묘사할 때 써요.",
+          "word": "hardworking"
+        },
+        {
+          "lemma": "reputation",
+          "level": "수능빈출",
+          "meaning": "평판, 명성",
+          "pos": "명사",
+          "tip": "좋은 평판뿐 아니라 이 문장처럼 '특정한 이미지로 얻은 유명세'에도 써요.",
+          "word": "reputation"
+        },
+        {
+          "lemma": "hold one's own",
+          "level": "수능빈출",
+          "meaning": "제 몫을 하다, 뒤지지 않고 버티다",
+          "pos": "숙어",
+          "tip": "주어에 맞춰 소유격(their/my/his 등)을 바꿔 써야 하는 유용한 숙어예요.",
+          "word": "hold their own"
+        }
+      ]
+    },
+    {
+      "en": "Anne studied hard and steadily. Her rivalry with Gilbert was just as intense as it had been back in Avonlea, even though most classmates didn’t notice it. Somehow, though, all the anger had disappeared from it. Anne no longer wanted to win just to defeat Gilbert. Instead, she wanted the proud satisfaction of earning a fair victory against a worthy opponent. Winning would feel wonderful, of course, but she no longer believed her life would end if she lost.",
+      "ko": "앤은 꾸준히, 그리고 열심히 공부했어요. 길버트와의 라이벌 관계는 에이번리 학교 시절만큼이나 여전히 치열했지만, 반 친구들은 대부분 눈치채지 못했죠. 그런데 이상하게도 그 경쟁에서 예전 같은 앙금이나 미움은 사라져 있었어요. 앤은 이제 길버트를 꺾고 찍어 누르기 위해 이기고 싶은 게 아니었어요. 그보다는 훌륭한 실력을 갖춘 맞수를 상대로 정정당당하게 거둔 승리의 뿌듯함을 맛보고 싶었죠. 이긴다면 참 값진 일이겠지만, 설령 진다고 해서 세상이 끝날 거라고 생각하지는 않게 된 거예요.",
+      "vocab": [
+        {
+          "lemma": "steadily",
+          "level": "고1핵심",
+          "meaning": "꾸준히, 착실히",
+          "pos": "부사",
+          "tip": "steady(꾸준한, 안정된)에서 y를 i로 바꾸고 -ly를 붙인 부사예요.",
+          "word": "steadily"
+        },
+        {
+          "lemma": "intense",
+          "level": "수능빈출",
+          "meaning": "치열한, 강렬한",
+          "pos": "형용사",
+          "tip": "감정, 경쟁, 집중 등이 매우 강하고 팽팽할 때 쓰는 단어예요.",
+          "word": "intense"
+        },
+        {
+          "lemma": "defeat",
+          "level": "고1핵심",
+          "meaning": "이기다, 패배시키다",
+          "pos": "동사",
+          "tip": "명사로 '패배'라는 뜻도 있어서 동사/명사 품사를 문맥에서 잘 구별해야 해요.",
+          "word": "defeat"
+        },
+        {
+          "lemma": "opponent",
+          "level": "수능빈출",
+          "meaning": "상대, 적수, 맞수",
+          "pos": "명사",
+          "tip": "경기나 경쟁에서 마주 보고 겨루는 상대를 가리켜요.",
+          "word": "opponent"
+        }
+      ]
+    },
+    {
+      "en": "Despite all the homework, the students still found time to enjoy themselves. Anne spent much of her free time at Beechwood, usually having Sunday dinner there and going to church with Miss Barry. As Miss Barry herself admitted, she was getting older, yet her dark eyes remained sharp and her witty tongue hadn’t lost any of its bite. Still, she never turned that sharp tongue on Anne, who stayed the picky old lady’s absolute favorite.",
+      "ko": "공부할 게 산더미였지만 학생들은 그래도 즐거운 시간을 보낼 틈을 찾아냈어요. 앤은 남는 시간을 비치우드 저택에서 자주 보냈는데, 일요일 점심을 먹고 배리 할머니와 함께 교회에 가곤 했죠. 배리 할머니는 스스로도 인정했듯 나이가 들긴 했지만, 검은 눈동자는 여전히 초롱초롱했고 재치 넘치는 독설의 기세도 조금도 꺾이지 않았어요. 하지만 그 날카로운 말을 앤에게 겨누는 일은 한 번도 없었죠. 까다로운 할머니의 눈에 앤은 여전히 변함없는 최애 손녀 같은 존재였거든요.",
+      "vocab": [
+        {
+          "lemma": "remain",
+          "level": "중학필수",
+          "meaning": "여전히 ~이다, 계속 ~한 상태로 남다",
+          "pos": "동사",
+          "tip": "'remain + 형용사'는 '~한 상태를 유지하다'라는 뜻으로 아주 자주 쓰여요.",
+          "word": "remained"
+        },
+        {
+          "lemma": "witty",
+          "level": "고1핵심",
+          "meaning": "재치 있는, 기지 넘치는",
+          "pos": "형용사",
+          "tip": "wit(재치) + -y 형태로, 말솜씨가 날카롭고 센스 있을 때 써요.",
+          "word": "witty"
+        },
+        {
+          "lemma": "absolute",
+          "level": "수능빈출",
+          "meaning": "완전한, 절대적인",
+          "pos": "형용사",
+          "tip": "'absolute favorite'처럼 명사를 강조해 '단연 최고의 ~'라고 할 때도 잘 써요.",
+          "word": "absolute"
+        },
+        {
+          "lemma": "favorite",
+          "level": "중학필수",
+          "meaning": "가장 좋아하는 사람/것, 최애",
+          "pos": "명사",
+          "tip": "형용사뿐 아니라 이처럼 명사로도 쓸 수 있어요.",
+          "word": "favorite"
+        }
+      ]
+    },
+    {
+      "en": "“That Anne girl gets better all the time,” Miss Barry said. “Other girls bore me—they are all so endlessly, annoyingly the same. Anne has as many colors as a rainbow, and every single color is the prettiest while it lasts. She may not be quite as funny as she was when she was little, but she effortlessly makes me love her. And I like people who make me love them—it saves me all the effort of trying to love them myself.”",
+      "ko": "“저 앤이라는 애는 날이 갈수록 더 괜찮아진단 말이야.” 배리 할머니가 말했어요. “다른 여자애들은 지겨워서 못 봐주겠어. 다들 어쩜 그리 얄밉도록 똑같고 지루한지 몰라. 근데 앤은 무지개처럼 색깔이 수만 가지고, 그 순간순간마다 그 색이 제일 예쁘단 말이지. 어릴 때만큼 엉뚱하고 웃기진 않을지 몰라도, 절로 예뻐하게 만드는 구석이 있어. 난 이렇게 나를 좋아하게 만드는 사람들이 좋더라. 내가 애써서 억지로 좋아하려고 힘 빼는 수고를 덜어주거든.”",
+      "vocab": [
+        {
+          "lemma": "bore",
+          "level": "중학필수",
+          "meaning": "지루하게 만들다",
+          "pos": "동사",
+          "tip": "사람이 주어가 아니라 사물이나 다른 사람이 나를 지루하게 할 때 'bore me'라고 해요.",
+          "word": "bore"
+        },
+        {
+          "lemma": "endlessly",
+          "level": "고1핵심",
+          "meaning": "끝없이, 한없이",
+          "pos": "부사",
+          "tip": "end(끝) + -less(없는) + -ly(부사)로 분해하면 외우기 쉬워요.",
+          "word": "endlessly"
+        },
+        {
+          "lemma": "effortlessly",
+          "level": "수능빈출",
+          "meaning": "힘들이지 않고, 자연스럽게",
+          "pos": "부사",
+          "tip": "effort(노력) + -less(없는) + -ly가 붙어 '애쓰지 않고도 쉽게'라는 뜻이 돼요.",
+          "word": "effortlessly"
+        },
+        {
+          "lemma": "effort",
+          "level": "중학필수",
+          "meaning": "노력, 수고",
+          "pos": "명사",
+          "tip": "make an effort(노력하다) 표현과 함께 꼭 외워두세요.",
+          "word": "effort"
+        }
+      ]
+    },
+    {
+      "en": "Then, almost before anyone noticed, spring arrived. Back in Avonlea, pink Mayflowers were peeking out across the dry fields where patches of snow still lingered, and a soft mist of green covered the woods and valleys. In Charlottetown, however, stressed Queen’s students thought and talked about nothing except final exams.",
+      "ko": "그러다 누구도 미처 눈치채기도 전에 어느덧 봄이 찾아왔어요. 저 멀리 에이번리에서는 아직 눈 자락이 드문드문 남아 있는 마른 들판 위로 분홍빛 산사나무 꽃들이 수줍게 고개를 내밀었고, 숲과 골짜기마다 연둣빛 안개 같은 새싹이 내려앉았죠. 하지만 샬럿타운의 퀸스 학원에서는 시험 압박에 시달리는 학생들이 온통 기말시험 생각과 시험 얘기뿐이었답니다.",
+      "vocab": [
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아채다, 눈치채다",
+          "pos": "동사",
+          "tip": "명사로는 '공고, 주목'이라는 뜻도 있어요.",
+          "word": "noticed"
+        },
+        {
+          "lemma": "arrive",
+          "level": "중학필수",
+          "meaning": "도착하다, 찾아오다",
+          "pos": "동사",
+          "tip": "장소뿐 아니라 계절이나 시간이 다가올 때도 자연스럽게 써요.",
+          "word": "arrived"
+        },
+        {
+          "lemma": "linger",
+          "level": "수능빈출",
+          "meaning": "남아 있다, 오래 머무르다",
+          "pos": "동사",
+          "tip": "눈, 냄새, 감정 등이 쉽게 사라지지 않고 오래 남아 있을 때 쓰는 고급 동사예요.",
+          "word": "lingered"
+        },
+        {
+          "lemma": "stressed",
+          "level": "고1핵심",
+          "meaning": "스트레스를 받는, 긴장한",
+          "pos": "형용사",
+          "tip": "원문 단어 harassed(시달리는)를 현대적이고 자연스러운 표현으로 바꾼 거예요.",
+          "word": "stressed"
+        }
+      ]
+    },
+    {
+      "en": "“It’s hard to believe the school term is almost over,” said Anne. “Last fall, a whole winter of classes and studying felt so far away in the future. Yet here we are, with exams coming right up next week. Honestly, girls, sometimes I feel like these exams mean everything. But when I look at the big buds opening on those chestnut trees and the soft blue haze at the end of the street, they don’t seem half as important.”",
+      "ko": "“학기가 벌써 다 끝나 간다는 게 믿기지가 않아.” 앤이 말했어요. “작년 가을만 해도 수업 듣고 공부해야 할 긴 겨울이 까마득하게 멀어 보였잖아. 근데 벌써 다음 주면 시험이라니. 얘들아, 솔직히 어떤 때는 이 시험이 내 인생의 전부인 것 같기도 해. 그러다가도 저 밤나무에 통통하게 부풀어 오른 꽃눈들이랑 거리 끝자락에 깔린 푸르스름한 봄 안개를 보고 있으면, 시험 따위가 그리 대수롭지 않게 느껴진다니까.”",
+      "vocab": [
+        {
+          "lemma": "term",
+          "level": "고1핵심",
+          "meaning": "학기, 기간",
+          "pos": "명사",
+          "tip": "'학기, 기간, 용어, 조건' 등 뜻이 다양해서 문맥 파악이 중요한 단어예요.",
+          "word": "term"
+        },
+        {
+          "lemma": "honestly",
+          "level": "고1핵심",
+          "meaning": "솔직히 말하면",
+          "pos": "부사",
+          "tip": "말을 시작할 때 솔직한 속마음을 꺼내며 강조하는 부사예요.",
+          "word": "Honestly"
+        },
+        {
+          "lemma": "bud",
+          "level": "고1핵심",
+          "meaning": "꽃봉오리, 새순",
+          "pos": "명사",
+          "tip": "봄에 나뭇가지 끝에서 싹트는 작은 눈을 뜻해요.",
+          "word": "buds"
+        },
+        {
+          "lemma": "important",
+          "level": "중학필수",
+          "meaning": "중요한",
+          "pos": "형용사",
+          "tip": "'not half as important'는 '그 절반만큼도 중요하지 않다 → 별로 대수롭지 않다'는 뜻이에요.",
+          "word": "important"
+        }
+      ]
+    },
+    {
+      "en": "Jane, Ruby, and Josie, who had stopped by to visit, did not share Anne’s calm view. To them, the upcoming exams were deadly serious—far more important than chestnut buds or spring air. It was easy for Anne, who was already certain to pass, to act like exams didn’t matter much. But when your entire future depended on them—as the girls truly believed theirs did—you couldn’t stay calm and carefree about it.",
+      "ko": "잠깐 놀러 왔던 제인과 루비, 조시는 앤처럼 느긋하게 생각할 수가 없었어요. 그들에게 다가오는 시험은 시시각각 숨통을 조여 오는 중대사였고, 밤나무 새순이나 봄 공기보다 백 배는 더 중요했거든요. 최소한 합격은 떼어 놓은 당상인 앤이야 가끔 시험을 대수롭지 않게 여기는 여유를 부릴 수 있었겠죠. 하지만 자기들 앞날 전체가 이 시험에 달려 있다고 진심으로 믿는 아이들 입장에선, 도저히 그렇게 태평하고 차분한 태도를 가질 수 없었답니다.",
+      "vocab": [
+        {
+          "lemma": "stop by",
+          "level": "고1핵심",
+          "meaning": "잠깐 들르다",
+          "pos": "숙어",
+          "tip": "drop by와 같은 뜻으로 친구 집에 잠시 방문할 때 아주 자주 쓰는 회화 표현이에요.",
+          "word": "stopped by"
+        },
+        {
+          "lemma": "upcoming",
+          "level": "수능빈출",
+          "meaning": "다가오는, 곧 있을",
+          "pos": "형용사",
+          "tip": "시험, 행사, 일정 등의 명사 앞에서 '곧 닥칠'을 뜻할 때 딱 맞는 단어예요.",
+          "word": "upcoming"
+        },
+        {
+          "lemma": "certain",
+          "level": "중학필수",
+          "meaning": "확신하는, 틀림없는",
+          "pos": "형용사",
+          "tip": "'be certain to + 동사원형'은 '틀림없이 ~할 것이다'라는 뜻이에요.",
+          "word": "certain"
+        },
+        {
+          "lemma": "depend on",
+          "level": "중학필수",
+          "meaning": "~에 달려 있다, ~에 의존하다",
+          "pos": "숙어",
+          "tip": "rely on, count on과 함께 짝꿍 전치사 on을 꼭 기억해 두세요.",
+          "word": "depended on"
+        }
+      ]
+    },
+    {
+      "en": "“I’ve lost seven pounds in the past two weeks,” Jane sighed. “It’s useless to tell me not to worry. I can’t help worrying! Actually, worrying helps a little—at least it feels like you’re doing something useful. It would be awful if I failed to earn my teaching license after spending all winter at Queen’s and wasting so much money.”",
+      "ko": "“나 지난 2주 동안 몸무게가 7파운드나 빠졌어.” 제인이 한숨을 푹 쉬었어요. “걱정하지 말라고 해봤자 소용없어. 난 걱정이 될 수밖에 없다고! 사실 걱정이 조금은 도움이 되기도 해. 걱정이라도 하고 있으면 뭔가 쓸모 있는 일을 하고 있는 기분이 들거든. 겨울 내내 퀸스 학원 다니면서 돈도 그렇게 많이 날렸는데, 교원 자격증을 못 따면 정말 끔찍할 거야.”",
+      "vocab": [
+        {
+          "lemma": "sigh",
+          "level": "중학필수",
+          "meaning": "한숨을 쉬다",
+          "pos": "동사",
+          "tip": "gh가 묵음이라 [사이]라고 발음해요.",
+          "word": "sighed"
+        },
+        {
+          "lemma": "useless",
+          "level": "중학필수",
+          "meaning": "소용없는, 쓸모없는",
+          "pos": "형용사",
+          "tip": "뒤에 나오는 useful(유용한)과 완벽한 반의어 짝이에요!",
+          "word": "useless"
+        },
+        {
+          "lemma": "awful",
+          "level": "중학필수",
+          "meaning": "끔찍한, 지독한",
+          "pos": "형용사",
+          "tip": "terrible이나 dreadful 대신 일상에서 자주 쓰는 형용사예요.",
+          "word": "awful"
+        },
+        {
+          "lemma": "license",
+          "level": "고1핵심",
+          "meaning": "자격증, 면허",
+          "pos": "명사",
+          "tip": "driver's license(운전면허증)처럼 공식 자격을 뜻할 때 써요.",
+          "word": "license"
+        }
+      ]
+    },
+    {
+      "en": "“Well, I don’t care,” said Josie Pye. “If I don’t pass this year, I’ll just come back next year. My father can easily afford to pay for me. By the way, Anne, Frank Stockley says Professor Tremaine expects Gilbert Blythe to win the medal and Emily Clay to get the Avery scholarship.”",
+      "ko": "“난 상관없어.” 조시 파이가 말했어요. “올해 떨어지면 내년에 다시 오면 되지 뭐. 우리 아빠는 그 정도 학비쯤은 얼마든지 대주실 수 있거든. 그나저나 앤, 프랭크 스토클리가 그러는데 트레메인 교수님이 길버트 블라이스가 메달을 타고 에밀리 클레이가 에이버리 장학금을 받을 것 같다고 하셨대.”",
+      "vocab": [
+        {
+          "lemma": "afford",
+          "level": "수능빈출",
+          "meaning": "~할 여유가 되다",
+          "pos": "동사",
+          "tip": "주로 can/could와 함께 쓰이며 뒤에 to부정사를 달고 나와요.",
+          "word": "afford"
+        },
+        {
+          "lemma": "by the way",
+          "level": "중학필수",
+          "meaning": "그런데, 그나저나",
+          "pos": "숙어",
+          "tip": "대화 주제를 자연스럽게 다른 쪽으로 바꿀 때 쓰는 연결 표현이에요.",
+          "word": "By the way"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "예상하다, 기대하다",
+          "pos": "동사",
+          "tip": "'expect + 목적어 + to부정사'는 '누군가가 ~할 거라 예상하다'라는 핵심 구문이에요.",
+          "word": "expects"
+        }
+      ]
+    },
+    {
+      "en": "“That news might upset me tomorrow, Josie,” Anne laughed. “Right now, though, as long as I know purple violets are blooming in the valley below Green Gables and tiny ferns are popping up in Lovers’ Lane, I honestly don’t care much whether I win the Avery or not. I’ve done my best, and I’m starting to understand what people mean by the ‘joy of the struggle.’ Next to trying and winning, the best thing is trying and failing. Come on, girls, stop talking about exams! Just look at that pale green sky arching over those houses, and imagine how amazing it must look above the deep purple woods behind Avonlea.”",
+      "ko": "“내일이 되면 그 말 때문에 속이 상할지도 모르겠다, 조시.” 앤이 웃으며 말했어요. “하지만 지금 이 순간만큼은 솔직히 괜찮아. 초록 지붕 집 아래 골짜기에 보랏빛 제비꽃이 피어나고, ‘연인의 오솔길’에 작은 고사리들이 쏙쏙 고개를 내밀고 있다는 걸 떠올리면, 에이버리 장학금을 타든 못 타든 크게 상관없다는 기분이 들거든. 난 최선을 다했고, ‘치열한 노력의 기쁨’이 무슨 뜻인지 이제야 조금 알 것 같아. 도전해서 이기는 것 다음으로 멋진 건, 도전해 보고 지는 거잖아. 얘들아, 시험 얘기는 그만하자! 저 집들 위로 둥글게 펼쳐진 연둣빛 하늘 좀 봐. 에이번리 뒤편의 짙은 보랏빛 숲 위에서는 저 하늘이 얼마나 멋지게 보일지 상상해 보라고.”",
+      "vocab": [
+        {
+          "lemma": "upset",
+          "level": "중학필수",
+          "meaning": "속상하게 하다, 기분을 상하게 하다",
+          "pos": "동사",
+          "tip": "형용사로 '속상한'이라는 뜻도 매우 흔하게 쓰여요.",
+          "word": "upset"
+        },
+        {
+          "lemma": "bloom",
+          "level": "고1핵심",
+          "meaning": "꽃이 피다",
+          "pos": "동사",
+          "tip": "명사로는 '꽃, 개화'라는 뜻이에요.",
+          "word": "blooming"
+        },
+        {
+          "lemma": "struggle",
+          "level": "수능빈출",
+          "meaning": "분투, 치열한 노력, 싸움",
+          "pos": "명사",
+          "tip": "원문의 문어체 단어 strife를 현대적인 수능 빈출 어휘 struggle로 다듬었어요.",
+          "word": "struggle"
+        },
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "'imagine + how + 형용사 + 주어 + 동사' 형태의 간접의문문이 자주 나와요.",
+          "word": "imagine"
+        }
+      ]
+    },
+    {
+      "en": "“What are you going to wear to the graduation ceremony, Jane?” Ruby asked practically.",
+      "ko": "“제인, 넌 졸업식 때 뭐 입을 거야?” 루비가 아주 현실적인 질문을 던졌어요.",
+      "vocab": [
+        {
+          "lemma": "graduation",
+          "level": "중학필수",
+          "meaning": "졸업, 졸업식",
+          "pos": "명사",
+          "tip": "graduate(졸업하다)의 명사형이고, ceremony와 함께 '졸업식'이 돼요.",
+          "word": "graduation"
+        },
+        {
+          "lemma": "practically",
+          "level": "고1핵심",
+          "meaning": "현실적으로, 실용적으로",
+          "pos": "부사",
+          "tip": "앞에서 낭만적인 이야기를 하던 앤과 대비되는 루비의 현실적인 성격을 보여줘요.",
+          "word": "practically"
+        }
+      ]
+    },
+    {
+      "en": "Jane and Josie both answered at the same time, and their chatter quickly drifted to fashion. Meanwhile, Anne leaned her elbows on the windowsill and rested her soft cheek against her folded hands. With eyes full of dreams, she looked past the city roofs and church towers toward the glowing sunset sky. Out of youth’s bright hope, she wove beautiful dreams of her future. Everything ahead belonged to her, packed with exciting possibilities waiting in the years to come—each year like a blooming rose of promise.",
+      "ko": "제인과 조시가 동시에 대답했고, 수다는 금세 옷과 유행 이야기로 흘러갔어요. 하지만 앤은 창틀에 팔꿈치를 괴고, 두 손을 모은 위에 부드러운 뺨을 기댄 채 꿈으로 가득한 눈빛을 빛내고 있었어요. 도시의 지붕과 교회 첨탑 너머 환하게 물든 노을 하늘을 바라보며, 청춘만이 가진 눈부신 희망으로 미래의 아름다운 꿈을 엮어 갔죠. 다가오는 시간 속에 설레는 가능성이 가득 기다리고 있는 저 너머의 세상은 모두 앤의 것이었어요. 한 해 한 해가 희망의 장미꽃처럼 피어날 거라는 약속과 함께요.",
+      "vocab": [
+        {
+          "lemma": "drift",
+          "level": "고1핵심",
+          "meaning": "흘러가다, 떠돌다",
+          "pos": "동사",
+          "tip": "대화 주제가 자연스럽게 다른 데로 흘러갈 때도 drift를 써요.",
+          "word": "drifted"
+        },
+        {
+          "lemma": "glowing",
+          "level": "고1핵심",
+          "meaning": "빛나는, 은은히 타오르는 듯한",
+          "pos": "형용사",
+          "tip": "노을이나 얼굴빛이 따뜻하게 빛날 때 아주 잘 어울리는 단어예요.",
+          "word": "glowing"
+        },
+        {
+          "lemma": "possibility",
+          "level": "수능빈출",
+          "meaning": "가능성",
+          "pos": "명사",
+          "tip": "possible(가능한)의 명사형이에요.",
+          "word": "possibilities"
+        },
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속, 희망(장래성)",
+          "pos": "명사",
+          "tip": "단순한 '약속'뿐만 아니라 '앞날의 밝은 가능성·희망'이라는 뜻도 있어요.",
+          "word": "promise"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "겨울이 지나면서 길버트에 대한 앤의 경쟁심은 어떻게 변했나요?",
+      "options": [
+        "길버트를 이기기 위해 예전보다 더 미워하게 되었다.",
+        "길버트를 훌륭한 맞수로 인정하며 미움 없이 정정당당히 겨루고 싶어졌다.",
+        "공부 경쟁을 포기하고 에이버리 장학금을 양보하기로 했다.",
+        "루비 길리스 때문에 길버트와 아예 말을 섞지 않기로 결심했다."
+      ],
+      "answer": 1,
+      "explanation": "앤은 예전처럼 길버트를 꺾으려는 미움이나 앙금 대신, 훌륭한 맞수를 상대로 정정당당하게 이기는 뿌듯함을 느끼고 싶어졌어요."
+    },
+    {
+      "question": "다음 문장에서 'hold their own'의 뜻으로 가장 알맞은 것은? \"Miss Stacy’s former students proved they could hold their own in this much bigger world.\"",
+      "options": [
+        "혼자서 외롭게 지내다",
+        "다른 사람의 물건을 빼앗다",
+        "밀리지 않고 제 몫을 해내다",
+        "비밀을 끝까지 지켜내다"
+      ],
+      "answer": 2,
+      "explanation": "'hold one's own'은 치열한 경쟁이나 낯선 환경에서도 밀리지 않고 자기 몫을 해내며 버틴다는 뜻의 핵심 숙어예요."
+    },
+    {
+      "question": "다음 중 '다가오는, 곧 있을'이라는 뜻으로 시험이나 행사를 꾸밀 때 자주 쓰는 단어는 무엇인가요?",
+      "options": [
+        "lingered",
+        "upcoming",
+        "useless",
+        "witty"
+      ],
+      "answer": 1,
+      "explanation": "'upcoming'은 시험, 행사, 일정 등의 명사 앞에서 '다가오는, 곧 있을'이라는 뜻을 나타내는 형용사예요."
+    }
+  ]
+}

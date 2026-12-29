@@ -1,0 +1,805 @@
+{
+  "chapter": 7,
+  "title_en": "Anne Says Her Prayers",
+  "title_ko": "앤의 엉뚱하고 사랑스러운 첫 기도",
+  "summary_ko": "기도를 한 번도 해 본 적 없다는 앤이 마릴라 앞에서 편지 끝인사까지 붙여 세상에 하나뿐인 기도를 올린다!",
+  "paragraphs": [
+    {
+      "en": "When Marilla took Anne upstairs to bed that night, she spoke strictly. \"Now, Anne, I noticed last night that you threw your clothes all over the floor when you took them off. That is a very messy habit, and I cannot allow it at all. As soon as you take off any piece of clothing, fold it neatly and place it on the chair. I have no patience for little girls who are not neat.\"",
+      "ko": "그날 밤 마릴라가 앤을 위층 침실로 데려가며 딱딱하게 입을 열었다. \"자, 앤. 어젯밤에 보니까 네가 옷을 벗어서 바닥에 마구 던져 두었더구나. 아주 지저분한 버릇이고, 난 그런 건 절대 용납 못 해. 옷을 벗자마자 단정하게 개서 의자 위에 올려두렴. 난 깔끔하지 못한 여자아이는 질색이거든.\"",
+      "vocab": [
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 눈치채다",
+          "pos": "동사",
+          "tip": "notice + (that)절: '~라는 것을 알아차리다' 패턴으로 자주 나와요.",
+          "word": "noticed"
+        },
+        {
+          "lemma": "allow",
+          "level": "중학필수",
+          "meaning": "허락하다, 허용하다",
+          "pos": "동사",
+          "tip": "allow A to V (A가 ~하도록 허락하다) 구문도 함께 기억해 두세요!",
+          "word": "allow"
+        },
+        {
+          "lemma": "neatly",
+          "level": "고1핵심",
+          "meaning": "단정하게, 깔끔하게",
+          "pos": "부사",
+          "tip": "형용사 neat(단정한) + -ly 형태예요.",
+          "word": "neatly"
+        },
+        {
+          "lemma": "patience",
+          "level": "고1핵심",
+          "meaning": "인내심, 참을성",
+          "pos": "명사",
+          "tip": "형용사는 patient(인내심 있는)이고, '환자'라는 뜻의 명사로도 쓰여요.",
+          "word": "patience"
+        }
+      ]
+    },
+    {
+      "en": "\"My mind was so overwhelmed last night that I did not think about my clothes at all,\" said Anne. \"I will fold them nicely tonight. They always made us do that at the orphanage. Half the time, though, I would forget because I was in such a hurry to get into a quiet bed and imagine things.\"",
+      "ko": "\"어젯밤엔 마음이 너무 복잡해서 옷 생각은 전혀 못 했어요.\" 앤이 말했다. \"오늘 밤엔 예쁘게 잘 개어 둘게요. 고아원에서도 늘 그렇게 시켰거든요. 그래도 절반쯤은 까먹곤 했어요. 조용히 침대에 쏙 들어가서 상상을 펼치고 싶은 마음에 맨날 서둘렀거든요.\"",
+      "vocab": [
+        {
+          "lemma": "overwhelm",
+          "level": "수능빈출",
+          "meaning": "압도하다, 정신없게 만들다",
+          "pos": "동사",
+          "tip": "감정을 느낄 때는 be overwhelmed(압도되다, 넋이 나가다)로 써요.",
+          "word": "overwhelmed"
+        },
+        {
+          "lemma": "orphanage",
+          "level": "고1핵심",
+          "meaning": "고아원",
+          "pos": "명사",
+          "tip": "orphan(고아)에 장소를 뜻하는 -age가 붙은 단어예요.",
+          "word": "orphanage"
+        },
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "명사형은 imagination(상상력)이에요.",
+          "word": "imagine"
+        }
+      ]
+    },
+    {
+      "en": "\"You will have to remember a little better if you stay here,\" Marilla warned. \"There, that looks much better. Say your prayers now and get into bed.\"",
+      "ko": "\"여기서 지내려면 좀 더 잘 기억해야 할 거야.\" 마릴라가 주의를 주었다. \"그래, 이제야 좀 보기 좋구나. 이제 기도하고 침대에 들어가거라.\"",
+      "vocab": [
+        {
+          "lemma": "remember",
+          "level": "중학필수",
+          "meaning": "기억하다",
+          "pos": "동사",
+          "tip": "반대말은 forget(잊다)이에요.",
+          "word": "remember"
+        },
+        {
+          "lemma": "warn",
+          "level": "고1핵심",
+          "meaning": "경고하다, 주의를 주다",
+          "pos": "동사",
+          "tip": "warn A not to V: 'A에게 ~하지 말라고 경고하다'로도 자주 쓰여요.",
+          "word": "warned"
+        },
+        {
+          "lemma": "prayer",
+          "level": "중학필수",
+          "meaning": "기도",
+          "pos": "명사",
+          "tip": "say one's prayers는 '기도를 올리다'라는 자연스러운 표현이에요.",
+          "word": "prayers"
+        }
+      ]
+    },
+    {
+      "en": "\"I never say any prayers,\" Anne announced.",
+      "ko": "\"전 기도 같은 건 한 번도 안 해 봤어요.\" 앤이 당당하게 선언했다.",
+      "vocab": [
+        {
+          "lemma": "prayer",
+          "level": "중학필수",
+          "meaning": "기도",
+          "pos": "명사",
+          "tip": "pray(기도하다)의 명사형이에요.",
+          "word": "prayers"
+        },
+        {
+          "lemma": "announce",
+          "level": "고1핵심",
+          "meaning": "발표하다, 선언하다",
+          "pos": "동사",
+          "tip": "명사형은 announcement(발표, 공고)예요.",
+          "word": "announced"
+        }
+      ]
+    },
+    {
+      "en": "Marilla stared at her in complete shock. \"Why, Anne, what do you mean? Were you never taught to say your prayers? God always wants little girls to pray to Him. Don't you know who God is, Anne?\"",
+      "ko": "마릴라는 깜짝 놀라 앤을 뚫어지게 쳐다보았다. \"아니, 앤, 그게 무슨 소리니? 기도를 하라고 한 번도 배운 적이 없단 말이야? 하나님은 여자아이들이 늘 기도하길 바라신단다. 넌 하나님이 누구신지도 모르니, 앤?\"",
+      "vocab": [
+        {
+          "lemma": "stare",
+          "level": "고1핵심",
+          "meaning": "뚫어지게 쳐다보다, 응시하다",
+          "pos": "동사",
+          "tip": "항상 전치사 at과 짝을 이뤄 stare at(~을 응시하다)으로 쓰여요.",
+          "word": "stared"
+        },
+        {
+          "lemma": "complete",
+          "level": "중학필수",
+          "meaning": "완전한, 철저한",
+          "pos": "형용사",
+          "tip": "동사로는 '완성하다, 끝마치다'라는 뜻도 있어요.",
+          "word": "complete"
+        },
+        {
+          "lemma": "shock",
+          "level": "중학필수",
+          "meaning": "충격",
+          "pos": "명사",
+          "tip": "in shock는 '충격을 받아서, 깜짝 놀라서'라는 뜻이에요.",
+          "word": "shock"
+        },
+        {
+          "lemma": "teach",
+          "level": "중학필수",
+          "meaning": "가르치다",
+          "pos": "동사",
+          "tip": "be taught는 수동태로 '배웠다, 가르침을 받았다'는 뜻이에요.",
+          "word": "taught"
+        }
+      ]
+    },
+    {
+      "en": "\"'God is a spirit, infinite, eternal, and unchangeable in His being, wisdom, power, holiness, justice, goodness, and truth,'\" Anne replied quickly and smoothly.",
+      "ko": "\"'하나님은 영이시며, 그 존재와 지혜와 능력과 거룩하심과 공의와 선하심과 진실하심에 있어서 무한하시고 영원하시며 변치 않으시는 분이시다.'\" 앤이 한 치의 망설임도 없이 술술 대답했다.",
+      "vocab": [
+        {
+          "lemma": "infinite",
+          "level": "고1핵심",
+          "meaning": "무한한, 끝없는",
+          "pos": "형용사",
+          "tip": "in-(부정) + finite(유한한)가 합쳐져 '무한한'이 돼요.",
+          "word": "infinite"
+        },
+        {
+          "lemma": "eternal",
+          "level": "수능빈출",
+          "meaning": "영원한, 변치 않는",
+          "pos": "형용사",
+          "tip": "forever와 비슷한 뜻의 격식 있는 형용사로 수능 지문에 단골로 나와요.",
+          "word": "eternal"
+        },
+        {
+          "lemma": "wisdom",
+          "level": "중학필수",
+          "meaning": "지혜",
+          "pos": "명사",
+          "tip": "형용사 wise(현명한)의 명사형이에요.",
+          "word": "wisdom"
+        },
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "answer와 비슷하지만 대화에서 '말로 응수하다'라는 느낌을 살려 줘요.",
+          "word": "replied"
+        }
+      ]
+    },
+    {
+      "en": "Marilla looked quite relieved. \"So you do know something after all, thank goodness! You are not completely ignorant about God. Where did you learn that?\"",
+      "ko": "마릴라는 그제야 한시름 놓은 표정이 되었다. \"그래도 뭘 좀 알긴 아는구나, 정말 다행이네! 하나님에 대해 완전히 백지상태는 아니었어. 그건 어디서 배웠니?\"",
+      "vocab": [
+        {
+          "lemma": "relieved",
+          "level": "고1핵심",
+          "meaning": "안도한, 한숨 돌린",
+          "pos": "형용사",
+          "tip": "relieve(덜어주다, 안도하게 하다)에서 나온 감정 형용사예요.",
+          "word": "relieved"
+        },
+        {
+          "lemma": "after all",
+          "level": "중학필수",
+          "meaning": "어쨌든, 결국에는",
+          "pos": "숙어",
+          "tip": "문장 끝이나 앞에 붙어 '예상과 달리 결국~'이라는 뉘앙스를 줘요.",
+          "word": "after all"
+        },
+        {
+          "lemma": "ignorant",
+          "level": "수능빈출",
+          "meaning": "무지한, 잘 모르는",
+          "pos": "형용사",
+          "tip": "ignore(무시하다)와 어원이 같아요. be ignorant about ~ (~에 대해 전혀 모르다).",
+          "word": "ignorant"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, I learned it at the orphanage Sunday school. They made us memorize the entire catechism, the book of church questions and answers. I liked it quite a lot because some of the words sound so wonderful. 'Infinite, eternal, and unchangeable'—isn't that grand? Those words roll out just like a big church organ playing. I suppose you cannot really call it poetry, but it certainly sounds like it, doesn't it?\"",
+      "ko": "\"아, 고아원 주일학교에서요. 교회 교리문답서를 통째로 외우게 했거든요. 전 꽤 마음에 들었어요. 어떤 단어들은 정말 멋지게 들리잖아요. '무한하시고 영원하시며 변치 않으시는.' 이거 진짜 웅장하지 않아요? 커다란 파이프 오르간이 울려 퍼지는 것처럼 리듬감이 느껴져요. 시라고 부르긴 어렵겠지만, 어쩐지 시처럼 들리지 않아요?\"",
+      "vocab": [
+        {
+          "lemma": "memorize",
+          "level": "고1핵심",
+          "meaning": "암기하다, 외우다",
+          "pos": "동사",
+          "tip": "memory(기억)에 동사형 어미 -ize가 붙어 '기억 속으로 넣다 = 외우다'가 돼요.",
+          "word": "memorize"
+        },
+        {
+          "lemma": "entire",
+          "level": "고1핵심",
+          "meaning": "전체의, 온전한",
+          "pos": "형용사",
+          "tip": "whole과 뜻이 같으며, 보통 명사 바로 앞에서 강조할 때 써요.",
+          "word": "entire"
+        },
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "~라고 생각하다, 추측하다",
+          "pos": "동사",
+          "tip": "I suppose ~는 '아마 ~일 거예요 / 내 생각엔 ~해요'처럼 부드럽게 말할 때 자주 써요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "poetry",
+          "level": "중학필수",
+          "meaning": "시, 운문",
+          "pos": "명사",
+          "tip": "poem은 개별 '시 한 편', poetry는 '시라는 문학 장르 전체(불가산명사)'를 뜻해요.",
+          "word": "poetry"
+        }
+      ]
+    },
+    {
+      "en": "\"We are not talking about poetry, Anne, we are talking about saying your prayers. Don't you realize it is terribly wrong not to pray every night? I am afraid you are a very bad little girl.\"",
+      "ko": "\"지금 시 이야기를 하는 게 아니잖니, 앤. 기도하는 법을 이야기하는 거라고. 매일 밤 기도를 하지 않는 게 얼마나 잘못된 일인지 모르니? 아무래도 넌 아주 버릇없는 아이 같구나.\"",
+      "vocab": [
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 알다",
+          "pos": "동사",
+          "tip": "몰랐던 사실을 머리로 '아, 그렇구나!' 하고 깨닫는 느낌이에요.",
+          "word": "realize"
+        },
+        {
+          "lemma": "terribly",
+          "level": "중학필수",
+          "meaning": "몹시, 대단히, 지독히",
+          "pos": "부사",
+          "tip": "'무섭게'뿐 아니라 '매우, 몹시'라는 강조 부사로 아주 자주 쓰여요.",
+          "word": "terribly"
+        },
+        {
+          "lemma": "afraid",
+          "level": "중학필수",
+          "meaning": "걱정하는, 유감스럽게 여기는",
+          "pos": "형용사",
+          "tip": "I am afraid ~는 '무섭다'가 아니라 '유감이지만 ~인 것 같다'는 공손한 표현이에요.",
+          "word": "afraid"
+        }
+      ]
+    },
+    {
+      "en": "\"You would find it easier to be bad than good if you had red hair,\" Anne replied in a hurt voice. \"People without red hair have no idea what real trouble is. Mrs. Thomas told me that God made my hair red on purpose, and I have never cared about Him since. Anyway, I was always too tired at night to bother praying. People who have to take care of twins cannot be expected to say their prayers. Now, do you honestly think they can?\"",
+      "ko": "\"아주머니도 빨간 머리를 가져 보시면 착하게 굴기보다 나쁘게 굴기가 훨씬 쉽다는 걸 아실 거예요.\" 앤이 서운한 목소리로 대꾸했다. \"빨간 머리가 아닌 사람들은 진짜 괴로움이 뭔지 몰라요. 토머스 부인이 하나님이 제 머리를 일부러 빨갛게 만드셨다고 했거든요. 그 뒤로 전 하나님한테 마음을 닫았어요. 게다가 어차피 밤에는 너무 피곤해서 기도할 엄두도 안 났는걸요. 쌍둥이를 돌봐야 하는 사람한테 기도까지 하라고 할 순 없잖아요. 솔직히 그럴 수 있다고 생각하세요?\"",
+      "vocab": [
+        {
+          "lemma": "on purpose",
+          "level": "중학필수",
+          "meaning": "일부러, 고의로",
+          "pos": "숙어",
+          "tip": "반대말은 by accident(우연히, 실수로)예요. 꼭 짝으로 외워 두세요!",
+          "word": "on purpose"
+        },
+        {
+          "lemma": "bother",
+          "level": "고1핵심",
+          "meaning": "일부러 ~하다, 애쓰다, 신경 쓰다",
+          "pos": "동사",
+          "tip": "too tired to bother -ing는 '너무 피곤해서 ~할 여력조차 없다'는 뜻이에요.",
+          "word": "bother"
+        },
+        {
+          "lemma": "expect",
+          "level": "고1핵심",
+          "meaning": "기대하다, 당연히 ~하리라 여기다",
+          "pos": "동사",
+          "tip": "be expected to V는 '~하도록 요구받다 / ~할 것으로 기대되다'라는 수동 구문이에요.",
+          "word": "expected"
+        },
+        {
+          "lemma": "honestly",
+          "level": "중학필수",
+          "meaning": "솔직히, 정직하게",
+          "pos": "부사",
+          "tip": "대화에서 '진짜로, 솔직히 말해서'라고 강조할 때 딱 좋아요.",
+          "word": "honestly"
+        }
+      ]
+    },
+    {
+      "en": "Marilla decided that Anne's religious training had to begin immediately. Clearly, there was no time to waste. \"You must say your prayers while you live under my roof, Anne.\"",
+      "ko": "마릴라는 앤의 종교 교육이 당장 시작되어야겠다고 결심했다. 분명히 허비할 시간이 없었다. \"내 지붕 아래에서 사는 동안에는 반드시 기도를 해야 한다, 앤.\"",
+      "vocab": [
+        {
+          "lemma": "religious",
+          "level": "고1핵심",
+          "meaning": "종교적인, 신앙의",
+          "pos": "형용사",
+          "tip": "명사형은 religion(종교)이에요.",
+          "word": "religious"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "부사",
+          "tip": "right away나 at once와 바꿔 쓸 수 있는 중요 부사예요.",
+          "word": "immediately"
+        },
+        {
+          "lemma": "waste",
+          "level": "중학필수",
+          "meaning": "낭비하다, 허비하다",
+          "pos": "동사",
+          "tip": "no time to waste는 '낭비할 시간이 없다(서둘러야 한다)'는 관용 표현이에요.",
+          "word": "waste"
+        }
+      ]
+    },
+    {
+      "en": "\"Why, of course, if you want me to,\" Anne agreed cheerfully. \"I would do anything to please you. However, you will have to tell me what to say just for tonight. After I get into bed, I will make up a really nice prayer to say every night. Now that I think about it, I believe it will be quite interesting.\"",
+      "ko": "\"아, 물론이죠. 아주머니가 원하신다면야.\" 앤이 명랑하게 동의했다. \"아주머니를 기쁘게 해 드리는 일이라면 뭐든지 할 거예요. 하지만 오늘 밤만은 무슨 말을 해야 할지 알려 주셔야 해요. 침대에 들어가고 나면 매일 밤 외울 아주 멋진 기도를 제가 지어낼게요. 가만히 생각해 보니까 꽤 재미있을 것 같네요.\"",
+      "vocab": [
+        {
+          "lemma": "cheerfully",
+          "level": "고1핵심",
+          "meaning": "명랑하게, 흔쾌히",
+          "pos": "부사",
+          "tip": "cheer(응원, 기분) + -ful + -ly로 이루어진 단어예요.",
+          "word": "cheerfully"
+        },
+        {
+          "lemma": "please",
+          "level": "고1핵심",
+          "meaning": "기쁘게 하다, 만족시키다",
+          "pos": "동사",
+          "tip": "'제발'이라는 뜻 말고도 타동사로 '~를 기쁘게 하다'라는 뜻이 수능에 자주 나와요!",
+          "word": "please"
+        },
+        {
+          "lemma": "make up",
+          "level": "중학필수",
+          "meaning": "(이야기 등을) 지어내다, 만들어 내다",
+          "pos": "숙어",
+          "tip": "'화장하다', '화해하다', '구성하다' 등 뜻이 다양해서 문맥으로 구별하는 게 중요해요.",
+          "word": "make up"
+        },
+        {
+          "lemma": "quite",
+          "level": "중학필수",
+          "meaning": "꽤, 상당히",
+          "pos": "부사",
+          "tip": "철자가 비슷한 quiet(조용한)와 헷갈리지 않도록 주의하세요!",
+          "word": "quite"
+        }
+      ]
+    },
+    {
+      "en": "\"You must kneel down,\" Marilla said awkwardly. Anne knelt beside Marilla and looked up seriously.",
+      "ko": "\"무릎을 꿇어야 한단다.\" 마릴라가 어색하게 말했다. 앤은 마릴라 곁에 무릎을 꿇고 진지한 표정으로 올려다보았다.",
+      "vocab": [
+        {
+          "lemma": "kneel",
+          "level": "고1핵심",
+          "meaning": "무릎을 꿇다",
+          "pos": "동사",
+          "tip": "과거형은 knelt로 불규칙 변화하고, 맨 앞 k는 묵음이라 /니을/로 읽어요.",
+          "word": "kneel"
+        },
+        {
+          "lemma": "awkwardly",
+          "level": "고1핵심",
+          "meaning": "어색하게, 민망한 듯이",
+          "pos": "부사",
+          "tip": "형용사 awkward(어색한, 서투른)에서 파생된 부사예요.",
+          "word": "awkwardly"
+        },
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "농담이나 장난이 아니라 진심을 담아 무겁게 대하는 태도를 나타내요.",
+          "word": "seriously"
+        }
+      ]
+    },
+    {
+      "en": "\"Why do people have to kneel down to pray? If I really wanted to pray, I will tell you what I would do. I would go out into a huge field all alone, or deep into the woods. Then I would look up—up, up, up—into that lovely blue sky that seems to have no end. And then I would simply feel a prayer. Well, I am ready. What should I say?\"",
+      "ko": "\"사람들은 왜 꼭 무릎을 꿇고 기도해야 하나요? 제가 진짜로 기도하고 싶을 땐 어떻게 할지 말씀드려 볼까요? 혼자서 아주 넓은 들판이나 깊은 숲속으로 들어갈 거예요. 그런 다음 저 끝없이 펼쳐진 아름다운 파란 하늘을 올려다보는 거죠. 자꾸자꾸, 한없이 올려다보면서요. 그러고 나서 그저 마음으로 기도를 느끼는 거예요. 자, 전 준비됐어요. 뭐라고 말하면 될까요?\"",
+      "vocab": [
+        {
+          "lemma": "huge",
+          "level": "중학필수",
+          "meaning": "거대한, 아주 넓은",
+          "pos": "형용사",
+          "tip": "very big보다 크기나 규모가 훨씬 압도적인 느낌을 줘요.",
+          "word": "huge"
+        },
+        {
+          "lemma": "alone",
+          "level": "중학필수",
+          "meaning": "혼자서, 홀로",
+          "pos": "부사",
+          "tip": "all alone은 '완전히 혼자서, 외롭게'라는 뜻을 강조해요.",
+          "word": "alone"
+        },
+        {
+          "lemma": "lovely",
+          "level": "중학필수",
+          "meaning": "아름다운, 사랑스러운",
+          "pos": "형용사",
+          "tip": "-ly로 끝나지만 부사가 아니라 형용사라는 점이 시험에 잘 나와요!",
+          "word": "lovely"
+        },
+        {
+          "lemma": "simply",
+          "level": "중학필수",
+          "meaning": "그저, 단순히",
+          "pos": "부사",
+          "tip": "just처럼 '그냥 ~할 뿐이다'라는 느낌으로 동사 앞에서 뜻을 강조해요.",
+          "word": "simply"
+        }
+      ]
+    },
+    {
+      "en": "Marilla felt more awkward than ever. She had planned to teach Anne the classic children's prayer, \"Now I lay me down to sleep.\" However, Marilla had a quiet sense of humor, which often meant knowing what truly fits a situation. It suddenly occurred to her that this sweet, simple prayer was totally wrong for Anne. It belonged to innocent children in white nightgowns praying beside gentle mothers. It did not fit this wild, freckled girl who knew nothing of God's love because she had never felt love from another person.",
+      "ko": "마릴라는 그 어느 때보다 난처한 기분이 들었다. 원래는 '이제 누워 잠드나니'로 시작하는 아이들의 고전 기도를 가르쳐 줄 생각이었다. 하지만 마릴라에게는 은근한 유머 감각, 즉 상황에 뭐가 어울리고 안 어울리는지를 짚어 내는 감각이 있었다. 그 소박하고 예쁜 기도가 앤에게는 전혀 어울리지 않는다는 생각이 문득 든 것이다. 그건 하얀 잠옷을 입고 다정한 엄마 무릎 곁에서 혀 짧은 소리로 외우는 순수한 아이들에게나 맞는 기도였다. 인간적인 사랑을 한 번도 받아 보지 못해 하나님의 사랑도 알지 못하는 이 주근깨투성이 말괄량이 소녀에게는 도무지 맞지 않았다.",
+      "vocab": [
+        {
+          "lemma": "awkward",
+          "level": "고1핵심",
+          "meaning": "어색한, 난처한",
+          "pos": "형용사",
+          "tip": "상황이 민망하고 불편할 때 가장 많이 쓰는 핵심 형용사예요.",
+          "word": "awkward"
+        },
+        {
+          "lemma": "sense of humor",
+          "level": "고1핵심",
+          "meaning": "유머 감각",
+          "pos": "숙어",
+          "tip": "a sense of + 명사 형태로 direction(방향감각), responsibility(책임감) 등도 만들 수 있어요.",
+          "word": "sense of humor"
+        },
+        {
+          "lemma": "occur to",
+          "level": "수능빈출",
+          "meaning": "(생각 등이) ~에게 떠오르다",
+          "pos": "숙어",
+          "tip": "It occurred to me that ~ (내가 문득 ~라는 생각이 들었다)는 가주어 진주어 단골 구문이에요!",
+          "word": "occurred to"
+        },
+        {
+          "lemma": "innocent",
+          "level": "고1핵심",
+          "meaning": "순수한, 천진난만한, 죄 없는",
+          "pos": "형용사",
+          "tip": "법정 지문에서는 '무죄의', 일상에서는 '순진무구한'이라는 뜻으로 쓰여요.",
+          "word": "innocent"
+        }
+      ]
+    },
+    {
+      "en": "\"You are old enough to pray for yourself, Anne,\" she said finally. \"Just thank God for your blessings and humbly ask Him for the things you want.\"",
+      "ko": "\"앤, 넌 이제 네 힘으로 기도할 만큼 컸구나.\" 마릴라가 마침내 입을 열었다. \"그냥 지금까지 받은 복에 대해 하나님께 감사드리고, 네가 바라는 것들을 겸손하게 구하렴.\"",
+      "vocab": [
+        {
+          "lemma": "finally",
+          "level": "중학필수",
+          "meaning": "마침내, 결국",
+          "pos": "부사",
+          "tip": "at last나 eventually와 뜻이 같아요.",
+          "word": "finally"
+        },
+        {
+          "lemma": "blessing",
+          "level": "고1핵심",
+          "meaning": "축복, 은혜",
+          "pos": "명사",
+          "tip": "동사 bless(축복하다)에 -ing가 붙어 명사로 쓰였어요.",
+          "word": "blessings"
+        },
+        {
+          "lemma": "humbly",
+          "level": "수능빈출",
+          "meaning": "겸손하게",
+          "pos": "부사",
+          "tip": "형용사 humble(겸손한, 소박한)의 부사형이에요.",
+          "word": "humbly"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, I will do my best,\" Anne promised, burying her face in Marilla's lap. \"Gracious heavenly Father—\" She lifted her head for a moment and added, \"That is how ministers say it in church, so I suppose it is fine in private prayer, isn't it? Gracious heavenly Father, I thank You for the White Way of Delight and the Lake of Shining Waters and Bonny and the Snow Queen. I am truly grateful for them. That is all the blessings I can think of right now. As for the things I want, there are so many that it would take forever to list them all, so I will only mention the two most important ones. Please let me stay at Green Gables, and please let me become pretty when I grow up. I remain, Yours respectfully, Anne Shirley.\"",
+      "ko": "\"그럼 최선을 다해 볼게요.\" 앤은 마릴라의 무릎에 얼굴을 파묻고 약속했다. \"은혜로우신 하늘의 아버지—\" 앤이 잠시 고개를 들며 덧붙였다. \"교회에서 목사님들이 이렇게 부르시던데, 혼자 기도할 때도 괜찮겠죠? 은혜로우신 하늘의 아버지, '기쁨의 하얀 길'과 '반짝이는 호수', 그리고 보니와 '눈의 여왕'을 주셔서 감사드립니다. 정말 진심으로 감사해요. 지금 당장 떠오르는 축복은 이게 전부네요. 제가 바라는 것들은 너무 많아서 다 말하려면 한참 걸릴 테니, 제일 중요한 두 가지만 말씀드릴게요. 제발 제가 초록 지붕 집에서 계속 살게 해 주시고, 크면 제발 예뻐지게 해 주세요. 이상, 앤 셜리 올림.\"",
+      "vocab": [
+        {
+          "lemma": "private",
+          "level": "고1핵심",
+          "meaning": "개인적인, 사적인",
+          "pos": "형용사",
+          "tip": "반대말은 public(공적인, 대중의)이에요.",
+          "word": "private"
+        },
+        {
+          "lemma": "grateful",
+          "level": "고1핵심",
+          "meaning": "감사하는, 고마워하는",
+          "pos": "형용사",
+          "tip": "be grateful for + 명사 (~에 대해 감사하다) 형태로 쓰여요.",
+          "word": "grateful"
+        },
+        {
+          "lemma": "mention",
+          "level": "고1핵심",
+          "meaning": "언급하다, 말하다",
+          "pos": "동사",
+          "tip": "긴 설명 없이 핵심만 살짝 '짚고 넘어가다'라는 뜻이에요.",
+          "word": "mention"
+        },
+        {
+          "lemma": "respectfully",
+          "level": "고1핵심",
+          "meaning": "공손히, 정중히",
+          "pos": "부사",
+          "tip": "Yours respectfully는 격식 있는 편지 맨 끝에 쓰는 '삼가 올림' 같은 맺음말이에요.",
+          "word": "respectfully"
+        }
+      ]
+    },
+    {
+      "en": "\"There, did I do all right?\" she asked eagerly as she stood up. \"I could have made it much more poetic if I had had a little more time to think it over.\"",
+      "ko": "\"자, 이만하면 괜찮았나요?\" 앤이 벌떡 일어나며 기대에 찬 목소리로 물었다. \"곰곰이 생각할 시간이 조금만 더 있었어도 훨씬 더 시적이고 멋지게 할 수 있었을 텐데요.\"",
+      "vocab": [
+        {
+          "lemma": "eagerly",
+          "level": "고1핵심",
+          "meaning": "기대에 차서, 열렬히",
+          "pos": "부사",
+          "tip": "be eager to V (~하고 싶어 안달하다)의 eager에서 나온 부사예요.",
+          "word": "eagerly"
+        },
+        {
+          "lemma": "poetic",
+          "level": "고1핵심",
+          "meaning": "시적인, 운치 있는",
+          "pos": "형용사",
+          "tip": "poem/poetry와 같은 어원으로 '시처럼 아름다운'이라는 뜻이에요.",
+          "word": "poetic"
+        },
+        {
+          "lemma": "think over",
+          "level": "중학필수",
+          "meaning": "곰곰이 생각하다, 숙고하다",
+          "pos": "숙어",
+          "tip": "대명사(it)가 목적어일 때는 반드시 think it over처럼 가운데에 넣어야 해요!",
+          "word": "think it over"
+        }
+      ]
+    },
+    {
+      "en": "Poor Marilla barely kept herself from collapsing, only by remembering that Anne did not mean to be disrespectful. The girl simply lacked religious knowledge, which explained this unusual prayer. Marilla tucked Anne into bed and silently promised herself to teach the child a proper prayer the next day. She was just leaving the room with the candle when Anne called her back.",
+      "ko": "가여운 마릴라는 앤이 일부러 버릇없이 구는 게 아니라 그저 종교에 대해 아무것도 몰라서 이런 기상천외한 기도를 올렸다는 사실을 떠올리며 간신히 정신을 붙잡았다. 마릴라는 앤에게 이불을 덮어 주며 내일 당장 제대로 된 기도를 가르쳐 주리라 속으로 다짐했다. 그리고 촛불을 들고 방을 막 나가려던 참에, 앤이 마릴라를 다시 불렀다.",
+      "vocab": [
+        {
+          "lemma": "disrespectful",
+          "level": "고1핵심",
+          "meaning": "무례한, 공손하지 못한",
+          "pos": "형용사",
+          "tip": "dis-(반대) + respect(존중) + -ful이 합쳐져 '예의 없는'이라는 뜻이 돼요.",
+          "word": "disrespectful"
+        },
+        {
+          "lemma": "lack",
+          "level": "고1핵심",
+          "meaning": "부족하다, 결여되어 있다",
+          "pos": "동사",
+          "tip": "타동사라서 뒤에 전치사 of 없이 바로 명사를 쓴다는 점에 주의하세요!",
+          "word": "lacked"
+        },
+        {
+          "lemma": "unusual",
+          "level": "중학필수",
+          "meaning": "특이한, 흔치 않은",
+          "pos": "형용사",
+          "tip": "un-(아닌) + usual(보통의) = '평범하지 않은, 특이한'이에요.",
+          "word": "unusual"
+        },
+        {
+          "lemma": "proper",
+          "level": "고1핵심",
+          "meaning": "적절한, 올바른, 제대로 된",
+          "pos": "형용사",
+          "tip": "상황이나 격식에 딱 알맞은 것을 가리킬 때 자주 쓰여요.",
+          "word": "proper"
+        }
+      ]
+    },
+    {
+      "en": "\"I just remembered something. I should have said 'Amen' instead of 'Yours respectfully,' shouldn't I, just like the ministers do? I forgot it, yet I felt a prayer needed some kind of ending, so I used the letter closing instead. Do you think it will make any difference?\"",
+      "ko": "\"아차, 지금 딱 생각났어요. 제가 '올림' 대신에 '아멘'이라고 말했어야 하는 거죠? 목사님들처럼요. 깜빡 잊어버렸는데, 기도를 어떻게든 끝맺어야 할 것 같아서 편지 끝인사를 써 버렸거든요. 혹시 별일 없겠죠?\"",
+      "vocab": [
+        {
+          "lemma": "instead of",
+          "level": "중학필수",
+          "meaning": "~ 대신에",
+          "pos": "전치사구",
+          "tip": "전치사구이므로 뒤에 명사나 동명사(-ing)가 와요.",
+          "word": "instead of"
+        },
+        {
+          "lemma": "ending",
+          "level": "중학필수",
+          "meaning": "결말, 끝맺음",
+          "pos": "명사",
+          "tip": "이야기나 글의 마무리 부분을 뜻해요.",
+          "word": "ending"
+        },
+        {
+          "lemma": "make a difference",
+          "level": "중학필수",
+          "meaning": "차이를 만들다, 영향을 미치다",
+          "pos": "숙어",
+          "tip": "부정문이나 의문문에서는 a 대신 any를 써서 make any difference라고도 해요.",
+          "word": "make any difference"
+        }
+      ]
+    },
+    {
+      "en": "\"I—I don't suppose it will,\" Marilla replied. \"Go to sleep now like a good child. Good night.\"",
+      "ko": "\"그, 그러진 않을 거다.\" 마릴라가 대답했다. \"착한 아이처럼 어서 자렴. 잘 자.\"",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "~라고 생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "I don't suppose ~는 '아마 ~하지 않을 거야'라고 조심스럽게 말할 때 써요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "y로 끝나는 동사의 과거형이라 y를 i로 고치고 -ed를 붙여요.",
+          "word": "replied"
+        }
+      ]
+    },
+    {
+      "en": "\"I can say good night tonight with a clear conscience,\" Anne said, curling up comfortably among her pillows.",
+      "ko": "\"오늘 밤엔 떳떳한 마음으로 잘 자라고 인사할 수 있겠네요.\" 앤이 베개 사이로 기분 좋게 파고들며 말했다.",
+      "vocab": [
+        {
+          "lemma": "clear",
+          "level": "중학필수",
+          "meaning": "맑은, 거리낌 없는, 떳떳한",
+          "pos": "형용사",
+          "tip": "a clear conscience는 '양심에 거리낌이 없는 떳떳한 마음'이라는 멋진 표현이에요.",
+          "word": "clear"
+        },
+        {
+          "lemma": "conscience",
+          "level": "수능빈출",
+          "meaning": "양심",
+          "pos": "명사",
+          "tip": "con-(함께) + science(앎)가 합쳐져 '내면으로 옳고 그름을 아는 마음 = 양심'이 돼요.",
+          "word": "conscience"
+        },
+        {
+          "lemma": "comfortably",
+          "level": "중학필수",
+          "meaning": "편안하게",
+          "pos": "부사",
+          "tip": "comfort(편안함) → comfortable(편안한) → comfortably(편안하게)로 바뀌어요.",
+          "word": "comfortably"
+        }
+      ]
+    },
+    {
+      "en": "Marilla returned to the kitchen, set the candle firmly on the table, and glared at Matthew. \"Matthew Cuthbert, it is about time somebody adopted that child and taught her something. She knows practically nothing about religion. Would you believe that she had never said a single prayer in her life until tonight? Tomorrow, I will send a message to the minister's house and borrow the Peep of the Day series—that is what I will do. And she will go to Sunday school as soon as I can get some suitable clothes made for her. I can already tell I will have my hands full. Well, we cannot get through life without our share of trouble. I have had a pretty easy life so far, but my turn has come at last, and I suppose I will just have to make the best of it.\"",
+      "ko": "마릴라는 부엌으로 돌아와 촛불을 식탁 위에 쾅 내려놓고 매슈를 쏘아보았다. \"매슈 커스버트, 누군가 저 아이를 입양해서 제대로 가르쳐야 할 때가 한참 지났어요. 종교에 대해서는 아는 게 하나도 없더라고요. 세상에, 저 아이가 오늘 밤 전까지 태어나서 한 번도 기도를 해 본 적이 없대요, 글쎄? 내일 당장 목사님 댁에 사람을 보내서 《동틀 녘》 책 시리즈를 빌려와야겠어요. 꼭 그렇게 할 거예요. 그리고 입을 만한 옷을 만들어 주는 대로 주일학교에도 보낼 거고요. 벌써부터 눈코 뜰 새 없이 바쁘겠네요. 에휴, 세상살이에 자기 몫의 고생이 없을 순 없죠. 지금까지는 꽤 편하게 살았지만 드디어 내 차례가 온 모양이니, 그저 최선을 다해 버텨 보는 수밖에요.\"",
+      "vocab": [
+        {
+          "lemma": "glare",
+          "level": "고1핵심",
+          "meaning": "노려보다, 쏘아보다",
+          "pos": "동사",
+          "tip": "화가 나서 매섭게 쳐다볼 때 glare at(~를 노려보다)을 써요.",
+          "word": "glared"
+        },
+        {
+          "lemma": "adopt",
+          "level": "고1핵심",
+          "meaning": "입양하다, 채택하다",
+          "pos": "동사",
+          "tip": "아이를 '입양하다'와 생각·제도를 '채택하다' 두 뜻 다 수능에 자주 나와요. adapt(적응하다)와 구별하세요!",
+          "word": "adopted"
+        },
+        {
+          "lemma": "suitable",
+          "level": "고1핵심",
+          "meaning": "적절한, 알맞은",
+          "pos": "형용사",
+          "tip": "suit(어울리다, 맞다) + -able 형태로 '딱 들어맞는'이라는 뜻이에요.",
+          "word": "suitable"
+        },
+        {
+          "lemma": "have one's hands full",
+          "level": "수능빈출",
+          "meaning": "손이 많이 가다, 눈코 뜰 새 없이 바쁘다",
+          "pos": "숙어",
+          "tip": "두 손이 꽉 차서 다른 일을 할 수 없을 만큼 바쁘고 벅찰 때 쓰는 관용구예요.",
+          "word": "have my hands full"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What were the two things Anne asked God for in her prayer?",
+      "options": [
+        "To get a new dress and visit the orphanage",
+        "To stay at Green Gables and become pretty when she grows up",
+        "To have dark hair and learn a long poem",
+        "To sleep late and skip Sunday school"
+      ],
+      "answer": 1,
+      "explanation": "앤은 가장 중요한 두 가지 소원으로 초록 지붕 집(Green Gables)에서 계속 살게 해 달라는 것과, 커서 예뻐지게 해 달라는 것을 꼽았어요."
+    },
+    {
+      "question": "In the sentence \"You are not completely ignorant about God,\" what does \"ignorant\" mean?",
+      "options": [
+        "curious and excited",
+        "not knowing anything about something",
+        "afraid of making mistakes",
+        "proud of one's knowledge"
+      ],
+      "answer": 1,
+      "explanation": "ignorant는 어떤 주제나 사실에 대해 '전혀 모르는, 무지한'이라는 뜻의 수능 빈출 형용사예요."
+    },
+    {
+      "question": "What did Marilla mean when she said, \"I will have my hands full\"?",
+      "options": [
+        "She would carry many heavy books tomorrow.",
+        "She would be very busy dealing with Anne.",
+        "She wanted to hold Anne's hands while praying.",
+        "She had too many clothes to fold."
+      ],
+      "answer": 1,
+      "explanation": "have one's hands full은 '할 일이 산더미처럼 쌓이다, 손이 많이 가서 정신없이 바쁘다'라는 뜻의 관용 표현이에요."
+    }
+  ]
+}

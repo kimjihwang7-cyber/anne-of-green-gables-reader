@@ -1,0 +1,1719 @@
+{
+  "chapter": 21,
+  "title_en": "A New Departure in Flavorings",
+  "title_ko": "새로운 맛의 도전, 설레는 티타임 준비",
+  "summary_ko": "필립스 선생님이 눈물의 작별을 고한 뒤, 새로 부임한 젊은 알랜 목사님 내외를 집에 초대하기로 하면서 앤이 손수 레이어 케이크를 굽겠다고 설레는 마음을 감추지 못해요.",
+  "paragraphs": [
+    {
+      "en": "\"Oh dear, life is just full of hellos and goodbyes, as Mrs. Lynde always says,\" Anne sighed sadly. It was the last day of June. She set her slate and books down on the kitchen table and wiped her red eyes with a very damp handkerchief. \"Wasn't it lucky, Marilla, that I brought an extra handkerchief to school today? I had a strange feeling I would need it.\"",
+      "ko": "\"아휴, 린드 아주머니 말씀대로 세상은 만남과 이별뿐인가 봐요.\" 6월의 마지막 날, 앤이 시무룩하게 한숨을 쉬며 말했어요. 부엌 식탁에 석판과 책을 내려놓고, 잔뜩 젖은 손수건으로 빨개진 눈을 닦았죠. \"마릴라, 오늘 제가 학교에 여분 손수건을 하나 더 챙겨 간 게 정말 다행이지 않아요? 왠지 꼭 필요할 것 같은 예감이 들었거든요.\"",
+      "vocab": [
+        {
+          "lemma": "sigh",
+          "level": "중학필수",
+          "meaning": "한숨 쉬다",
+          "pos": "동사",
+          "tip": "gh가 묵음이라 [사이]로 발음돼요.",
+          "word": "sighed"
+        },
+        {
+          "lemma": "damp",
+          "level": "고1핵심",
+          "meaning": "축축한, 젖은",
+          "pos": "형용사",
+          "tip": "wet(흠뻑 젖은)보다 살짝 축축한 느낌이에요.",
+          "word": "damp"
+        },
+        {
+          "lemma": "extra",
+          "level": "중학필수",
+          "meaning": "여분의, 추가의",
+          "pos": "형용사",
+          "tip": "명사 앞에서 '여분의 ~'라는 뜻으로 자주 쓰여요.",
+          "word": "extra"
+        }
+      ]
+    },
+    {
+      "en": "\"I never knew you were so fond of Mr. Phillips that you'd need two handkerchiefs to dry your tears just because he was leaving,\" said Marilla.",
+      "ko": "\"네가 필립스 선생님을 그렇게 좋아해서, 떠나신다고 손수건 두 장씩이나 적실 줄은 몰랐구나.\" 마릴라가 툭 던졌어요.",
+      "vocab": [
+        {
+          "lemma": "be fond of",
+          "level": "고1핵심",
+          "meaning": "~을 좋아하다",
+          "pos": "숙어",
+          "tip": "like보다 부드럽고 애정이 담긴 '좋아하다'예요.",
+          "word": "fond of"
+        },
+        {
+          "lemma": "tear",
+          "level": "중학필수",
+          "meaning": "눈물",
+          "pos": "명사",
+          "tip": "복수형 tears로 쓰면 '눈물'이라는 뜻으로 자주 나와요.",
+          "word": "tears"
+        }
+      ]
+    },
+    {
+      "en": "\"I don't think I cried because I really liked him,\" Anne reflected. \"I just cried because everyone else did. Ruby Gillis started it. Ruby always claimed she hated Mr. Phillips, but the moment he stood up to give his farewell speech, she burst into tears. Then all the girls began crying, one after another. I tried to hold back, Marilla. I tried to remember the time Mr. Phillips made me sit with Gil—with a boy. I remembered how he spelled my name without an 'e' on the blackboard, called me hopeless at geometry, and laughed at my spelling. I thought of every mean, sarcastic thing he ever did. Still, I just couldn't help myself, and I started crying too. For a whole month, Jane Andrews talked about how happy she would be when he left, promising she'd never shed a single tear. Well, she cried harder than anyone! She even had to borrow a handkerchief from her brother—of course the boys didn't cry—because she hadn't brought one. Oh, Marilla, it was heartbreaking. Mr. Phillips gave such a touching goodbye speech starting with, 'The time has come for us to part.' He even had tears in his eyes. Suddenly I felt awful and guilty for talking in class, drawing cartoons of him on my slate, and making fun of him and Prissy. I wished I had been a model student like Minnie Andrews, who had nothing on her conscience. All the girls cried the entire walk home. Every few minutes, Carrie Sloane repeated, 'The time has come for us to part,' which set us off again whenever we nearly cheered up. I really do feel terribly sad, Marilla. Still, you can't stay in the depths of despair with two whole months of vacation ahead, can you? Besides, we passed the new minister and his wife coming from the station. Even while missing Mr. Phillips, I couldn't help feeling curious about the new minister. His wife is very pretty! Not like a glamorous queen, of course—I suppose that might set a bad example for a minister's wife. Mrs. Lynde says the minister's wife over in Newbridge sets a bad example because she dresses too fashionably. Our new minister's wife wore a light blue dress with lovely puffed sleeves and a hat trimmed with roses. Jane Andrews said puffed sleeves were too flashy for a minister's wife, but I refused to say anything unkind. I know too well what it's like to long for puffed sleeves! Besides, she's only been a minister's wife for a short while, so people should be understanding, shouldn't they? They are going to stay with Mrs. Lynde until the minister's house is ready.\"",
+      "ko": "\"선생님이 정말 좋아서 운 건 아닌 것 같아요.\" 앤이 곰곰이 생각하며 말했어요. \"그냥 다들 우니까 따라 울었을 뿐이에요. 루비 길리스가 먼저 시작했거든요. 루비는 맨날 필립스 선생님이 싫다고 해 놓고, 선생님이 작별 인사를 하려고 일어서자마자 갑자기 울음을 터뜨렸어요. 그러자 여자애들이 하나둘 줄줄이 울기 시작했죠. 저도 참아 보려고 했어요, 마릴라. 필립스 선생님이 저를 길—그러니까 남자애 옆자리에 앉혔던 일, 칠판에 제 이름 끝의 'e'를 빼고 적었던 일, 기하학 시간에 저더러 본 애 중에 최악이라고 하고 맞춤법도 비웃었던 일을 떠올려 봤죠. 선생님이 빈정대며 못되게 굴었던 기억을 죄다 끄집어냈다고요. 그런데도 어쩔 수 없이 눈물이 나지 뭐예요. 제인 앤드류스도 한 달 내내 선생님 떠나시면 얼마나 좋을지 떠들면서 눈물 한 방울도 안 흘릴 거라고 큰소리쳤거든요. 근데 웬걸, 우리 중에 제일 서럽게 울어서 오빠한테 손수건을 빌려야 했어요. 물론 남자애들은 안 울었죠. 제인은 울 줄 모르고 손수건을 안 챙겨 왔거든요. 아, 마릴라, 정말 가슴이 찢어지는 줄 알았어요. 필립스 선생님이 '이제 우리가 헤어질 시간이 왔구나.' 하고 멋진 작별 인사를 하시는데, 정말 뭉클했어요. 선생님 눈에도 눈물이 맺혔다고요! 그 순간 수업 시간에 떠들고, 석판에 선생님 얼굴을 그려 대고, 선생님이랑 프리시를 놀렸던 게 너무 미안하고 양심에 찔렸어요. 미니 앤드류스처럼 양심에 거리낄 게 하나도 없는 모범생이었으면 얼마나 좋았을까 싶었죠. 여자애들은 집까지 오는 내내 울었어요. 조금이라도 기분이 풀릴 만하면 캐리 슬론이 몇 분마다 '이제 우리가 헤어질 시간이 왔구나.'를 읊조려서 또 다 같이 울음이 터졌거든요. 진짜 너무 슬퍼요, 마릴라. 하지만 두 달이나 되는 방학이 코앞에 있는데 마냥 절망의 구렁텅이에만 빠져 있을 순 없잖아요, 그쵸? 게다가 기차역에서 오는 새 목사님 부부도 마주쳤어요. 필립스 선생님 떠나는 건 슬퍼도 새 목사님이 궁금한 건 어쩔 수 없잖아요? 사모님이 엄청 예쁘시더라고요! 물론 여왕처럼 화려하게 예쁜 건 아니에요. 목사님 아내가 너무 화려하면 본보기가 안 좋을 테니까요. 린드 아주머니 말씀으로는 뉴브리지 교회 사모님은 옷을 너무 멋 부려 입어서 안 좋은 본보기래요. 우리 새 사모님은 예쁜 퍼프 소매가 달린 하늘색 원피스에 장미로 장식한 모자를 쓰셨어요. 제인은 목사님 아내에게 퍼프 소매는 너무 튀는 거 아니냐고 했지만, 저는 그런 야박한 말은 안 했어요. 퍼프 소매를 얼마나 간절히 갖고 싶은지 제가 누구보다 잘 알거든요! 게다가 사모님이 되신 지 얼마 안 되셨으니 조금은 너그럽게 봐 드려야죠, 안 그래요? 두 분은 목사님 댁이 준비될 때까지 린드 아주머니 댁에 머무실 거래요.\"",
+      "vocab": [
+        {
+          "lemma": "burst into tears",
+          "level": "고1핵심",
+          "meaning": "갑자기 울음을 터뜨리다",
+          "pos": "숙어",
+          "tip": "burst는 과거형도 burst로 형태가 같아요.",
+          "word": "burst into tears"
+        },
+        {
+          "lemma": "sarcastic",
+          "level": "수능빈출",
+          "meaning": "비꼬는, 빈정대는",
+          "pos": "형용사",
+          "tip": "칭찬하는 척하며 상대 기분을 상하게 할 때 써요.",
+          "word": "sarcastic"
+        },
+        {
+          "lemma": "conscience",
+          "level": "수능빈출",
+          "meaning": "양심",
+          "pos": "명사",
+          "tip": "have something on one's conscience는 '양심에 걸리는 일이 있다'예요.",
+          "word": "conscience"
+        },
+        {
+          "lemma": "long for",
+          "level": "고1핵심",
+          "meaning": "~을 간절히 바라다",
+          "pos": "숙어",
+          "tip": "여기서 long은 '길다'가 아니라 '갈망하다'라는 동사예요.",
+          "word": "long for"
+        }
+      ]
+    },
+    {
+      "en": "That evening, Marilla walked down to Mrs. Lynde's house. She claimed she was just returning the quilting frames borrowed last winter, though she probably had another reason too. If she was a little curious, nearly everyone in Avonlea shared that friendly weakness. Plenty of items Mrs. Lynde had lent out—some she never expected to see again—were suddenly returned by neighbors that very night. In a quiet little country village where exciting news was rare, a new minister with a wife was naturally a big attraction.",
+      "ko": "그날 저녁, 마릴라는 린드 아주머니 댁으로 걸음을 옮겼어요. 겉으로는 지난겨울에 빌린 누비질 틀을 돌려주러 간다고 했지만, 속마음이 따로 있었을지도 모르죠. 만약 호기심 때문이었다 해도, 그건 애번리 마을 사람들 대부분이 똑같이 가진 귀여운 약점이었어요. 린드 아주머니가 빌려주고는 다시 볼 거라 기대도 안 했던 물건들이 그날 밤 줄줄이 주인 품으로 돌아왔거든요. 별다른 사건 사고 없는 조용한 시골 마을에서 새 목사님, 그것도 아내까지 있는 목사님은 누구나 궁금해할 만한 화제였으니까요.",
+      "vocab": [
+        {
+          "lemma": "weakness",
+          "level": "중학필수",
+          "meaning": "약점, 흠",
+          "pos": "명사",
+          "tip": "weak(약한) + -ness(명사형) = 약점",
+          "word": "weakness"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "기대하다, 예상하다",
+          "pos": "동사",
+          "tip": "expect to V 형태로 '~할 거라고 예상하다'에 자주 써요.",
+          "word": "expected"
+        },
+        {
+          "lemma": "attraction",
+          "level": "고1핵심",
+          "meaning": "관심거리, 명소",
+          "pos": "명사",
+          "tip": "사람들의 시선을 끄는 대상이라는 뜻이에요.",
+          "word": "attraction"
+        }
+      ]
+    },
+    {
+      "en": "Old Mr. Bentley, the minister Anne found lacking in imagination, had served in Avonlea for eighteen years. He arrived as a widower and stayed single, even though town gossip tried to match him with someone new every year. The previous February, he had retired and left behind a sad congregation. Despite his weak speaking skills, most villagers cared deeply for their kind old pastor after so many years together. Since then, the Avonlea church had listened to many different guest preachers arriving Sunday after Sunday for trial sermons. The church elders judged whether each candidate passed or failed. Yet a certain small, red-haired girl sitting quietly in the corner of the Cuthbert family bench also formed strong opinions. She discussed every preacher in detail with Matthew, since Marilla firmly refused to criticize ministers on principle.",
+      "ko": "앤이 '상상력이 부족하다'고 평했던 나이 든 벤틀리 목사님은 애번리에서 무려 18년 동안 목회를 하셨어요. 처음 오실 때도 홀아비셨고, 머무시는 내내 매년 동네 소문이 이 사람 저 사람과 짝지어 주려고 애썼는데도 끝내 혼자 지내셨죠. 지난 2월, 목사님은 마을 사람들의 아쉬움을 뒤로하고 은퇴하셨어요. 설교 솜씨는 다소 부족했지만, 오랜 세월 함께 지내며 정이 든 선량한 옛 목사님을 다들 아꼈거든요. 그 뒤로 애번리 교회는 매주 일요일마다 시범 설교를 하러 오는 온갖 후보 목사님들의 말씀을 듣는 재미에 빠졌어요. 목사님들의 합격 여부는 교회 어르신들의 판단에 달렸지만, 커스버트 가문 자리 구석에 얌전히 앉아 있던 빨간 머리 꼬마 아가씨도 나름의 평가가 있었어요. 마릴라는 원칙상 목사님을 비난하는 걸 절대 거부했기 때문에, 앤은 매슈 아저씨에게 자기 생각을 낱낱이 털어놓곤 했죠.",
+      "vocab": [
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)의 명사형이에요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "previous",
+          "level": "수능빈출",
+          "meaning": "이전의, 지난",
+          "pos": "형용사",
+          "tip": "앞선 시점을 말할 때 독해에서 아주 자주 나와요.",
+          "word": "previous"
+        },
+        {
+          "lemma": "candidate",
+          "level": "수능빈출",
+          "meaning": "후보자",
+          "pos": "명사",
+          "tip": "선거·시험·직위 등에 지원한 '후보'를 뜻해요.",
+          "word": "candidate"
+        },
+        {
+          "lemma": "criticize",
+          "level": "고1핵심",
+          "meaning": "비판하다, 흠잡다",
+          "pos": "동사",
+          "tip": "반대말은 praise(칭찬하다)예요.",
+          "word": "criticize"
+        }
+      ]
+    },
+    {
+      "en": "\"I don't think Mr. Smith would have worked out, Matthew,\" was Anne's final summary. \"Mrs. Lynde says his speaking style was poor, but I think his biggest flaw was just like Mr. Bentley's—no imagination. Mr. Terry, on the other hand, had too much. He let his imagination run wild, just like I did with the Haunted Wood! Besides, Mrs. Lynde says his religious beliefs weren't solid. Mr. Gresham was a good, faithful man, but he told too many funny stories and made people laugh in church. That lacked dignity, and a minister really needs some dignity, doesn't he, Matthew? I thought Mr. Marshall was quite charming. However, Mrs. Lynde checked up on him and found out he isn't married or even engaged. She says having a young single minister in Avonlea would never do, because he might marry someone in the church and cause drama. Mrs. Lynde thinks far ahead, doesn't she, Matthew? I'm very glad they chose Mr. Allan. I liked him because his sermon was interesting, and he prayed like he truly meant it—not just out of habit. Mrs. Lynde admits he isn't perfect, though we can't expect perfection for seven hundred and fifty dollars a year. Anyhow, his beliefs are solid because she quizzed him thoroughly on every church teaching. Plus, she knows his wife's family. They are very respectable, and all the women are great housekeepers. Mrs. Lynde says solid beliefs in the husband and good housekeeping in the wife make an ideal match for a minister's family.\"",
+      "ko": "\"아무래도 스미스 목사님은 안 되셨을 거예요, 매슈 아저씨.\" 앤이 최종 평가를 내렸어요. \"린드 아주머니는 그분 말투가 어설프다고 하셨는데, 제 생각엔 가장 큰 약점이 벤틀리 목사님과 똑같이 상상력이 없다는 거였어요. 반대로 테리 목사님은 상상력이 너무 넘쳤죠. 제가 예전에 '유령의 숲' 소동 때 그랬던 것처럼 상상이 제멋대로 날뛰게 내버려 두시더라고요! 게다가 린드 아주머니 말씀으론 신학도 탄탄하지 못하대요. 그레샴 목사님은 참 좋고 독실한 분이었지만, 웃긴 이야기를 너무 많이 해서 예배당 안을 웃음바다로 만드셨죠. 품위가 없었어요. 목사님에겐 어느 정도 위엄이 있어야 하잖아요, 그렇죠, 매슈 아저씨? 마셜 목사님은 꽤 매력적이라고 생각했는데, 린드 아주머니가 따로 뒷조사를 해 보시더니 결혼도 약혼도 안 한 총각이래요. 애번리에 젊은 총각 목사님을 모시면 교인 중에 누구랑 결혼해서 말썽이 생길지 모른다며 절대 안 된대요. 린드 아주머니는 정말 멀리 내다보시는 분이죠? 아무튼 알랜 목사님이 오셔서 참 다행이에요. 그분 설교는 재미있고, 그냥 습관으로 하는 게 아니라 진심을 담아 기도하는 느낌이 들거든요. 린드 아주머니는 연봉 750달러에 완벽한 목사님을 바랄 순 없지만, 자기가 교회 교리를 샅샅이 따져 물어보니 신학 하나는 아주 탄탄하대요. 또 사모님 친정 식구들도 아신다는데 다들 점잖고 집안 여자분들이 살림을 기가 막히게 잘한다지 뭐예요. 남편의 올바른 신학과 아내의 알뜰한 살림 솜씨가 어우러지면 목회자 가정으로 최고라고 하시더라고요.\"",
+      "vocab": [
+        {
+          "lemma": "flaw",
+          "level": "수능빈출",
+          "meaning": "결점, 흠",
+          "pos": "명사",
+          "tip": "성격이나 물건의 '결함'을 말할 때 자주 쓰여요.",
+          "word": "flaw"
+        },
+        {
+          "lemma": "dignity",
+          "level": "수능빈출",
+          "meaning": "위엄, 품위",
+          "pos": "명사",
+          "tip": "진지하고 존경받을 만한 태도를 뜻해요.",
+          "word": "dignity"
+        },
+        {
+          "lemma": "sermon",
+          "level": "고1핵심",
+          "meaning": "설교",
+          "pos": "명사",
+          "tip": "목사님이 예배 시간에 하시는 말씀을 가리켜요.",
+          "word": "sermon"
+        },
+        {
+          "lemma": "thoroughly",
+          "level": "수능빈출",
+          "meaning": "철저하게, 꼼꼼히",
+          "pos": "부사",
+          "tip": "through(통과하여)와 헷갈리기 쉬우니 철자 주의!",
+          "word": "thoroughly"
+        }
+      ]
+    },
+    {
+      "en": "The new minister and his wife were a young, pleasant-looking couple. Still newlyweds, they were full of bright energy and excitement for their new life's work. Avonlea welcomed them warmly right from the start. Both old and young liked the honest, cheerful young man with his high ideals, as well as the gentle, lively lady who now ran the minister's home. Anne fell deeply in love with Mrs. Allan immediately. She had found another kindred spirit.",
+      "ko": "새 목사님 부부는 인상이 서글서글한 젊은 커플이었어요. 아직 신혼이라서, 앞으로 펼쳐갈 목회 생활에 대한 설렘과 열정이 넘쳤죠. 애번리 사람들은 처음부터 두 사람에게 마음을 활짝 열었어요. 높은 이상을 품고 솔직하고 쾌활한 젊은 목사님도, 사택의 안주인이 된 다정하고 발랄한 사모님도 남녀노소 모두에게 사랑받았어요. 특히 앤은 보자마자 알랜 사모님에게 푹 빠져 버렸죠. 또 한 명의 '마음이 통하는 영혼의 단짝'을 찾아낸 거예요.",
+      "vocab": [
+        {
+          "lemma": "ideal",
+          "level": "수능빈출",
+          "meaning": "이상, 목표",
+          "pos": "명사",
+          "tip": "형용사로 '이상적인', 명사로 '이상' 둘 다 쓰여요.",
+          "word": "ideals"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "right away, at once와 바꿔 쓸 수 있어요.",
+          "word": "immediately"
+        },
+        {
+          "lemma": "kindred spirit",
+          "level": "수능빈출",
+          "meaning": "마음이 통하는 영혼의 단짝",
+          "pos": "숙어",
+          "tip": "《빨강머리 앤》의 대표 명대사 표현이에요!",
+          "word": "kindred spirit"
+        }
+      ]
+    },
+    {
+      "en": "\"Mrs. Allan is simply wonderful,\" Anne announced one Sunday afternoon. \"She's teaching our Sunday-school class now, and she's amazing! She told us right away that it wasn't fair for the teacher to ask all the questions. You know, Marilla, I have always felt the exact same way! She said we could ask her anything we wanted, so I asked lots of questions. I'm really good at asking questions, Marilla.\"",
+      "ko": "\"알랜 사모님은 정말 완벽해요.\" 어느 일요일 오후, 앤이 선언하듯 말했어요. \"우리 주일학교 반을 맡으셨는데 정말 훌륭한 선생님이세요. 선생님이 질문을 다 독차지하는 건 불공평하다고 딱 잘라 말씀하시지 뭐예요. 마릴라, 아시잖아요. 제가 늘 똑같이 생각했던 거! 우리 보고 궁금한 건 뭐든지 물어보라고 하셔서 제가 질문을 엄청 많이 했어요. 저 질문하는 거 정말 잘하거든요, 마릴라.\"",
+      "vocab": [
+        {
+          "lemma": "announce",
+          "level": "중학필수",
+          "meaning": "발표하다, 말하다",
+          "pos": "동사",
+          "tip": "여러 사람 앞에서 공식적으로 알리는 느낌이에요.",
+          "word": "announced"
+        },
+        {
+          "lemma": "fair",
+          "level": "중학필수",
+          "meaning": "공평한, 공정한",
+          "pos": "형용사",
+          "tip": "반대말은 unfair(불공평한)예요.",
+          "word": "fair"
+        }
+      ]
+    },
+    {
+      "en": "\"I certainly believe you,\" Marilla replied firmly.",
+      "ko": "\"그건 내가 확실히 믿는다.\" 마릴라가 힘주어 대꾸했어요.",
+      "vocab": [
+        {
+          "lemma": "certainly",
+          "level": "중학필수",
+          "meaning": "확실히, 틀림없이",
+          "pos": "부사",
+          "tip": "대화에서 상대 말에 강하게 동의할 때 자주 써요.",
+          "word": "certainly"
+        },
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 확고히",
+          "pos": "부사",
+          "tip": "firm(단단한/단호한)에 -ly가 붙은 부사예요.",
+          "word": "firmly"
+        }
+      ]
+    },
+    {
+      "en": "\"Nobody else asked anything except Ruby Gillis, and she asked if there would be a Sunday-school picnic this summer. I didn't think that was a proper question, because it had nothing to do with our lesson about Daniel in the lions' den. Still, Mrs. Allan just smiled and said she thought there would be one. She has the sweetest smile, with such lovely dimples in her cheeks. I wish I had dimples too, Marilla. I'm nowhere near as skinny as when I first arrived here, yet I still have no dimples. Maybe if I had them, I could influence people for good! Mrs. Allan told us we should always try to be a good influence on others. She spoke so warmly about everything. I never realized religion could be such a cheerful thing. I always thought it was rather gloomy, but Mrs. Allan's faith isn't like that at all. I'd love to be a Christian if I could be just like her—though I wouldn't want to be like Superintendent Bell.\"",
+      "ko": "\"루비 길리스 말고는 아무도 질문을 안 했어요. 근데 루비는 올여름에 주일학교 소풍을 가는지 묻더라고요. 그날 수업이 사자 굴에 들어간 다니엘 이야기였으니까 수업 내용과 아무 상관이 없어서 적절한 질문은 아니라고 생각했는데, 사모님은 그냥 활짝 웃으시면서 아마 갈 거라고 말씀하셨어요. 사모님은 웃는 얼굴이 참 예쁘세요. 볼에 보조개가 어찌나 사랑스럽게 쏙 들어가는지 몰라요. 마릴라, 나도 볼에 보조개가 있었으면 좋겠어요. 처음 여기 왔을 때만큼 비쩍 마르진 않았는데도 아직 보조개가 안 생기네요. 보조개가 있다면 저도 사람들에게 좋은 영향을 줄 수 있을 텐데요! 사모님께서 우리는 늘 다른 사람에게 좋은 영향력을 주려고 노력해야 한다고 하셨거든요. 모든 걸 어쩜 그렇게 다정하게 말씀하시는지 몰라요. 신앙생활이 이렇게 즐거운 건지 예전엔 정말 몰랐어요. 저는 늘 어딘가 우울하고 무거운 거라고만 생각했거든요. 그런데 사모님의 믿음은 전혀 그렇지 않아요. 사모님처럼만 될 수 있다면 저도 훌륭한 기독교인이 되고 싶어요. 물론 벨 교장 선생님처럼 되고 싶진 않지만요.\"",
+      "vocab": [
+        {
+          "lemma": "proper",
+          "level": "고1핵심",
+          "meaning": "적절한, 알맞은",
+          "pos": "형용사",
+          "tip": "상황에 딱 맞는 예의 바른 모습을 뜻해요.",
+          "word": "proper"
+        },
+        {
+          "lemma": "influence",
+          "level": "수능빈출",
+          "meaning": "영향을 미치다",
+          "pos": "동사",
+          "tip": "이 문단에선 동사(~에 영향을 주다)와 명사(영향)로 둘 다 쓰였어요!",
+          "word": "influence"
+        },
+        {
+          "lemma": "gloomy",
+          "level": "고1핵심",
+          "meaning": "우울한, 침울한",
+          "pos": "형용사",
+          "tip": "날씨나 기분이 어둡고 칙칙할 때 쓰는 필수 형용사예요.",
+          "word": "gloomy"
+        },
+        {
+          "lemma": "faith",
+          "level": "수능빈출",
+          "meaning": "신앙, 믿음",
+          "pos": "명사",
+          "tip": "종교적 믿음이나 깊은 신뢰를 뜻해요.",
+          "word": "faith"
+        }
+      ]
+    },
+    {
+      "en": "\"It's very rude of you to talk about Mr. Bell like that,\" Marilla scolded firmly. \"Mr. Bell is a genuinely good man.\"",
+      "ko": "\"벨 선생님을 그렇게 말하다니 정말 버릇없구나.\" 마릴라가 엄하게 꾸짖었어요. \"벨 선생님은 정말로 선량한 분이야.\"",
+      "vocab": [
+        {
+          "lemma": "rude",
+          "level": "중학필수",
+          "meaning": "무례한, 버릇없는",
+          "pos": "형용사",
+          "tip": "It is rude of 사람 to V 구문으로 '누가 ~하다니 무례하다'를 표현해요.",
+          "word": "rude"
+        },
+        {
+          "lemma": "scold",
+          "level": "고1핵심",
+          "meaning": "꾸짖다, 혼내다",
+          "pos": "동사",
+          "tip": "아이의 잘못을 말로 따끔하게 혼낼 때 써요.",
+          "word": "scolded"
+        },
+        {
+          "lemma": "genuinely",
+          "level": "수능빈출",
+          "meaning": "진심으로, 정말로",
+          "pos": "부사",
+          "tip": "genuine(진짜의, 진실한)에서 나온 수능 빈출 부사예요.",
+          "word": "genuinely"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, of course he's good,\" Anne agreed, \"but he doesn't seem to get any joy out of it. If I were good, I'd dance and sing all day just because I was happy about it! I suppose Mrs. Allan is too old to dance and sing, and it wouldn't look dignified for a minister's wife anyway. Still, I can just feel how happy she is to be a Christian. She'd choose to be one even if she could get to heaven without it.\"",
+      "ko": "\"아, 물론 좋은 분이시죠.\" 앤이 고개를 끄덕였어요. \"그런데 그 좋은 마음에서 기쁨을 전혀 못 느끼시는 것 같아서요. 제가 그렇게 착한 사람이라면, 그 사실만으로도 기뻐서 하루 종일 춤추고 노래할 거예요! 물론 알랜 사모님은 이제 춤추고 노래하기엔 나이가 있으시고, 목사님 사모님이 그러시는 건 품위에도 안 맞겠죠. 그래도 사모님이 기독교인인 걸 얼마나 행복해하시는지 다 느껴져요. 설령 교회에 안 가고도 천국에 갈 수 있다고 해도 기꺼이 신앙을 지키실 분 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "agree",
+          "level": "중학필수",
+          "meaning": "동의하다",
+          "pos": "동사",
+          "tip": "I agree with you처럼 대화에 필수적인 동사예요.",
+          "word": "agreed"
+        },
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "추측하다, ~라고 생각하다",
+          "pos": "동사",
+          "tip": "I suppose ~는 확신보다는 조심스러운 짐작을 나타내요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "dignified",
+          "level": "수능빈출",
+          "meaning": "품위 있는, 점잖은",
+          "pos": "형용사",
+          "tip": "dignity(위엄)의 형용사 형태예요.",
+          "word": "dignified"
+        }
+      ]
+    },
+    {
+      "en": "\"I suppose we should invite Mr. and Mrs. Allan over for tea soon,\" Marilla said thoughtfully. \"They have visited almost everywhere except here. Let me see—next Wednesday would be a good day. Don't breathe a word of this to Matthew, though. If he knew they were coming, he'd find some excuse to stay away all day. He had grown so used to Mr. Bentley that he felt comfortable around him, but getting to know a new minister will be tough for him. And a new minister's wife will scare him half to death!\"",
+      "ko": "\"우리도 조만간 알랜 목사님 내외를 차 대접에 초대해야겠구나.\" 마릴라가 생각에 잠겨 말했어요. \"다른 집은 거의 다 가 보셨는데 우리 집만 빼먹었잖아. 어디 보자, 다음 주 수요일쯤이 좋겠네. 그런데 매슈에겐 한마디도 하지 마라. 두 분이 오신다는 걸 알면 그날 하루 종일 밖에 나갈 핑계를 만들어 낼 테니까. 벤틀리 목사님에겐 워낙 익숙해져서 편해했는데, 새 목사님이랑 새로 사귀는 건 아주 버거워할 거야. 게다가 새 사모님까지 오시면 아예 겁을 먹고 기절할걸!\"",
+      "vocab": [
+        {
+          "lemma": "invite",
+          "level": "중학필수",
+          "meaning": "초대하다",
+          "pos": "동사",
+          "tip": "명사형은 invitation(초대, 초대장)이에요.",
+          "word": "invite"
+        },
+        {
+          "lemma": "excuse",
+          "level": "중학필수",
+          "meaning": "핑계, 변명",
+          "pos": "명사",
+          "tip": "동사로는 '용서하다', 명사로는 '핑계'라는 뜻으로 많이 써요.",
+          "word": "excuse"
+        },
+        {
+          "lemma": "comfortable",
+          "level": "중학필수",
+          "meaning": "편안한",
+          "pos": "형용사",
+          "tip": "몸이나 마음이 긴장되지 않고 편안한 상태를 말해요.",
+          "word": "comfortable"
+        }
+      ]
+    },
+    {
+      "en": "\"I'll guard the secret with my life,\" Anne promised. \"Oh, Marilla, will you let me bake a cake for the occasion? I'd love to do something special for Mrs. Allan, and you know I can bake a pretty good cake now.\"",
+      "ko": "\"목숨 걸고 비밀을 지킬게요.\" 앤이 장담했어요. \"근데 마릴라, 그 특별한 날을 위해서 제가 케이크를 구워도 될까요? 사모님을 위해 뭔가 해 드리고 싶어요. 이제 저도 케이크 꽤 잘 굽는 거 아시잖아요.\"",
+      "vocab": [
+        {
+          "lemma": "guard",
+          "level": "중학필수",
+          "meaning": "지키다, 보호하다",
+          "pos": "동사",
+          "tip": "명사로 '경비원', 동사로 '지키다' 둘 다 자주 써요.",
+          "word": "guard"
+        },
+        {
+          "lemma": "occasion",
+          "level": "수능빈출",
+          "meaning": "특별한 날, 행사",
+          "pos": "명사",
+          "tip": "단순한 날이 아니라 의미 있는 자리나 행사를 말할 때 써요.",
+          "word": "occasion"
+        }
+      ]
+    },
+    {
+      "en": "\"You can make a layer cake,\" Marilla promised.",
+      "ko": "\"그래, 레이어 케이크를 만들어 보렴.\" 마릴라가 허락했어요.",
+      "vocab": [
+        {
+          "lemma": "layer",
+          "level": "고1핵심",
+          "meaning": "층, 겹",
+          "pos": "명사",
+          "tip": "시트가 여러 층으로 쌓인 케이크를 layer cake라고 불러요.",
+          "word": "layer"
+        },
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속하다, 허락하다",
+          "pos": "동사",
+          "tip": "여기서는 요청을 받아들여 '허락하다'라는 뜻으로 쓰였어요.",
+          "word": "promised"
+        }
+      ]
+    },
+    {
+      "en": "On Monday and Tuesday, big preparations filled Green Gables. Inviting the minister and his wife for tea was a serious, important event, and Marilla was determined not to be outdone by any housekeeper in Avonlea. Anne was bursting with excitement and joy. On Tuesday evening at dusk, she talked all about it with Diana. They sat on the big red stones by the Dryad's Bubble and dipped small twigs into fir tree sap to make swirling rainbows on the water.",
+      "ko": "월요일과 화요일 이틀 동안 초록 지붕 집은 손님맞이 준비로 온통 들썩였어요. 목사님 부부를 차에 초대하는 건 아주 중대하고 뜻깊은 행사였기에, 마릴라는 애번리의 어느 주부에게도 뒤지지 않겠다고 단단히 결심했죠. 앤은 들뜨고 기쁜 마음에 어쩔 줄 몰랐어요. 화요일 해 질 녘, 앤은 다이애나와 함께 '요정의 샘' 옆 커다란 붉은 바위에 나란히 앉아 이 이야기를 실컷 나누었어요. 작은 나뭇가지에 전나무 진액을 찍어 물 위에 무지갯빛 물결을 그려 가면서요.",
+      "vocab": [
+        {
+          "lemma": "preparation",
+          "level": "고1핵심",
+          "meaning": "준비",
+          "pos": "명사",
+          "tip": "prepare(준비하다)의 명사형으로, 여러 준비 과정일 땐 복수형으로 자주 써요.",
+          "word": "preparations"
+        },
+        {
+          "lemma": "determined",
+          "level": "수능빈출",
+          "meaning": "단단히 결심한",
+          "pos": "형용사",
+          "tip": "be determined to V는 '~하기로 굳게 결심하다'라는 필수 표현이에요.",
+          "word": "determined"
+        },
+        {
+          "lemma": "excitement",
+          "level": "중학필수",
+          "meaning": "흥분, 설렘",
+          "pos": "명사",
+          "tip": "excite(흥분시키다)에 -ment가 붙은 명사예요.",
+          "word": "excitement"
+        },
+        {
+          "lemma": "dusk",
+          "level": "고1핵심",
+          "meaning": "해 질 녘, 땅거미",
+          "pos": "명사",
+          "tip": "반대말은 dawn(새벽, 동틀 녘)이에요!",
+          "word": "dusk"
+        }
+      ]
+    },
+    {
+      "en": "“Everything is ready, Diana, except for my cake, which I’ll make in the morning, and Marilla’s biscuits, which she’ll bake right before teatime. I promise you, Diana, Marilla and I have had a busy two days. Inviting the minister’s family to tea is such a big responsibility! I’ve never experienced anything like it before. You really should see our pantry—it’s an amazing sight. We’re serving jellied chicken, cold tongue, and both red and yellow jelly. We also have whipped cream, lemon pie, cherry pie, three kinds of cookies, fruit cake, and Marilla’s famous yellow plum jam that she saves especially for ministers. On top of that, there’s pound cake, layer cake, biscuits, and both fresh and day-old bread. That’s just in case Mr. Allan has stomach trouble and can’t eat fresh bread. Mrs. Lynde says ministers often have weak stomachs, though I don’t think Mr. Allan has been a minister long enough for that to happen. Still, I get chills just thinking about my layer cake. Oh, Diana, what if it turns out badly? Last night I dreamed that a scary goblin with a giant layer cake for a head chased me everywhere!”",
+      "ko": "\"다이애나, 내일 아침에 내가 구울 케이크랑 티타임 직전에 마릴라가 구울 비스킷만 빼면 모든 준비가 끝났어. 진짜라니까, 마릴라랑 나랑 이틀 동안 눈코 뜰 새 없이 바빴어. 목사님 댁 식구들을 차 마시는 자리에 초대하는 건 정말 어마어마한 책임감이 따르는 일이야! 살면서 이런 경험은 처음 해 봐. 우리 집 식료품 창고 좀 봐야 하는데—진짜 입이 떡 벌어질 정도야. 닭고기 젤리 요리, 차가운 우설, 빨간색·노란색 젤리 두 종류도 나오고. 거기에 휘핑크림, 레몬 파이, 체리 파이, 쿠키 세 종류, 과일 케이크, 그리고 마릴라가 목사님들 오실 때만 특별히 아껴 두는 그 유명한 노란 자두 잼까지 있어. 게다가 파운드케이크, 레이어 케이크, 비스킷에다 갓 구운 빵이랑 하루 지난 빵도 둘 다 준비했어. 앨런 목사님이 속이 불편하셔서 갓 구운 빵을 못 드실까 봐 대비한 거지. 린드 아주머니 말씀으로는 목사님들이 위장이 약한 경우가 많다는데, 앨런 목사님은 목사 되신 지가 그렇게 오래되지 않아서 아직 괜찮지 않을까 싶어. 그래도 내 레이어 케이크 생각만 하면 등골이 오싹해. 어떡해, 다이애나, 만약 케이크가 망하면 어쩌지? 어젯밤엔 커다란 레이어 케이크를 머리에 단 무서운 도깨비가 날 사방으로 쫓아오는 꿈까지 꿨다니까!\"",
+      "vocab": [
+        {
+          "lemma": "responsibility",
+          "level": "고1핵심",
+          "meaning": "책임, 책무",
+          "pos": "명사",
+          "tip": "responsible(책임감 있는)의 명사형이에요.",
+          "word": "responsibility"
+        },
+        {
+          "lemma": "experience",
+          "level": "중학필수",
+          "meaning": "경험하다",
+          "pos": "동사",
+          "tip": "명사 '경험'뿐 아니라 동사 '경험하다'로도 자주 쓰여요.",
+          "word": "experienced"
+        },
+        {
+          "lemma": "on top of that",
+          "level": "고1핵심",
+          "meaning": "게다가, 그 위에",
+          "pos": "숙어",
+          "tip": "앞 내용에 무언가를 덧붙일 때 쓰는 유용한 연결 표현이에요.",
+          "word": "On top of that"
+        },
+        {
+          "lemma": "in case",
+          "level": "수능빈출",
+          "meaning": "~할 경우에 대비해",
+          "pos": "숙어",
+          "tip": "'~할지도 모르니 대비해서'라는 뜻으로 뒤에 주어+동사가 와요.",
+          "word": "in case"
+        }
+      ]
+    },
+    {
+      "en": "“It’ll turn out great, don’t worry,” Diana said warmly. She was always such a comforting friend. “I’m sure it will be wonderful. That piece of cake you made for our lunch in Idlewild two weeks ago was absolutely delicious.”",
+      "ko": "\"분명 잘 될 거야, 걱정 마.\" 다이애나가 다정하게 달래 주었다. 다이애나는 언제나 이렇게 마음을 편하게 해 주는 친구였다. \"틀림없이 훌륭할 거야. 2주 전에 아이들과일드에서 점심으로 먹었던 네 케이크 한 조각도 정말 끝내주게 맛있었잖아.\"",
+      "vocab": [
+        {
+          "lemma": "turn out",
+          "level": "수능빈출",
+          "meaning": "(결과가) ~하게 되다, 판명되다",
+          "pos": "숙어",
+          "tip": "결과를 말할 때 독해에서 아주 자주 나오는 필수 숙어예요.",
+          "word": "turn out"
+        },
+        {
+          "lemma": "comfort",
+          "level": "고1핵심",
+          "meaning": "위로가 되는, 마음을 편하게 해 주는",
+          "pos": "형용사",
+          "tip": "comfort(위로하다)에 -ing가 붙어 '위로를 주는'이라는 형용사가 됐어요.",
+          "word": "comforting"
+        },
+        {
+          "lemma": "absolutely",
+          "level": "고1핵심",
+          "meaning": "완전히, 틀림없이, 정말로",
+          "pos": "부사",
+          "tip": "형용사 앞에서 '완전히, 절대적으로'라고 강조할 때 씁니다.",
+          "word": "absolutely"
+        }
+      ]
+    },
+    {
+      "en": "“Yes, but cakes have a terrible habit of going wrong right when you want them to be perfect,” Anne sighed, floating a pretty twig in the water. “Anyway, I’ll just have to trust to luck and be careful not to forget the flour. Oh, look, Diana, what a lovely rainbow! Do you think the forest spirit, the dryad, will come out after we leave and wear it as a scarf?”",
+      "ko": "\"응, 그런데 케이크란 게 꼭 완벽하길 바랄 때면 영락없이 망가지는 고약한 버릇이 있단 말이야.\" 앤은 물 위에 예쁜 나뭇가지 하나를 띄우며 한숨을 쉬었다. \"어쨌든 하늘에 맡기고 밀가루 넣는 것만 까먹지 않게 조심해야지. 어머, 저기 봐, 다이애나! 정말 예쁜 무지개다! 우리가 가고 나면 숲의 요정 드라이어드가 나와서 저걸 목도리처럼 두를까?\"",
+      "vocab": [
+        {
+          "lemma": "habit",
+          "level": "중학필수",
+          "meaning": "버릇, 습관",
+          "pos": "명사",
+          "tip": "have a habit of -ing는 '~하는 버릇이 있다'는 표현이에요.",
+          "word": "habit"
+        },
+        {
+          "lemma": "go wrong",
+          "level": "중학필수",
+          "meaning": "잘못되다, 엉망이 되다",
+          "pos": "숙어",
+          "tip": "go + 형용사(wrong, bad 등)는 '~한 상태가 되다'라는 뜻이에요.",
+          "word": "going wrong"
+        },
+        {
+          "lemma": "careful",
+          "level": "중학필수",
+          "meaning": "조심하는, 주의 깊은",
+          "pos": "형용사",
+          "tip": "be careful not to+동사원형은 '~하지 않도록 조심하다'예요.",
+          "word": "careful"
+        }
+      ]
+    },
+    {
+      "en": "“You know there’s no such thing as a dryad,” Diana replied. Her mother had found out about the Haunted Wood and had been really angry about it. As a result, Diana had stopped playing those imaginative games. She no longer thought it was wise to believe even in harmless forest spirits.",
+      "ko": "\"드라이어드 같은 건 없다는 거 너도 알잖아.\" 다이애나가 대답했다. 다이애나의 어머니가 '유령의 숲' 소동을 알아차리고 단단히 화를 내셨던 것이다. 그 일 때문에 다이애나는 그런 상상의 놀이를 딱 끊었고, 아무리 해롭지 않은 숲의 요정이라도 믿는 건 현명하지 못하다고 생각하게 되었다.",
+      "vocab": [
+        {
+          "lemma": "as a result",
+          "level": "중학필수",
+          "meaning": "그 결과로",
+          "pos": "숙어",
+          "tip": "앞 문장의 원인과 뒷 문장의 결과를 이어 주는 연결어예요.",
+          "word": "As a result"
+        },
+        {
+          "lemma": "imaginative",
+          "level": "수능빈출",
+          "meaning": "상상력이 풍부한, 상상의",
+          "pos": "형용사",
+          "tip": "imaginary(가상의), imaginable(상상할 수 있는)과 구분해서 외워 두세요!",
+          "word": "imaginative"
+        },
+        {
+          "lemma": "harmless",
+          "level": "고1핵심",
+          "meaning": "해가 없는, 무해한",
+          "pos": "형용사",
+          "tip": "harm(해) + -less(~가 없는) = 해가 없는.",
+          "word": "harmless"
+        }
+      ]
+    },
+    {
+      "en": "“But it’s so easy to imagine she’s real,” Anne said. “Every night before bed, I look out my window and wonder if the dryad is sitting right here, combing her hair with the spring as a mirror. Sometimes I even search for her footprints in the morning dew. Oh, Diana, don’t give up your belief in the dryad!”",
+      "ko": "\"하지만 있다고 상상하는 건 너무 쉬운걸.\" 앤이 말했다. \"매일 밤 잠들기 전에 창밖을 내다보면서, 혹시 드라이어드가 바로 여기에 앉아 샘물을 거울 삼아 머리를 빗고 있지 않을까 생각해. 가끔은 아침 이슬 속에서 요정의 발자국도 찾아보거든. 제발, 다이애나, 드라이어드에 대한 믿음을 포기하지 마!\"",
+      "vocab": [
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "명사형은 imagination(상상력)이에요.",
+          "word": "imagine"
+        },
+        {
+          "lemma": "wonder",
+          "level": "중학필수",
+          "meaning": "궁금해하다, ~일까 생각하다",
+          "pos": "동사",
+          "tip": "wonder if ~는 '~인지 아닌지 궁금해하다'라는 뜻으로 자주 쓰여요.",
+          "word": "wonder"
+        },
+        {
+          "lemma": "give up",
+          "level": "중학필수",
+          "meaning": "포기하다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "give up"
+        },
+        {
+          "lemma": "belief",
+          "level": "고1핵심",
+          "meaning": "믿음, 신념",
+          "pos": "명사",
+          "tip": "believe(믿다)의 명사형이에요.",
+          "word": "belief"
+        }
+      ]
+    },
+    {
+      "en": "Wednesday morning arrived. Anne woke up at sunrise because she was too excited to sleep. She had caught a bad cold from playing in the spring the evening before. Still, nothing could stop her excitement about baking that morning, except maybe a serious illness. After breakfast, she started making her cake. When she finally closed the oven door, she took a long, deep breath.",
+      "ko": "드디어 수요일 아침이 밝았다. 앤은 너무 신이 나서 잠이 안 오는 바람에 해가 뜨자마자 일어났다. 전날 저녁 샘물에서 첨벙거리다 지독한 코감기에 걸리고 말았지만, 어지간히 큰 병에 걸리지 않고서야 그날 아침 요리하겠다는 앤의 열정을 막을 수 없었다. 아침을 먹자마자 앤은 케이크 만들기에 돌입했다. 마침내 오븐 문을 닫았을 때, 앤은 길고 깊은 숨을 내쉬었다.",
+      "vocab": [
+        {
+          "lemma": "arrive",
+          "level": "중학필수",
+          "meaning": "도착하다, (시간이) 찾아오다",
+          "pos": "동사",
+          "tip": "시간이나 계절이 주어일 때는 '(때가) 오다'라고 해석하면 자연스러워요.",
+          "word": "arrived"
+        },
+        {
+          "lemma": "excited",
+          "level": "중학필수",
+          "meaning": "신난, 흥분한",
+          "pos": "형용사",
+          "tip": "too ~ to ...는 '너무 ~해서 ...할 수 없다'라는 뜻이에요.",
+          "word": "excited"
+        },
+        {
+          "lemma": "serious",
+          "level": "중학필수",
+          "meaning": "심각한, 심한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "serious"
+        },
+        {
+          "lemma": "illness",
+          "level": "고1핵심",
+          "meaning": "병, 질환",
+          "pos": "명사",
+          "tip": "ill(아픈) + -ness(명사 접미사) = 병.",
+          "word": "illness"
+        }
+      ]
+    },
+    {
+      "en": "“I’m sure I didn’t forget anything this time, Marilla. But do you think it will rise? What if the baking powder isn’t good? I took it from the new can. Mrs. Lynde says you can never trust baking powder nowadays because companies mix cheap things into everything. She says the government should step in, though a Tory government never will. Marilla, what if that cake doesn’t rise?”",
+      "ko": "\"이번엔 빠뜨린 게 하나도 없는 게 확실해요, 마릴라. 그런데 케이크가 잘 부풀어 오를까요? 만약 베이킹파우더가 안 좋은 거면 어떡하죠? 새 통에서 꺼내 쓰긴 했는데. 린드 아주머니 말씀으로는 요즘엔 온갖 것에 값싼 재료를 섞어 팔아서 베이킹파우더도 믿을 수가 없대요. 정부가 나서서 단속해야 하는데, 보수당 정부는 절대 안 할 거라지 뭐예요. 마릴라, 저 케이크가 안 부풀면 어쩌죠?\"",
+      "vocab": [
+        {
+          "lemma": "trust",
+          "level": "중학필수",
+          "meaning": "신뢰하다, 믿다",
+          "pos": "동사",
+          "tip": "",
+          "word": "trust"
+        },
+        {
+          "lemma": "nowadays",
+          "level": "고1핵심",
+          "meaning": "요즘에는",
+          "pos": "부사",
+          "tip": "과거와 비교해 '요즘 세상에는'이라고 말할 때 씁니다.",
+          "word": "nowadays"
+        },
+        {
+          "lemma": "government",
+          "level": "중학필수",
+          "meaning": "정부",
+          "pos": "명사",
+          "tip": "govern(다스리다)의 명사형이에요.",
+          "word": "government"
+        }
+      ]
+    },
+    {
+      "en": "“We’ll have plenty of food even without it,” Marilla replied in her usual calm, practical way.",
+      "ko": "\"그거 없어도 먹을 건 차고 넘친다.\" 마릴라는 평소처럼 차분하고 현실적인 말투로 대꾸했다.",
+      "vocab": [
+        {
+          "lemma": "plenty of",
+          "level": "중학필수",
+          "meaning": "많은, 충분한",
+          "pos": "숙어",
+          "tip": "셀 수 있는 명사와 셀 수 없는 명사 둘 다 앞에 올 수 있어요.",
+          "word": "plenty of"
+        },
+        {
+          "lemma": "practical",
+          "level": "수능빈출",
+          "meaning": "실용적인, 현실적인",
+          "pos": "형용사",
+          "tip": "practice(실천/연습)에서 나온 형용사로 수능 독해 단골 단어예요.",
+          "word": "practical"
+        }
+      ]
+    },
+    {
+      "en": "The cake did rise, however, and came out of the oven as light and soft as golden foam. Glowing with joy, Anne put the layers together with bright red jelly. In her imagination, she already saw Mrs. Allan eating it and maybe even asking for another piece!",
+      "ko": "하지만 케이크는 보란 듯이 부풀어 올라 황금빛 거품처럼 가볍고 폭신폭신하게 구워져 나왔다. 기쁨으로 얼굴이 발그레해진 앤은 루비처럼 빨간 젤리를 층층이 발라 케이크를 완성했다. 상상의 나래 속에서 앤은 이미 앨런 사모님이 케이크를 드시고 한 조각 더 달라고 하시는 모습까지 그려 보고 있었다!",
+      "vocab": [
+        {
+          "lemma": "however",
+          "level": "중학필수",
+          "meaning": "하지만, 그러나",
+          "pos": "부사",
+          "tip": "문장 중간에 쉼표와 함께 들어가도 '그러나'라고 먼저 연결해 해석해요.",
+          "word": "however"
+        },
+        {
+          "lemma": "layer",
+          "level": "고1핵심",
+          "meaning": "층, 겹",
+          "pos": "명사",
+          "tip": "",
+          "word": "layers"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력, 상상",
+          "pos": "명사",
+          "tip": "",
+          "word": "imagination"
+        }
+      ]
+    },
+    {
+      "en": "“You’ll use the best tea set, of course, Marilla,” Anne said. “Can I decorate the table with ferns and wild roses?”",
+      "ko": "\"당연히 제일 좋은 찻잔 세트를 쓰실 거죠, 마릴라?\" 앤이 말했다. \"제가 양치식물이랑 들장미로 식탁을 꾸며도 될까요?\"",
+      "vocab": [
+        {
+          "lemma": "of course",
+          "level": "중학필수",
+          "meaning": "물론, 당연히",
+          "pos": "숙어",
+          "tip": "",
+          "word": "of course"
+        },
+        {
+          "lemma": "decorate",
+          "level": "고1핵심",
+          "meaning": "장식하다, 꾸미다",
+          "pos": "동사",
+          "tip": "명사형은 decoration(장식)이에요.",
+          "word": "decorate"
+        }
+      ]
+    },
+    {
+      "en": "“I think that’s complete nonsense,” Marilla sniffed. “In my opinion, the food is what matters, not silly, fancy decorations.”",
+      "ko": "\"그건 다 쓸데없는 짓이야.\" 마릴라가 코웃음을 쳤다. \"내 생각엔 중요한 건 음식이지, 그따위 요란한 장식이 아니란다.\"",
+      "vocab": [
+        {
+          "lemma": "in one's opinion",
+          "level": "중학필수",
+          "meaning": "내 생각에는, 내 의견으로는",
+          "pos": "숙어",
+          "tip": "자신의 생각을 말할 때 쓰는 기본 표현이에요.",
+          "word": "In my opinion"
+        },
+        {
+          "lemma": "matter",
+          "level": "수능빈출",
+          "meaning": "중요하다",
+          "pos": "동사",
+          "tip": "명사 '문제/물질'뿐 아니라 동사 '중요하다'로 정말 많이 나와요!",
+          "word": "matters"
+        },
+        {
+          "lemma": "decoration",
+          "level": "고1핵심",
+          "meaning": "장식, 장식품",
+          "pos": "명사",
+          "tip": "",
+          "word": "decorations"
+        }
+      ]
+    },
+    {
+      "en": "“Mrs. Barry decorated her own table,” said Anne, using a clever little trick. “And the minister gave her a wonderful compliment. He said it was a feast for the eyes as well as for the taste.”",
+      "ko": "\"배리 아주머니 댁에서도 식탁을 장식하셨거든요.\" 앤은 살짝 약삭빠른 꾀를 내어 말했다. \"그랬더니 목사님이 아주 멋지게 칭찬하셨대요. 입뿐만 아니라 눈까지 즐거운 잔치라고 하셨다니까요.\"",
+      "vocab": [
+        {
+          "lemma": "clever",
+          "level": "중학필수",
+          "meaning": "영리한, 재치 있는",
+          "pos": "형용사",
+          "tip": "",
+          "word": "clever"
+        },
+        {
+          "lemma": "compliment",
+          "level": "수능빈출",
+          "meaning": "칭찬",
+          "pos": "명사",
+          "tip": "complement(보완하다)와 철자(i vs e)를 헷갈리지 않게 주의하세요!",
+          "word": "compliment"
+        },
+        {
+          "lemma": "as well as",
+          "level": "중학필수",
+          "meaning": "~뿐만 아니라",
+          "pos": "숙어",
+          "tip": "B as well as A는 'A뿐만 아니라 B도'라는 뜻으로, 뒤에 나오는 A가 먼저 해석돼요.",
+          "word": "as well as"
+        }
+      ]
+    },
+    {
+      "en": "“Well, do whatever you want,” said Marilla, who was determined not to be outdone by Mrs. Barry or anyone else. “Just make sure you leave enough room for the dishes and the food.”",
+      "ko": "\"그래, 네 마음대로 하렴.\" 배리 부인이나 그 누구에게도 지고 싶지 않았던 마릴라가 단단히 마음먹고 말했다. \"대신 그릇이랑 음식 놓을 자리는 충분히 남겨 둬야 한다.\"",
+      "vocab": [
+        {
+          "lemma": "determined",
+          "level": "수능빈출",
+          "meaning": "단단히 결심한, 단호한",
+          "pos": "형용사",
+          "tip": "be determined to+동사원형은 '~하기로 단단히 결심하다'라는 뜻이에요.",
+          "word": "determined"
+        },
+        {
+          "lemma": "make sure",
+          "level": "중학필수",
+          "meaning": "반드시 ~하다, 확인하다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "make sure"
+        },
+        {
+          "lemma": "enough",
+          "level": "중학필수",
+          "meaning": "충분한",
+          "pos": "형용사",
+          "tip": "명사 앞에서는 명사를 꾸며 주고, 형용사/부사 뒤에서는 '충분히'라는 뜻으로 쓰여요.",
+          "word": "enough"
+        }
+      ]
+    },
+    {
+      "en": "Anne put all her effort into decorating the table so that it would easily beat Mrs. Barry’s. With plenty of roses, ferns, and her own artistic taste, she made the tea table look truly gorgeous. When the minister and his wife sat down, they both exclaimed in amazement at how lovely it was.",
+      "ko": "앤은 배리 아주머니네 식탁 따위는 명함도 못 내밀 만큼 멋지게 꾸미려고 온 힘을 쏟아부었다. 장미와 양치식물이 넉넉한 데다 앤 특유의 예술적 감각까지 더해지니, 찻상은 그야말로 황홀한 작품이 되었다. 목사님 내외가 자리에 앉자마자 두 사람 다 어쩜 이렇게 아름답냐며 감탄을 터뜨렸다.",
+      "vocab": [
+        {
+          "lemma": "effort",
+          "level": "중학필수",
+          "meaning": "노력",
+          "pos": "명사",
+          "tip": "put effort into ~는 '~에 노력을 쏟다'라는 뜻이에요.",
+          "word": "effort"
+        },
+        {
+          "lemma": "taste",
+          "level": "고1핵심",
+          "meaning": "(미적) 취향, 안목",
+          "pos": "명사",
+          "tip": "음식의 '맛'이라는 뜻 외에 예술이나 패션의 '안목, 취향'이라는 뜻도 있어요.",
+          "word": "taste"
+        },
+        {
+          "lemma": "exclaim",
+          "level": "고1핵심",
+          "meaning": "감탄하다, 외치다",
+          "pos": "동사",
+          "tip": "",
+          "word": "exclaimed"
+        },
+        {
+          "lemma": "amazement",
+          "level": "고1핵심",
+          "meaning": "놀라움, 감탄",
+          "pos": "명사",
+          "tip": "amaze(놀라게 하다)의 명사형이에요.",
+          "word": "amazement"
+        }
+      ]
+    },
+    {
+      "en": "“Anne did all of this,” Marilla said honestly, giving her fair credit. Anne felt that Mrs. Allan’s approving smile brought her almost too much happiness for this world.",
+      "ko": "\"다 앤이 한 거랍니다.\" 마릴라는 엄격하지만 공평하게 앤의 공을 인정해 주었다. 앤은 앨런 사모님의 흡족한 미소를 보며 이 세상에서 누리기엔 너무 벅찬 행복이라고 느꼈다.",
+      "vocab": [
+        {
+          "lemma": "honestly",
+          "level": "중학필수",
+          "meaning": "솔직히, 정직하게",
+          "pos": "부사",
+          "tip": "",
+          "word": "honestly"
+        },
+        {
+          "lemma": "credit",
+          "level": "수능빈출",
+          "meaning": "공로, 칭찬, 신용",
+          "pos": "명사",
+          "tip": "give someone credit은 '누군가의 공로를 인정해 주다'라는 뜻이에요.",
+          "word": "credit"
+        },
+        {
+          "lemma": "happiness",
+          "level": "중학필수",
+          "meaning": "행복",
+          "pos": "명사",
+          "tip": "",
+          "word": "happiness"
+        }
+      ]
+    },
+    {
+      "en": "Matthew was there too, though only Anne knew how she had persuaded him to join the party. He had been so shy and nervous that Marilla had completely given up on him. However, Anne managed him so well that he sat at the table in his best suit and white collar. He even had a surprisingly interesting conversation with the minister! He never said a single word to Mrs. Allan, of course, but nobody really expected him to.",
+      "ko": "매슈도 그 자리에 있었는데, 어떻게 그를 구슬려서 이 자리에 앉혔는지는 오직 하늘과 앤만 알 일이었다. 매슈가 워낙 수줍어하고 안절부절못해서 마릴라는 아예 포기한 상태였지만, 앤이 매슈를 얼마나 잘 다독였는지 제일 좋은 양복에 하얀 칼라까지 챙겨 입고 앉아 목사님과 제법 재미있는 대화까지 나누었다! 물론 앨런 사모님한테는 한마디도 못 건넸지만, 애초에 그건 아무도 기대하지 않았던 일이다.",
+      "vocab": [
+        {
+          "lemma": "persuade",
+          "level": "수능빈출",
+          "meaning": "설득하다",
+          "pos": "동사",
+          "tip": "persuade A to B는 'A를 설득해 B하게 하다'라는 구문으로 자주 나와요.",
+          "word": "persuaded"
+        },
+        {
+          "lemma": "nervous",
+          "level": "중학필수",
+          "meaning": "긴장한, 불안해하는",
+          "pos": "형용사",
+          "tip": "",
+          "word": "nervous"
+        },
+        {
+          "lemma": "conversation",
+          "level": "중학필수",
+          "meaning": "대화",
+          "pos": "명사",
+          "tip": "have a conversation with ~는 '~와 대화를 나누다'예요.",
+          "word": "conversation"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "기대하다, 예상하다",
+          "pos": "동사",
+          "tip": "",
+          "word": "expected"
+        }
+      ]
+    },
+    {
+      "en": "Everything went smoothly and happily until Anne’s layer cake was passed around. Mrs. Allan, whose plate was already full of amazing dishes, politely refused it. Seeing the disappointment on Anne’s face, however, Marilla smiled and said, “Oh, you must take a piece of this, Mrs. Allan. Anne made it especially for you.”",
+      "ko": "앤의 레이어 케이크가 돌기 전까지는 모든 게 결혼식 날처럼 흥겹고 순조로웠다. 이미 접시에 온갖 맛있는 음식을 산더미처럼 담은 앨런 사모님은 정중하게 사양했다. 하지만 앤의 얼굴에 실망한 기색이 역력한 것을 본 마릴라가 미소 지으며 말했다. \"아이, 사모님, 이건 꼭 한 조각 드셔 보셔야 해요. 앤이 사모님 드시라고 특별히 만든 거거든요.\"",
+      "vocab": [
+        {
+          "lemma": "smoothly",
+          "level": "고1핵심",
+          "meaning": "순조롭게, 매끄럽게",
+          "pos": "부사",
+          "tip": "",
+          "word": "smoothly"
+        },
+        {
+          "lemma": "politely",
+          "level": "중학필수",
+          "meaning": "정중하게, 예의 바르게",
+          "pos": "부사",
+          "tip": "형용사 polite(예의 바른)의 부사형이에요.",
+          "word": "politely"
+        },
+        {
+          "lemma": "refuse",
+          "level": "고1핵심",
+          "meaning": "거절하다, 사양하다",
+          "pos": "동사",
+          "tip": "뒤에 to부정사를 취해 'refuse to do(~하기를 거절하다)'로도 많이 써요.",
+          "word": "refused"
+        },
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망, 실망감",
+          "pos": "명사",
+          "tip": "disappoint(실망시키다)의 명사형이에요.",
+          "word": "disappointment"
+        }
+      ]
+    },
+    {
+      "en": "“In that case, I simply must try it,” Mrs. Allan laughed. She took a nice, thick slice, and the minister and Marilla did the same.",
+      "ko": "\"그렇다면 무조건 맛을 봐야죠.\" 앨런 사모님이 웃으며 대답했다. 사모님은 도톰하고 먹음직스러운 케이크 한 조각을 덜어 갔고, 목사님과 마릴라도 똑같이 한 조각씩 집었다.",
+      "vocab": [
+        {
+          "lemma": "in that case",
+          "level": "중학필수",
+          "meaning": "그렇다면, 그런 경우라면",
+          "pos": "숙어",
+          "tip": "",
+          "word": "In that case"
+        },
+        {
+          "lemma": "simply",
+          "level": "중학필수",
+          "meaning": "그야말로, 단순히",
+          "pos": "부사",
+          "tip": "must 앞에서 '정말로, 꼭'이라는 강조의 느낌으로 쓰였어요.",
+          "word": "simply"
+        },
+        {
+          "lemma": "slice",
+          "level": "중학필수",
+          "meaning": "(얇게 자른) 조각",
+          "pos": "명사",
+          "tip": "케이크·빵·피자 등의 '한 조각'을 말할 때 잘 어울려요.",
+          "word": "slice"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Allan took a bite, and a very strange expression crossed her face. Still, she didn’t say a word and kept on eating politely. Marilla noticed her look and quickly tasted the cake herself. “Anne Shirley!” she cried out. “What on earth did you put into that cake?”",
+      "ko": "앨런 사모님이 케이크를 한 입 베어 물자 얼굴에 아주 묘한 표정이 스쳐 지나갔다. 하지만 사모님은 아무 말도 하지 않고 묵묵히 계속 드셨다. 그 표정을 눈치챈 마릴라가 서둘러 케이크를 맛보더니 화들짝 놀랐다. \"앤 셜리!\" 마릴라가 소리쳤다. \"대체 이 케이크에 뭘 집어넣은 거니?\"",
+      "vocab": [
+        {
+          "lemma": "expression",
+          "level": "중학필수",
+          "meaning": "표정, 표현",
+          "pos": "명사",
+          "tip": "글의 맥락에 따라 '얼굴 표정'과 '말의 표현' 두 가지 뜻으로 쓰여요.",
+          "word": "expression"
+        },
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 눈치채다",
+          "pos": "동사",
+          "tip": "",
+          "word": "noticed"
+        },
+        {
+          "lemma": "on earth",
+          "level": "고1핵심",
+          "meaning": "(의문사 뒤에서) 도대체",
+          "pos": "숙어",
+          "tip": "What/Why/Where on earth...? 처럼 놀라거나 화났을 때 의문사를 강조해요.",
+          "word": "on earth"
+        }
+      ]
+    },
+    {
+      "en": "“Nothing except what the recipe said, Marilla!” Anne cried, looking terrified. “Oh, isn’t it good?”",
+      "ko": "\"조리법에 적힌 것 말고는 아무것도 안 넣었어요, 마릴라!\" 앤이 겁에 질린 얼굴로 외쳤다. \"어머, 맛이 없나요?\"",
+      "vocab": [
+        {
+          "lemma": "recipe",
+          "level": "중학필수",
+          "meaning": "요리법, 조리법",
+          "pos": "명사",
+          "tip": "발음은 [레서피]로 읽어요.",
+          "word": "recipe"
+        },
+        {
+          "lemma": "terrified",
+          "level": "고1핵심",
+          "meaning": "겁에 질린, 무서워하는",
+          "pos": "형용사",
+          "tip": "scared보다 훨씬 더 크게 놀라고 두려워하는 느낌이에요.",
+          "word": "terrified"
+        }
+      ]
+    },
+    {
+      "en": "“Good? It’s simply awful! Mr. Allan, please don’t try to eat it. Anne, taste it yourself. What flavoring did you use?”",
+      "ko": "\"맛이 없냐고? 이건 도저히 못 먹을 지경이야! 목사님, 억지로 드시지 마세요. 앤, 네가 직접 맛 좀 봐. 무슨 향료를 넣은 거니?\"",
+      "vocab": [
+        {
+          "lemma": "awful",
+          "level": "중학필수",
+          "meaning": "끔찍한, 지독한",
+          "pos": "형용사",
+          "tip": "awesome(멋진)과 헷갈리기 쉬우니 주의! awful은 '아주 나쁜' 뜻이에요.",
+          "word": "awful"
+        },
+        {
+          "lemma": "taste",
+          "level": "중학필수",
+          "meaning": "맛보다",
+          "pos": "동사",
+          "tip": "",
+          "word": "taste"
+        },
+        {
+          "lemma": "flavoring",
+          "level": "고1핵심",
+          "meaning": "향료, 조미료",
+          "pos": "명사",
+          "tip": "flavor(맛/향)에서 나온 말로 음식에 향을 내는 재료를 뜻해요.",
+          "word": "flavoring"
+        }
+      ]
+    },
+    {
+      "en": "“Vanilla,” Anne answered, her face turning bright red with deep embarrassment after tasting a bite. “Only vanilla! Oh, Marilla, it must have been the baking powder. I had my doubts about that bak—”",
+      "ko": "\"바닐라요.\" 케이크를 한 입 맛본 앤의 얼굴이 깊은 창피함에 새빨갛게 달아올랐다. \"딱 바닐라만 넣었어요! 아, 마릴라, 분명 베이킹파우더 때문이에요. 제가 그 베이킹파우더가 영 수상하다 했—\"",
+      "vocab": [
+        {
+          "lemma": "embarrassment",
+          "level": "수능빈출",
+          "meaning": "당혹감, 창피함",
+          "pos": "명사",
+          "tip": "embarrass(당황하게 하다)의 명사형. r 두 개, s 두 개 철자 주의!",
+          "word": "embarrassment"
+        },
+        {
+          "lemma": "bite",
+          "level": "중학필수",
+          "meaning": "한 입",
+          "pos": "명사",
+          "tip": "",
+          "word": "bite"
+        },
+        {
+          "lemma": "doubt",
+          "level": "고1핵심",
+          "meaning": "의심, 의문",
+          "pos": "명사",
+          "tip": "b는 묵음이라 [다우트]라고 발음해요.",
+          "word": "doubts"
+        }
+      ]
+    },
+    {
+      "en": "“Baking powder, nonsense! Go and bring me the bottle of vanilla you used right now.”",
+      "ko": "\"베이킹파우더는 무슨 얼어 죽을! 당장 가서 네가 쓴 바닐라 병 가져와 봐.\"",
+      "vocab": [
+        {
+          "lemma": "nonsense",
+          "level": "고1핵심",
+          "meaning": "터무니없는 소리, 말도 안 되는 것",
+          "pos": "명사",
+          "tip": "",
+          "word": "nonsense"
+        },
+        {
+          "lemma": "right now",
+          "level": "중학필수",
+          "meaning": "당장, 지금 바로",
+          "pos": "숙어",
+          "tip": "",
+          "word": "right now"
+        }
+      ]
+    },
+    {
+      "en": "Anne rushed to the pantry and returned with a small bottle. It was partly filled with a brown liquid and had a yellow label that read, “Best Vanilla.”",
+      "ko": "앤은 식료품 창고로 쏜살같이 달려가 작은 병 하나를 들고 돌아왔다. 병 안에는 갈색 액체가 반쯤 들어 있었고, 겉에는 '최고급 바닐라'라고 적힌 누런 라벨이 붙어 있었다.",
+      "vocab": [
+        {
+          "lemma": "rush",
+          "level": "중학필수",
+          "meaning": "서둘러 달려가다, 돌진하다",
+          "pos": "동사",
+          "tip": "",
+          "word": "rushed"
+        },
+        {
+          "lemma": "partly",
+          "level": "고1핵심",
+          "meaning": "부분적으로, 어느 정도",
+          "pos": "부사",
+          "tip": "part(부분)에서 나온 부사로 '일부분은, 반쯤'이라는 뜻이에요.",
+          "word": "partly"
+        },
+        {
+          "lemma": "liquid",
+          "level": "고1핵심",
+          "meaning": "액체",
+          "pos": "명사",
+          "tip": "solid(고체), gas(기체)와 함께 과학/독해 지문에 자주 나옵니다.",
+          "word": "liquid"
+        },
+        {
+          "lemma": "label",
+          "level": "중학필수",
+          "meaning": "라벨, 상표",
+          "pos": "명사",
+          "tip": "",
+          "word": "label"
+        }
+      ]
+    },
+    {
+      "en": "Marilla took the bottle, opened it, and smelled it. “Goodness gracious, Anne! You’ve flavored that cake with Anodyne Liniment—our pain-relieving medicine! I broke the medicine bottle last week and poured what was left into an old empty vanilla bottle. I suppose it’s partly my fault because I should have warned you. Still, why on earth didn’t you smell it?”",
+      "ko": "마릴라가 병을 받아 뚜껑을 열고 냄새를 맡아 보았다. \"세상에 맙소사, 앤! 너 그 케이크에 진통제 물약을 넣었구나! 지난주에 내가 약병을 깨뜨려서 남은 걸 다 쓴 바닐라 빈 병에 옮겨 담아 뒀었거든. 미리 말을 안 해 준 내 잘못도 반쯤은 있겠지. 그래도 그렇지, 세상에 냄새도 안 맡아 보고 넣었단 말이냐?\"",
+      "vocab": [
+        {
+          "lemma": "flavor",
+          "level": "고1핵심",
+          "meaning": "~에 향/맛을 내다",
+          "pos": "동사",
+          "tip": "",
+          "word": "flavored"
+        },
+        {
+          "lemma": "pour",
+          "level": "중학필수",
+          "meaning": "붓다, 따르다",
+          "pos": "동사",
+          "tip": "",
+          "word": "poured"
+        },
+        {
+          "lemma": "fault",
+          "level": "중학필수",
+          "meaning": "잘못, 실수",
+          "pos": "명사",
+          "tip": "It's my fault는 '내 잘못이야'라는 아주 자주 쓰이는 표현이에요.",
+          "word": "fault"
+        },
+        {
+          "lemma": "warn",
+          "level": "고1핵심",
+          "meaning": "경고하다, 미리 주의를 주다",
+          "pos": "동사",
+          "tip": "should have + p.p.는 '~했어야 했는데(하지 못했다)'라는 아쉬움을 나타내요.",
+          "word": "warned"
+        }
+      ]
+    },
+    {
+      "en": "Anne burst into tears under this double embarrassment. “I couldn’t—I had such a terrible cold!” she sobbed. With that, she ran straight up to her gable bedroom, threw herself onto the bed, and cried as if nothing could ever comfort her.",
+      "ko": "이중으로 망신을 당한 앤은 그만 울음을 터뜨리고 말았다. \"못 맡았단 말이에요—코감기가 너무 심했단 말이에요!\" 앤은 훌쩍이며 외쳤다. 그 말을 남기고 다락방 침실로 곧장 뛰어 올라가 침대에 몸을 던진 채, 세상 누구의 위로도 통하지 않을 것처럼 서럽게 울어 댔다.",
+      "vocab": [
+        {
+          "lemma": "burst into tears",
+          "level": "고1핵심",
+          "meaning": "갑자기 울음을 터뜨리다",
+          "pos": "숙어",
+          "tip": "burst into laughter(웃음을 터뜨리다)와 짝으로 외우면 좋아요.",
+          "word": "burst into tears"
+        },
+        {
+          "lemma": "sob",
+          "level": "고1핵심",
+          "meaning": "흐느끼다, 훌쩍이며 말하다",
+          "pos": "동사",
+          "tip": "",
+          "word": "sobbed"
+        },
+        {
+          "lemma": "straight",
+          "level": "중학필수",
+          "meaning": "곧바로, 똑바로",
+          "pos": "부사",
+          "tip": "",
+          "word": "straight"
+        },
+        {
+          "lemma": "comfort",
+          "level": "고1핵심",
+          "meaning": "위로하다",
+          "pos": "동사",
+          "tip": "",
+          "word": "comfort"
+        }
+      ]
+    },
+    {
+      "en": "Soon, light footsteps sounded on the stairs, and someone entered the room. “Oh, Marilla,” Anne sobbed without looking up, “I’m ruined forever! I’ll never live this down. Everyone will find out—secrets always get out in Avonlea. Diana will ask how my cake turned out, and I’ll have to tell her the truth. People will always point at me as the girl who flavored a cake with Anodyne Liniment. Gil—I mean, the boys at school will never stop laughing about it. Oh, Marilla, if you have even a spark of pity, please don’t make me go downstairs and wash the dishes right now. I’ll wash them after the minister and his wife leave, but I can never look Mrs. Allan in the face again. What if she thinks I tried to poison her? Mrs. Lynde says she knows an orphan girl who tried to poison the family that took her in. But the liniment isn’t poisonous! It’s meant to be swallowed as medicine—just not in cakes. Won’t you please tell Mrs. Allan that, Marilla?”",
+      "ko": "잠시 후 계단에서 가벼운 발소리가 들리더니 누군가 방으로 들어왔다. \"아, 마릴라,\" 앤은 고개도 들지 못한 채 흐느꼈다. \"전 이제 영원히 망했어요! 이 창피를 평생 씻지 못할 거예요. 다들 알게 될 거라고요—에이번리에서는 비밀이란 게 절대 안 새는 법이 없으니까요. 다이애나가 케이크 어땠냐고 물어보면 사실대로 말해야 할 테고, 사람들은 평생 날 진통제 물약으로 케이크를 구운 애라고 손가락질할 거예요. 길—아니, 학교 남자애들은 평생 이 일로 날 놀려 댈 거라고요. 제발, 마릴라, 조금이라도 불쌍히 여기는 마음이 있다면 지금 당장 내려가서 설거지하라고만 하지 마세요. 목사님 댁 내외가 가신 뒤에 설거지는 다 할게요. 하지만 앨런 사모님 얼굴은 두 번 다시 못 보겠어요. 사모님이 절 독살범으로 오해하시면 어떡해요? 린드 아주머니가 아는 고아 소녀 중에는 자기를 거둬 준 은인한테 독을 탄 애도 있었대요. 하지만 그 물약은 독이 아니잖아요! 케이크에 넣는 게 아닐 뿐이지 원래 먹어도 되는 약이라고요. 마릴라가 앨런 사모님께 그 말씀 좀 꼭 전해 주시면 안 될까요?\"",
+      "vocab": [
+        {
+          "lemma": "enter",
+          "level": "중학필수",
+          "meaning": "들어가다, 들어오다",
+          "pos": "동사",
+          "tip": "enter는 뒤에 전치사 into 없이 바로 장소를 씁니다! (enter the room)",
+          "word": "entered"
+        },
+        {
+          "lemma": "ruined",
+          "level": "고1핵심",
+          "meaning": "망친, 파멸한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "ruined"
+        },
+        {
+          "lemma": "pity",
+          "level": "고1핵심",
+          "meaning": "동정심, 연민",
+          "pos": "명사",
+          "tip": "",
+          "word": "pity"
+        },
+        {
+          "lemma": "poisonous",
+          "level": "수능빈출",
+          "meaning": "독이 있는, 유독한",
+          "pos": "형용사",
+          "tip": "명사/동사 poison(독, 독살하다)에 -ous가 붙어 형용사가 됐어요.",
+          "word": "poisonous"
+        }
+      ]
+    },
+    {
+      "en": "“Why don’t you jump up and tell her yourself?” said a cheerful voice. Anne sprang up and saw Mrs. Allan standing beside her bed, looking at her with bright, laughing eyes.",
+      "ko": "\"벌떡 일어나서 직접 말씀드리는 건 어때요?\" 유쾌한 목소리가 들렸다. 앤이 깜짝 놀라 벌떡 일어나 보니, 앨런 사모님이 침대 옆에 서서 웃음기 어린 눈으로 앤을 내려다보고 있었다.",
+      "vocab": [
+        {
+          "lemma": "cheerful",
+          "level": "중학필수",
+          "meaning": "명랑한, 유쾌한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "cheerful"
+        },
+        {
+          "lemma": "spring up",
+          "level": "고1핵심",
+          "meaning": "벌떡 일어나다, 갑자기 생겨나다",
+          "pos": "숙어",
+          "tip": "spring의 과거형이 sprang이에요(spring - sprang - sprung).",
+          "word": "sprang up"
+        },
+        {
+          "lemma": "bright",
+          "level": "중학필수",
+          "meaning": "밝은, 반짝이는",
+          "pos": "형용사",
+          "tip": "",
+          "word": "bright"
+        }
+      ]
+    },
+    {
+      "en": "“My dear girl, you mustn’t cry like this,” Mrs. Allan said, truly troubled by Anne’s heartbroken face. “Why, it’s just a funny mistake that anyone could make.”",
+      "ko": "\"아이구, 얘야, 이렇게까지 울면 안 되지.\" 앤의 상심한 얼굴을 보고 진심으로 마음이 쓰인 앨런 사모님이 말했다. \"어머, 이건 누구나 할 수 있는 그저 웃긴 실수일 뿐이야.\"",
+      "vocab": [
+        {
+          "lemma": "truly",
+          "level": "중학필수",
+          "meaning": "진심으로, 정말로",
+          "pos": "부사",
+          "tip": "true의 부사형은 e를 빼고 -ly를 붙여 truly가 돼요(철자 주의!).",
+          "word": "truly"
+        },
+        {
+          "lemma": "troubled",
+          "level": "고1핵심",
+          "meaning": "마음이 쓰이는, 걱정스러운",
+          "pos": "형용사",
+          "tip": "",
+          "word": "troubled"
+        },
+        {
+          "lemma": "heartbroken",
+          "level": "고1핵심",
+          "meaning": "상심한, 마음이 찢어질 듯한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "heartbroken"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, no, only I could make a mistake like that,” Anne said sadly. “And I wanted that cake to be so special for you, Mrs. Allan.”",
+      "ko": "\"아녜요, 이런 바보 같은 실수는 오직 저만 저지르는걸요.\" 앤이 풀이 죽어 말했다. \"게다가 사모님을 위해서 정말 근사한 케이크를 대접하고 싶었는데요.\"",
+      "vocab": [
+        {
+          "lemma": "make a mistake",
+          "level": "중학필수",
+          "meaning": "실수하다",
+          "pos": "숙어",
+          "tip": "mistake는 주로 동사 do가 아니라 make와 짝을 이뤄 씁니다.",
+          "word": "make a mistake"
+        },
+        {
+          "lemma": "sadly",
+          "level": "중학필수",
+          "meaning": "슬프게, 풀이 죽어",
+          "pos": "부사",
+          "tip": "",
+          "word": "sadly"
+        },
+        {
+          "lemma": "special",
+          "level": "중학필수",
+          "meaning": "특별한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "special"
+        }
+      ]
+    },
+    {
+      "en": "“Yes, I know, dear. I promise you I appreciate your kindness and thoughtfulness just as much as if the cake had turned out fine. Now, don’t cry anymore. Come downstairs with me and show me your flower garden. Miss Cuthbert told me you have a little garden patch all your own. I’d love to see it because I’m very interested in flowers.”",
+      "ko": "\"응, 다 알아, 얘야. 비록 케이크가 잘 안 나왔더라도, 난 네가 쏟은 다정함과 정성이 똑같이 고맙고 소중하단다. 자, 이제 그만 울고 나랑 아래층으로 내려가서 네 꽃밭 좀 구경시켜 주렴. 커스버트 아주머니께서 네가 직접 가꾸는 작은 화단이 있다고 하시더구나. 내가 꽃에 관심이 아주 많아서 꼭 보고 싶단다.\"",
+      "vocab": [
+        {
+          "lemma": "appreciate",
+          "level": "수능빈출",
+          "meaning": "고맙게 여기다, 가치를 인정하다",
+          "pos": "동사",
+          "tip": "'감사하다, 감상하다, 진가를 알아보다' 세 가지 뜻으로 수능에 자주 나와요.",
+          "word": "appreciate"
+        },
+        {
+          "lemma": "kindness",
+          "level": "중학필수",
+          "meaning": "친절, 다정함",
+          "pos": "명사",
+          "tip": "",
+          "word": "kindness"
+        },
+        {
+          "lemma": "thoughtfulness",
+          "level": "고1핵심",
+          "meaning": "사려 깊음, 세심한 배려",
+          "pos": "명사",
+          "tip": "thoughtful(사려 깊은)의 명사형이에요.",
+          "word": "thoughtfulness"
+        },
+        {
+          "lemma": "be interested in",
+          "level": "중학필수",
+          "meaning": "~에 관심이 있다",
+          "pos": "숙어",
+          "tip": "사람이 주어일 때는 -ed 형태인 interested를 씁니다.",
+          "word": "interested in"
+        }
+      ]
+    },
+    {
+      "en": "Anne let herself be led downstairs and comforted, thinking how lucky it was that Mrs. Allan was a kindred spirit. Nobody mentioned the liniment cake again. When the guests finally left, Anne realized she had enjoyed the evening much more than she expected, considering that awful accident. Still, she let out a deep sigh.",
+      "ko": "앤은 사모님 손에 이끌려 아래층으로 내려가며, 앨런 사모님이야말로 정말 자기와 '마음이 통하는 친구'라 얼마나 다행인지 속으로 되뇌었다. 그 뒤로 물약 케이크 이야기는 아무도 꺼내지 않았다. 손님들이 돌아가고 나서 보니, 그 끔찍한 사고가 있었는데도 생각보다 훨씬 즐거운 저녁 시간을 보냈다는 걸 깨달았다. 그럼에도 앤은 깊게 한숨을 내쉬었다.",
+      "vocab": [
+        {
+          "lemma": "mention",
+          "level": "수능빈출",
+          "meaning": "언급하다, 말하다",
+          "pos": "동사",
+          "tip": "enter처럼 뒤에 전치사 about을 쓰지 않고 바로 목적어를 받아요!",
+          "word": "mentioned"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다",
+          "pos": "동사",
+          "tip": "",
+          "word": "realized"
+        },
+        {
+          "lemma": "accident",
+          "level": "중학필수",
+          "meaning": "사고, 우연한 일",
+          "pos": "명사",
+          "tip": "",
+          "word": "accident"
+        },
+        {
+          "lemma": "sigh",
+          "level": "고1핵심",
+          "meaning": "한숨",
+          "pos": "명사",
+          "tip": "gh는 묵음이고 [사이]라고 발음해요.",
+          "word": "sigh"
+        }
+      ]
+    },
+    {
+      "en": "“Marilla, isn’t it wonderful to think that tomorrow is a brand-new day with no mistakes in it yet?”",
+      "ko": "\"마릴라, 내일은 아직 실수가 하나도 묻지 않은 완전 새 날이라고 생각하면 너무 근사하지 않아요?\"",
+      "vocab": [
+        {
+          "lemma": "wonderful",
+          "level": "중학필수",
+          "meaning": "멋진, 근사한",
+          "pos": "형용사",
+          "tip": "",
+          "word": "wonderful"
+        },
+        {
+          "lemma": "brand-new",
+          "level": "고1핵심",
+          "meaning": "완전히 새로운, 새것의",
+          "pos": "형용사",
+          "tip": "new를 한층 더 강조하는 말이에요.",
+          "word": "brand-new"
+        }
+      ]
+    },
+    {
+      "en": "“I’m sure you’ll make plenty of them,” said Marilla. “I’ve never seen anyone beat your record for making mistakes, Anne.”",
+      "ko": "\"분명 거기에도 실수를 잔뜩 채워 넣겠지.\" 마릴라가 말했다. \"난 여태껏 너만큼 실수 신기록을 세우는 애는 본 적이 없단다, 앤.\"",
+      "vocab": [
+        {
+          "lemma": "plenty of",
+          "level": "중학필수",
+          "meaning": "많은, 잔뜩",
+          "pos": "숙어",
+          "tip": "",
+          "word": "plenty of"
+        },
+        {
+          "lemma": "beat",
+          "level": "중학필수",
+          "meaning": "이기다, (기록을) 깨다",
+          "pos": "동사",
+          "tip": "",
+          "word": "beat"
+        },
+        {
+          "lemma": "record",
+          "level": "중학필수",
+          "meaning": "기록",
+          "pos": "명사",
+          "tip": "명사 '기록'은 앞 강세[레코드], 동사 '기록하다'는 뒤 강세[리코드]로 읽어요.",
+          "word": "record"
+        }
+      ]
+    },
+    {
+      "en": "“Yes, I know that all too well,” Anne admitted gloomily. “But have you ever noticed one encouraging thing about me, Marilla? I never make the same mistake twice.”",
+      "ko": "\"네, 저도 너무 잘 알아요.\" 앤이 시무룩하게 인정했다. \"하지만 마릴라, 저한테 아주 희망적인 점이 하나 있다는 거 눈치채셨어요? 전 똑같은 실수는 절대 두 번 하지 않거든요.\"",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "수능빈출",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "과거형을 만들 때 단모음+단자음이라 t를 한 번 더 써서 admitted가 돼요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "gloomily",
+          "level": "고1핵심",
+          "meaning": "우울하게, 시무룩하게",
+          "pos": "부사",
+          "tip": "gloomy(우울한)의 부사형이에요.",
+          "word": "gloomily"
+        },
+        {
+          "lemma": "encouraging",
+          "level": "수능빈출",
+          "meaning": "희망적인, 격려가 되는",
+          "pos": "형용사",
+          "tip": "encourage(격려하다)에서 나온 형용사로 '용기를 주는, 희망적인' 뜻이에요.",
+          "word": "encouraging"
+        }
+      ]
+    },
+    {
+      "en": "“I don’t see how that helps much when you’re always inventing brand-new ones.”",
+      "ko": "\"늘 따끈따끈한 새 실수들을 발명해 내는데 그게 무슨 대수냐.\"",
+      "vocab": [
+        {
+          "lemma": "help",
+          "level": "중학필수",
+          "meaning": "도움이 되다",
+          "pos": "동사",
+          "tip": "누군가를 돕는 것뿐 아니라 '도움이 되다, 효과가 있다'라는 뜻으로도 많이 써요.",
+          "word": "helps"
+        },
+        {
+          "lemma": "invent",
+          "level": "중학필수",
+          "meaning": "발명하다, 만들어 내다",
+          "pos": "동사",
+          "tip": "명사형은 invention(발명)이에요.",
+          "word": "inventing"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, don’t you see, Marilla? There has to be a limit to the mistakes one person can make. When I finally reach the end of them, I’ll be completely done with mistakes! That’s a very comforting thought.”",
+      "ko": "\"어머, 마릴라, 모르시겠어요? 한 사람이 할 수 있는 실수에도 분명 한계가 있을 거라고요. 제가 그 끝까지 다 도달하고 나면 그땐 실수랑 완전히 작별하는 거죠! 생각만 해도 너무 위안이 되잖아요.\"",
+      "vocab": [
+        {
+          "lemma": "limit",
+          "level": "중학필수",
+          "meaning": "한계, 제한",
+          "pos": "명사",
+          "tip": "",
+          "word": "limit"
+        },
+        {
+          "lemma": "reach",
+          "level": "중학필수",
+          "meaning": "도달하다, ~에 이르다",
+          "pos": "동사",
+          "tip": "enter, mention과 마찬가지로 뒤에 전치사 없이 바로 목적어가 와요!",
+          "word": "reach"
+        },
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히",
+          "pos": "부사",
+          "tip": "",
+          "word": "completely"
+        }
+      ]
+    },
+    {
+      "en": "“Well, you had better go and feed that cake to the pigs,” said Marilla. “It isn’t fit for any human to eat—not even Jerry Boute.”",
+      "ko": "\"암튼 가서 그 케이크나 돼지들한테 줘 버리렴.\" 마릴라가 말했다. \"사람 입에 들어갈 물건이 못 되니까—제리 부트조차도 못 먹을 거다.\"",
+      "vocab": [
+        {
+          "lemma": "had better",
+          "level": "중학필수",
+          "meaning": "~하는 편이 좋다",
+          "pos": "숙어",
+          "tip": "조동사처럼 쓰여서 바로 뒤에 동사원형(go)이 와요.",
+          "word": "had better"
+        },
+        {
+          "lemma": "feed",
+          "level": "중학필수",
+          "meaning": "먹이를 주다, 먹이다",
+          "pos": "동사",
+          "tip": "feed A to B는 'A를 B에게 먹이로 주다'라는 뜻이에요.",
+          "word": "feed"
+        },
+        {
+          "lemma": "fit",
+          "level": "고1핵심",
+          "meaning": "적합한, 알맞은",
+          "pos": "형용사",
+          "tip": "be fit for ~는 '~에 알맞다/적합하다'라는 뜻이에요.",
+          "word": "fit"
+        },
+        {
+          "lemma": "human",
+          "level": "중학필수",
+          "meaning": "인간, 사람",
+          "pos": "명사",
+          "tip": "",
+          "word": "human"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Anne accidentally put Anodyne Liniment into her layer cake instead of vanilla?",
+      "options": [
+        "목사님께 맛있는 약을 선물해 드리고 싶어서",
+        "마릴라가 빈 바닐라 병에 물약을 담아 두었는데 앤이 코감기 때문에 냄새를 못 맡아서",
+        "다이애나가 드라이어드 놀이를 하다가 바닐라 병을 바꿔치기해서",
+        "상점에서 처음부터 라벨이 잘못 붙은 바닐라를 팔아서"
+      ],
+      "answer": 1,
+      "explanation": "마릴라가 깨진 진통제 병에 남은 물약을 빈 바닐라 병에 옮겨 두었는데, 앤은 심한 코감기 때문에 냄새를 맡지 못하고 그대로 케이크에 넣어 버렸어요."
+    },
+    {
+      "question": "다음 문장에서 밑줄 친 'embarrassment'의 뜻으로 알맞은 것은? \"Her face turned bright red with deep embarrassment.\"",
+      "options": [
+        "벅찬 기대감",
+        "깊은 당혹감과 창피함",
+        "차가운 무관심",
+        "가벼운 호기심"
+      ],
+      "answer": 1,
+      "explanation": "embarrassment는 '당혹감, 창피함'이라는 뜻의 수능 빈출 명사예요."
+    },
+    {
+      "question": "다음 문장에서 'persuaded'의 의미로 가장 알맞은 것은? \"Only Anne knew how she had persuaded Matthew to join the party.\"",
+      "options": [
+        "설득하다",
+        "거절하다",
+        "후회하다",
+        "비난하다"
+      ],
+      "answer": 0,
+      "explanation": "persuade는 누군가를 '설득하다'라는 뜻으로, 'persuade A to + 동사원형(A를 설득해 ~하게 하다)' 형태로 자주 쓰여요."
+    }
+  ]
+}

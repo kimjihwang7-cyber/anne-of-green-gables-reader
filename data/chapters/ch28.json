@@ -1,0 +1,1465 @@
+{
+  "chapter": 28,
+  "title_en": "An Unfortunate Lily Maid",
+  "title_ko": "비운의 백합 처녀 엘레인",
+  "summary_ko": "연못 위에서 비극의 여주인공 엘레인 연극을 펼치던 앤이 갑자기 배가 새기 시작하면서 낭만 대신 아찔한 위기에 빠지는 이야기예요.",
+  "paragraphs": [
+    {
+      "en": "\"Of course you have to be Elaine, Anne,\" said Diana. \"I could never have the courage to float down the pond like that.\"",
+      "ko": "\"당연히 네가 엘레인을 해야지, 앤.\" 다이애나가 말했다. \"난 저 아래로 둥둥 떠내려갈 용기가 절대 안 나거든.\"",
+      "vocab": [
+        {
+          "lemma": "courage",
+          "level": "중학필수",
+          "meaning": "용기",
+          "pos": "명사",
+          "tip": "have the courage to V: ~할 용기가 있다",
+          "word": "courage"
+        },
+        {
+          "lemma": "float",
+          "level": "중학필수",
+          "meaning": "물에 뜨다, 떠내려가다",
+          "pos": "동사",
+          "tip": "float down: 물결을 따라 아래로 떠내려가다",
+          "word": "float"
+        }
+      ]
+    },
+    {
+      "en": "\"Me neither,\" said Ruby Gillis with a shiver. \"I don't mind floating down when two or three of us sit up in the little flat boat. That part is fun. But I just couldn't lie down and pretend I was dead. I would really die of fright!\"",
+      "ko": "\"나도 마찬가지야.\" 루비 길리스가 살짝 몸을 떨며 말했다. \"두세 명이서 작은 배에 똑바로 앉아 떠내려가는 건 괜찮아. 그땐 재밌지. 하지만 누워서 죽은 척하는 건 난 도저히 못 해. 무서워서 진짜 죽어 버릴걸!\"",
+      "vocab": [
+        {
+          "lemma": "shiver",
+          "level": "고1핵심",
+          "meaning": "몸서리, 떨림",
+          "pos": "명사",
+          "tip": "with a shiver: 몸을 부르르 떨며",
+          "word": "shiver"
+        },
+        {
+          "lemma": "pretend",
+          "level": "중학필수",
+          "meaning": "~인 척하다",
+          "pos": "동사",
+          "tip": "pretend (that) ~ 또는 pretend to V 형태로 자주 쓰여요",
+          "word": "pretend"
+        },
+        {
+          "lemma": "fright",
+          "level": "고1핵심",
+          "meaning": "극심한 공포, 놀람",
+          "pos": "명사",
+          "tip": "die of fright: 무서워서 죽을 지경이다",
+          "word": "fright"
+        }
+      ]
+    },
+    {
+      "en": "\"Of course it would be romantic,\" admitted Jane Andrews. \"Still, I know I couldn't lie still. I would keep sitting up every minute to check where I was and make sure I wasn't drifting too far out. And you know, Anne, that would totally spoil the effect.\"",
+      "ko": "\"물론 낭만적이긴 하겠지.\" 제인 앤드루스도 인정했다. \"그래도 난 가만히 못 있을 게 뻔해. 내가 어디쯤 왔는지, 너무 멀리 떠내려간 건 아닌지 보려고 1분마다 벌떡벌떡 일어날걸. 앤, 너도 알잖아. 그러면 분위기가 완전히 깨질 거라는 거.\"",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "중학필수",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "내키지 않는 사실이나 남의 말에 수긍할 때 써요",
+          "word": "admitted"
+        },
+        {
+          "lemma": "drift",
+          "level": "고1핵심",
+          "meaning": "떠내려가다, 표류하다",
+          "pos": "동사",
+          "tip": "물살이나 바람에 천천히 밀려가는 느낌이에요",
+          "word": "drifting"
+        },
+        {
+          "lemma": "spoil",
+          "level": "고1핵심",
+          "meaning": "망치다, 버려놓다",
+          "pos": "동사",
+          "tip": "분위기나 계획, 음식 등을 상하게 할 때 두루 쓰여요",
+          "word": "spoil"
+        }
+      ]
+    },
+    {
+      "en": "\"But having a redheaded Elaine is so ridiculous,\" sighed Anne. \"I'm not afraid to float down, and I'd love to play Elaine. Still, it feels silly. Ruby should be Elaine because she has pale skin and such lovely long golden hair. Remember, Elaine had 'all her bright hair streaming down.' And Elaine was the lily maid. A girl with red hair simply cannot be a lily maid.\"",
+      "ko": "\"그래도 빨간 머리 엘레인이라니 너무 우습잖아.\" 앤이 한숨을 쉬며 서러워했다. \"난 떠내려가는 게 무섭지도 않고, 엘레인 역도 정말 해 보고 싶어. 그래도 말이 안 되는 건 마찬가지야. 루비는 피부도 하얗고 예쁜 긴 금발 머리까지 가졌으니까 루비가 엘레인을 해야지. 시에서도 엘레인은 '빛나는 긴 머리카락을 풀어 헤쳤다'고 하잖아. 게다가 엘레인은 백합 처녀라고. 빨간 머리를 한 사람이 백합 처녀일 순 없잖아.\"",
+      "vocab": [
+        {
+          "lemma": "ridiculous",
+          "level": "고1핵심",
+          "meaning": "우스꽝스러운, 터무니없는",
+          "pos": "형용사",
+          "tip": "absurd, silly와 비슷한 뜻으로 독해에 자주 나와요",
+          "word": "ridiculous"
+        },
+        {
+          "lemma": "pale",
+          "level": "고1핵심",
+          "meaning": "창백한, 혈색이 옅은",
+          "pos": "형용사",
+          "tip": "피부가 하얗고 맑은 느낌을 나타낼 때도 쓰여요",
+          "word": "pale"
+        },
+        {
+          "lemma": "simply",
+          "level": "중학필수",
+          "meaning": "정말로, 도저히",
+          "pos": "부사",
+          "tip": "부정문 앞에서 '도저히 ~않다'는 뜻을 강조해요",
+          "word": "simply"
+        }
+      ]
+    },
+    {
+      "en": "\"Your skin is just as fair as Ruby's,\" said Diana seriously. \"Besides, your hair is much darker now than it was before you cut it.\"",
+      "ko": "\"네 피부도 루비만큼이나 하얘.\" 다이애나가 진지하게 말했다. \"게다가 네 머리카락도 자르기 전보다 훨씬 어두워졌잖아.\"",
+      "vocab": [
+        {
+          "lemma": "just as",
+          "level": "중학필수",
+          "meaning": "꼭 ~만큼이나",
+          "pos": "숙어",
+          "tip": "as + 원급 + as 앞에 just를 붙여 동등 비교를 강조해요",
+          "word": "just as"
+        },
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "형용사 serious에 -ly가 붙은 부사예요",
+          "word": "seriously"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, do you really think so?\" cried Anne, blushing with delight. \"I've sometimes thought so myself, but I never dared to ask anyone. I was afraid someone would tell me it wasn't true. Do you think people could call it auburn now, Diana?\"",
+      "ko": "\"어머, 너 정말 그렇게 생각해?\" 앤이 기쁨에 얼굴을 붉히며 소리쳤다. \"사실 나도 가끔 그런 것 같다고 생각하긴 했는데, 혹시 아니라고 할까 봐 무서워서 아무한테도 못 물어봤거든. 다이애나, 이제 내 머리도 적갈색이라고 부를 수 있을까?\"",
+      "vocab": [
+        {
+          "lemma": "blush",
+          "level": "고1핵심",
+          "meaning": "얼굴이 붉어지다",
+          "pos": "동사",
+          "tip": "blush with ~: ~ 때문에 얼굴이 빨개지다",
+          "word": "blushing"
+        },
+        {
+          "lemma": "delight",
+          "level": "중학필수",
+          "meaning": "큰 기쁨, 즐거움",
+          "pos": "명사",
+          "tip": "with delight: 아주 기뻐하며",
+          "word": "delight"
+        },
+        {
+          "lemma": "dare",
+          "level": "고1핵심",
+          "meaning": "감히 ~하다",
+          "pos": "동사",
+          "tip": "dare to V: 용기를 내어 ~하다",
+          "word": "dared"
+        }
+      ]
+    },
+    {
+      "en": "\"Yes, and I think it's really pretty,\" said Diana. She looked admiringly at the short, silky curls around Anne's head, neatly tied with a stylish black velvet ribbon and bow.",
+      "ko": "\"응, 그리고 난 진짜 예쁘다고 생각해.\" 다이애나가 말했다. 다이애나는 스타일리시한 검은 벨벳 리본으로 단정하게 묶인 앤의 짧고 부드러운 곱슬머리를 부러운 듯 바라보았다.",
+      "vocab": [
+        {
+          "lemma": "admiringly",
+          "level": "고1핵심",
+          "meaning": "감탄하며, 부러운 듯이",
+          "pos": "부사",
+          "tip": "동사 admire(감탄하다, 존경하다)에서 나온 부사예요",
+          "word": "admiringly"
+        },
+        {
+          "lemma": "neatly",
+          "level": "중학필수",
+          "meaning": "단정하게, 깔끔하게",
+          "pos": "부사",
+          "tip": "형용사 neat(단정한) + -ly",
+          "word": "neatly"
+        },
+        {
+          "lemma": "stylish",
+          "level": "중학필수",
+          "meaning": "세련된, 멋진",
+          "pos": "형용사",
+          "tip": "style(스타일)에 형용사 접미사 -ish가 붙었어요",
+          "word": "stylish"
+        }
+      ]
+    },
+    {
+      "en": "They were standing on the shore of the pond below Orchard Slope. There, a small point of land lined with birch trees stretched into the water. At its tip stood a small wooden dock built for fishermen and duck hunters. Ruby and Jane were spending the midsummer afternoon with Diana, and Anne had come over to join them.",
+      "ko": "아이들은 과수원 비탈 아래 연못가에 서 있었다. 그곳에는 자작나무가 줄지어 선 작은 곶이 물속으로 쑥 뻗어 나와 있었고, 그 끝에는 낚시꾼과 오리 사냥꾼을 위해 물 위로 내어 지은 작은 나무 선착장이 있었다. 루비와 제인은 한여름 오후를 다이애나와 함께 보내고 있었고, 앤도 같이 놀려고 건너온 참이었다.",
+      "vocab": [
+        {
+          "lemma": "shore",
+          "level": "중학필수",
+          "meaning": "물가, 기슭",
+          "pos": "명사",
+          "tip": "바닷가뿐 아니라 넓은 연못이나 호수 가장자리에도 써요",
+          "word": "shore"
+        },
+        {
+          "lemma": "stretch",
+          "level": "고1핵심",
+          "meaning": "길게 뻗어 있다, 늘어나다",
+          "pos": "동사",
+          "tip": "지형이나 도로가 길게 이어진 모습을 묘사할 때 자주 나와요",
+          "word": "stretched"
+        },
+        {
+          "lemma": "tip",
+          "level": "중학필수",
+          "meaning": "끝부분, 뾰족한 끝",
+          "pos": "명사",
+          "tip": "'조언'이나 '봉사료' 외에 '물체의 맨 끝'이라는 뜻도 꼭 알아두세요",
+          "word": "tip"
+        }
+      ]
+    },
+    {
+      "en": "Anne and Diana had spent most of their free time that summer around the pond. Their secret spot, Idlewild, was gone because Mr. Bell had cruelly cut down the circle of trees in his back field that spring. Anne had sat among the tree stumps and cried, partly enjoying the tragic drama of the moment. However, she soon felt better. After all, as she and Diana agreed, thirteen-year-old girls turning fourteen were too old for childish games like playhouses. The pond offered much more exciting activities. Fishing for trout from the bridge was wonderful, and the two girls had also learned to row Mr. Barry's little flat-bottomed boat by themselves.",
+      "ko": "앤과 다이애나는 그해 여름 노는 시간 대부분을 연못 근처에서 보냈다. 비밀 아지트였던 '아이들와일드'는 이제 과거의 일이 되었다. 벨 아저씨가 지난봄에 뒤쪽 목초지에 동그랗게 모여 있던 나무들을 인정사정없이 베어 버렸기 때문이다. 앤은 그루터기 사이에 앉아 엉엉 울었지만, 한편으로는 그 비극적인 분위기 자체를 나름 낭만적으로 즐기기도 했다. 하지만 앤은 금세 기운을 차렸다. 어쨌든 다이애나와 입을 모아 말했듯, 열셋에서 곧 열넷이 되는 큰 숙녀들이 소꿉집 놀이 같은 유치한 장난을 하기엔 이미 나이가 많았으니까. 게다가 연못가에는 훨씬 더 흥미진진한 놀거리가 가득했다. 다리 위에서 송어 낚시를 하는 것도 기가 막혔고, 두 아이는 배리 아저씨가 오리 사냥을 할 때 쓰던 바닥이 평평한 작은 배를 직접 노 저어 모는 법도 배웠다.",
+      "vocab": [
+        {
+          "lemma": "cruelly",
+          "level": "고1핵심",
+          "meaning": "잔인하게, 인정사정없이",
+          "pos": "부사",
+          "tip": "형용사 cruel(잔인한)에 -ly가 붙었어요",
+          "word": "cruelly"
+        },
+        {
+          "lemma": "tragic",
+          "level": "수능빈출",
+          "meaning": "비극적인, 슬픈",
+          "pos": "형용사",
+          "tip": "명사형은 tragedy(비극)예요",
+          "word": "tragic"
+        },
+        {
+          "lemma": "childish",
+          "level": "중학필수",
+          "meaning": "유치한, 어린애 같은",
+          "pos": "형용사",
+          "tip": "긍정적인 느낌의 childlike(천진난만한)와 구별해 두세요",
+          "word": "childish"
+        },
+        {
+          "lemma": "activity",
+          "level": "중학필수",
+          "meaning": "활동, 놀거리",
+          "pos": "명사",
+          "tip": "자음 + y로 끝나서 복수형이 activities가 돼요",
+          "word": "activities"
+        }
+      ]
+    },
+    {
+      "en": "Acting out the story of Elaine was Anne's idea. They had studied Tennyson's poem at school the previous winter because it was required in the Prince Edward Island English curriculum. They had analyzed every line and broken down the grammar until it seemed a miracle that any beauty remained in the poem. Still, Elaine, Lancelot, Guinevere, and King Arthur had become very real to the girls. Anne felt a deep, secret regret that she had not been born in Camelot. Life back then, she insisted, was far more romantic than the present.",
+      "ko": "엘레인 이야기를 직접 연극으로 꾸며 보자고 한 건 앤의 아이디어였다. 아이들은 지난겨울 학교에서 테니슨의 시를 배웠는데, 프린스 에드워드 아일랜드 학교 영어 교육 과정에 필수 작품으로 들어 있었기 때문이다. 수업 시간에 시를 한 줄씩 분석하고 문법을 쪼개고 해체하느라 시 본래의 아름다움이 남아 있는 게 기적일 지경이었지만, 그래도 백합 처녀 엘레인과 랜슬롯, 기네비어, 아서 왕은 아이들에게 아주 생생한 실제 인물처럼 다가왔다. 앤은 자신이 카멜롯에서 태어나지 못한 걸 남몰래 몹시 아쉬워했다. 앤의 말에 따르면, 그 시절은 지금보다 훨씬 더 낭만적이었으니까.",
+      "vocab": [
+        {
+          "lemma": "previous",
+          "level": "고1핵심",
+          "meaning": "이전의, 지난",
+          "pos": "형용사",
+          "tip": "the previous winter: 바로 그 전 겨울, 지난겨울",
+          "word": "previous"
+        },
+        {
+          "lemma": "curriculum",
+          "level": "수능빈출",
+          "meaning": "교육 과정, 교과목",
+          "pos": "명사",
+          "tip": "학교에서 배우는 전체 교과 과정을 뜻하는 수능 빈출 어휘예요",
+          "word": "curriculum"
+        },
+        {
+          "lemma": "analyze",
+          "level": "수능빈출",
+          "meaning": "분석하다, 꼼꼼히 따져보다",
+          "pos": "동사",
+          "tip": "명사형 analysis(분석)와 함께 세트로 익혀두세요",
+          "word": "analyzed"
+        },
+        {
+          "lemma": "insist",
+          "level": "고1핵심",
+          "meaning": "강하게 주장하다, 우기다",
+          "pos": "동사",
+          "tip": "insist that ~: ~라고 단언하다/주장하다",
+          "word": "insisted"
+        }
+      ]
+    },
+    {
+      "en": "Everyone welcomed Anne's plan with excitement. The girls knew that if they pushed the boat away from the dock, the current would carry it under the bridge. Eventually, it would stop naturally on another small point of land further down the pond. They had taken this trip many times before, so it was the perfect setup for acting out Elaine.",
+      "ko": "모두들 앤의 계획을 대환영했다. 아이들은 선착장에서 배를 밀어내면 물살을 타고 다리 밑을 지나 연못이 굽어지는 아래쪽의 또 다른 곶에 저절로 닿는다는 걸 알고 있었다. 전에도 그렇게 여러 번 내려가 본 적이 있어서, 엘레인 연극을 하기엔 그야말로 안성맞춤이었다.",
+      "vocab": [
+        {
+          "lemma": "excitement",
+          "level": "중학필수",
+          "meaning": "흥분, 설렘",
+          "pos": "명사",
+          "tip": "with excitement: 신이 나서, 들떠서",
+          "word": "excitement"
+        },
+        {
+          "lemma": "current",
+          "level": "수능빈출",
+          "meaning": "물살, 흐름",
+          "pos": "명사",
+          "tip": "형용사 '현재의'와 명사 '물/공기의 흐름, 전류' 두 뜻 모두 중요해요",
+          "word": "current"
+        },
+        {
+          "lemma": "eventually",
+          "level": "고1핵심",
+          "meaning": "결국, 마침내",
+          "pos": "부사",
+          "tip": "시간이나 과정을 거쳐 마지막 결과에 이를 때 써요",
+          "word": "Eventually"
+        }
+      ]
+    },
+    {
+      "en": "\"Alright, I'll be Elaine,\" Anne said reluctantly. She would have loved to play the main character, yet her artistic pride told her she didn't quite fit the part. \"Ruby, you'll be King Arthur, Jane will be Guinevere, and Diana must be Lancelot. First, though, you have to play her brothers and father. We can't include the old silent servant because there isn't room for two people when one is lying down. We also need to cover the whole boat in black silk. Diana, your mother's old black shawl will be perfect for that.\"",
+      "ko": "\"좋아, 그럼 내가 엘레인을 할게.\" 앤이 마지못해 양보하며 말했다. 주인공을 맡는 건 물론 기뻤지만, 예술가다운 깐깐한 눈으로 볼 때 자기 외모가 역할에 딱 맞지 않는다는 생각이 들었던 것이다. \"루비, 넌 아서 왕을 해. 제인은 기네비어, 그리고 다이애나는 랜슬롯이야. 하지만 그전에는 먼저 엘레인의 오빠들과 아버지 역할을 해 줘야 해. 한 명이 누우면 배에 두 사람이 탈 자리가 없으니까 말 못 하는 늙은 하인은 빼자. 그리고 배 전체를 새까만 비단 천으로 덮어야 해. 다이애나, 너희 어머니의 낡은 검은 숄이 딱이겠다.\"",
+      "vocab": [
+        {
+          "lemma": "reluctantly",
+          "level": "수능빈출",
+          "meaning": "마지못해, 꺼리며",
+          "pos": "부사",
+          "tip": "형용사 reluctant는 '망설이는, 내켜 하지 않는'이라는 뜻이에요",
+          "word": "reluctantly"
+        },
+        {
+          "lemma": "fit",
+          "level": "중학필수",
+          "meaning": "~에 어울리다, 맞다",
+          "pos": "동사",
+          "tip": "옷이나 역할 등이 사람에게 딱 맞을 때 써요",
+          "word": "fit"
+        },
+        {
+          "lemma": "include",
+          "level": "중학필수",
+          "meaning": "포함하다, 넣다",
+          "pos": "동사",
+          "tip": "반대말은 exclude(제외하다)예요",
+          "word": "include"
+        }
+      ]
+    },
+    {
+      "en": "Once they brought the black shawl, Anne spread it across the boat. She then lay down on the bottom, closed her eyes, and folded her hands over her chest.",
+      "ko": "검은 숄을 가져오자 앤은 그것을 배 바닥에 펼쳤다. 그런 다음 배 밑바닥에 반듯하게 누워 눈을 감고 가슴 위로 두 손을 공손히 모았다.",
+      "vocab": [
+        {
+          "lemma": "spread",
+          "level": "중학필수",
+          "meaning": "펼치다, 펴다",
+          "pos": "동사",
+          "tip": "현재형과 과거형(spread)의 철자가 똑같은 불규칙 동사예요",
+          "word": "spread"
+        },
+        {
+          "lemma": "fold",
+          "level": "중학필수",
+          "meaning": "모으다, 접다",
+          "pos": "동사",
+          "tip": "fold one's hands: 두 손을 모으다/깍지 끼다",
+          "word": "folded"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, she really looks dead,\" whispered Ruby Gillis nervously, watching Anne's still, pale face under the moving shadows of the birch trees. \"It scares me, girls. Do you think it's really okay to act like this? Mrs. Lynde says that all acting is terribly sinful.\"",
+      "ko": "\"어머, 진짜 죽은 사람 같아.\" 루비 길리스가 자작나무의 일렁이는 그림자 아래 미동도 없이 하얗게 누운 앤의 얼굴을 보며 불안하게 속삭였다. \"얘들아, 나 무서워지기 시작했어. 우리 이렇게 연기 놀이를 해도 정말 괜찮은 걸까? 린드 아주머니는 연극 놀이 같은 건 전부 끔찍하게 못된 짓이라고 하셨는데.\"",
+      "vocab": [
+        {
+          "lemma": "nervously",
+          "level": "중학필수",
+          "meaning": "불안하게, 초조하게",
+          "pos": "부사",
+          "tip": "nervous(긴장한, 불안한) + -ly",
+          "word": "nervously"
+        },
+        {
+          "lemma": "still",
+          "level": "중학필수",
+          "meaning": "가만히 있는, 움직이지 않는",
+          "pos": "형용사",
+          "tip": "부사 '아직도' 외에 형용사로 '정지한' 뜻도 매우 중요해요",
+          "word": "still"
+        },
+        {
+          "lemma": "terribly",
+          "level": "고1핵심",
+          "meaning": "끔찍하게, 몹시",
+          "pos": "부사",
+          "tip": "부정적인 형용사 앞에서 정도를 매우 강하게 강조해요",
+          "word": "terribly"
+        }
+      ]
+    },
+    {
+      "en": "\"Ruby, you shouldn't mention Mrs. Lynde right now,\" said Anne strictly. \"It ruins the whole mood, because this takes place hundreds of years before Mrs. Lynde was even born. Jane, please take charge. It's silly for a dead Elaine to keep talking.\"",
+      "ko": "\"루비, 지금 린드 아주머니 얘기를 꺼내면 어떡해.\" 앤이 엄격하게 말했다. \"이건 린드 아주머니가 태어나기도 수백 년 전 이야기란 말이야. 분위기가 다 깨지잖아. 제인, 네가 진행을 맡아 줘. 죽은 엘레인이 자꾸 말대꾸하는 건 우습잖아.\"",
+      "vocab": [
+        {
+          "lemma": "mention",
+          "level": "고1핵심",
+          "meaning": "언급하다, 말하다",
+          "pos": "동사",
+          "tip": "타동사라서 뒤에 about 없이 바로 목적어를 써요",
+          "word": "mention"
+        },
+        {
+          "lemma": "strictly",
+          "level": "고1핵심",
+          "meaning": "엄격하게, 단호하게",
+          "pos": "부사",
+          "tip": "strict(엄격한) + -ly",
+          "word": "strictly"
+        },
+        {
+          "lemma": "take charge",
+          "level": "고1핵심",
+          "meaning": "책임을 맡다, 주도하다",
+          "pos": "숙어",
+          "tip": "상황이나 모임을 앞장서서 이끌어 간다는 뜻이에요",
+          "word": "take charge"
+        }
+      ]
+    },
+    {
+      "en": "Jane stepped up to help. They didn't have a golden blanket, so a yellow cloth piano cover made a great substitute. Since no white lily was available nearby, Jane placed a tall blue iris in one of Anne's folded hands. It looked just as lovely as they had hoped.",
+      "ko": "제인이 기지를 발휘해 나섰다. 금실로 짠 이불은 없었지만, 노란 일본산 주름 천으로 된 낡은 피아노 덮개가 훌륭한 대용품이 되었다. 당장 하얀 백합을 구할 수는 없었지만, 앤이 모은 손에 키 큰 푸른 붓꽃 한 송이를 쥐여 주니 바라던 분위기 그대로 완벽했다.",
+      "vocab": [
+        {
+          "lemma": "step up",
+          "level": "고1핵심",
+          "meaning": "앞으로 나서다, 역할을 맡다",
+          "pos": "숙어",
+          "tip": "누군가 필요할 때 자발적으로 나서서 돕는 뉘앙스예요",
+          "word": "stepped up"
+        },
+        {
+          "lemma": "substitute",
+          "level": "수능빈출",
+          "meaning": "대용품, 대체물",
+          "pos": "명사",
+          "tip": "동사로 '대신 쓰다, 교체하다'로도 자주 출제돼요",
+          "word": "substitute"
+        },
+        {
+          "lemma": "available",
+          "level": "고1핵심",
+          "meaning": "구할 수 있는, 이용 가능한",
+          "pos": "형용사",
+          "tip": "물건이나 시간·사람 등이 당장 쓸 수 있게 준비되어 있다는 뜻이에요",
+          "word": "available"
+        }
+      ]
+    },
+    {
+      "en": "\"Now she's completely ready,\" said Jane. \"We have to kiss her forehead gently. Diana, you say, 'Sister, farewell forever,' and Ruby, you say, 'Farewell, sweet sister,' as sadly as you can. Anne, please smile a little! Remember, Elaine 'lay as though she smiled.' There, that's better. Now let's push the boat off.\"",
+      "ko": "\"자, 이제 다 준비됐어.\" 제인이 말했다. \"우리 모두 고요한 이마에 입을 맞춰 줘야 해. 다이애나, 넌 '누이여, 영원히 안녕'이라고 말하고, 루비는 '안녕, 다정한 누이여'라고 둘 다 최대한 슬프게 말하는 거야. 앤, 제발 살짝만 웃어 봐! 엘레인은 '미소 짓는 듯 누워 있었다'고 하잖아. 어, 그래, 훨씬 낫네. 자, 이제 배를 밀자!\"",
+      "vocab": [
+        {
+          "lemma": "forehead",
+          "level": "중학필수",
+          "meaning": "이마",
+          "pos": "명사",
+          "tip": "fore-(앞) + head(머리)가 합쳐진 단어예요",
+          "word": "forehead"
+        },
+        {
+          "lemma": "farewell",
+          "level": "고1핵심",
+          "meaning": "작별, 안녕",
+          "pos": "명사",
+          "tip": "일상 대화보다는 문학 작품이나 격식 있는 작별 인사에 쓰여요",
+          "word": "farewell"
+        },
+        {
+          "lemma": "as sadly as",
+          "level": "중학필수",
+          "meaning": "~할 수 있는 만큼 슬프게",
+          "pos": "숙어",
+          "tip": "as + 원급 + as + 주어 + can: 가능한 한 ~하게",
+          "word": "as sadly as"
+        }
+      ]
+    },
+    {
+      "en": "They pushed the boat into the water, and its bottom scraped roughly over an old wooden post stuck in the mud. Diana, Jane, and Ruby only waited long enough to see the current catch the boat and carry it toward the bridge. Then they hurried up through the woods, ran across the road, and raced down to the lower point of land. There, they waited as Lancelot, Guinevere, and the King to welcome the lily maid.",
+      "ko": "아이들이 배를 물 위로 밀어내자, 배 밑바닥이 진흙에 박혀 있던 낡은 말뚝 위를 거칠게 긁고 지나갔다. 다이애나와 제인, 루비는 배가 물살을 타고 다리 쪽으로 향하는 것만 잠깐 확인한 뒤, 곧장 숲을 빠져나와 길을 건너 아래쪽 곶으로 달려 내려갔다. 그곳에서 랜슬롯과 기네비어, 그리고 왕이 되어 백합 처녀를 맞이할 준비를 갖추려는 것이었다.",
+      "vocab": [
+        {
+          "lemma": "scrape",
+          "level": "고1핵심",
+          "meaning": "긁히다, 스치다",
+          "pos": "동사",
+          "tip": "거친 표면에 세게 닿아 긁고 지나갈 때 써요",
+          "word": "scraped"
+        },
+        {
+          "lemma": "roughly",
+          "level": "고1핵심",
+          "meaning": "거칠게",
+          "pos": "부사",
+          "tip": "숫자 앞에서는 '대략, 약'이라는 뜻으로도 자주 쓰여요",
+          "word": "roughly"
+        },
+        {
+          "lemma": "race",
+          "level": "중학필수",
+          "meaning": "전력으로 달리다, 경주하다",
+          "pos": "동사",
+          "tip": "명사 '경주' 외에 동사로 '서둘러 달려가다'란 뜻이 있어요",
+          "word": "raced"
+        }
+      ]
+    },
+    {
+      "en": "For a few minutes, Anne drifted slowly downstream and enjoyed the romance of the moment completely. Then something happened that was not romantic at all. The boat began to leak. Within seconds, Elaine had to jump to her feet, gather her golden blanket and black shawl, and stare in shock at a wide crack in the bottom. Water was pouring straight in. That sharp wooden post at the dock had torn off a protective strip nailed to the bottom. Anne didn't know how it happened, but she quickly realized she was in serious danger. At this speed, the boat would fill with water and sink long before reaching the lower point. And where were the oars? Left behind on the dock!",
+      "ko": "몇 분 동안 앤은 천천히 물결을 따라 내려가며 그 순간의 낭만을 한껏 만끽했다. 하지만 곧 전혀 낭만적이지 않은 일이 벌어졌다. 배에 물이 새기 시작한 것이다. 순식간에 엘레인은 벌떡 일어나 금빛 이불과 새까만 비단 숄을 주워 들고, 배 바닥에 크게 벌어진 틈을 멍하니 내려다보아야 했다. 그 틈으로 물이 말 그대로 쏟아져 들어오고 있었다. 아까 선착장에 있던 날카로운 말뚝이 배 바닥 틈을 막아 두었던 나무판 조각을 뜯어내 버린 것이었다. 앤은 그 이유까진 몰랐지만, 자신이 지금 아주 위험한 처지에 놓였다는 건 금방 깨달았다. 이 속도라면 아래쪽 곶에 닿기도 훨씬 전에 배에 물이 가득 차 가라앉을 게 뻔했다. 노는 어디 있을까? 아, 선착장에 그대로 두고 와 버렸다!",
+      "vocab": [
+        {
+          "lemma": "downstream",
+          "level": "고1핵심",
+          "meaning": "하류로, 물결을 따라 아래로",
+          "pos": "부사",
+          "tip": "down(아래로) + stream(개울, 물줄기)의 합성어예요",
+          "word": "downstream"
+        },
+        {
+          "lemma": "leak",
+          "level": "고1핵심",
+          "meaning": "물이 새다, 누출되다",
+          "pos": "동사",
+          "tip": "배나 지붕에서 물이 새는 것뿐 아니라 비밀 정보가 유출될 때도 써요",
+          "word": "leak"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 알아차리다",
+          "pos": "동사",
+          "tip": "몰랐던 사실을 머리로 분명히 인식하게 될 때 써요",
+          "word": "realized"
+        },
+        {
+          "lemma": "sink",
+          "level": "중학필수",
+          "meaning": "가라앉다, 침몰하다",
+          "pos": "동사",
+          "tip": "과거형은 sank, 과거분사는 sunk예요",
+          "word": "sink"
+        }
+      ]
+    },
+    {
+      "en": "Anne let out one short, breathless scream that nobody heard. Even her lips turned white, yet she did not lose her calm. There was one chance—just one.",
+      "ko": "앤은 아무도 듣지 못할 짧고 다급한 비명을 한 번 내질렀다. 입술까지 새하얗게 질렸지만, 그래도 침착함은 잃지 않았다. 기회는 단 하나, 딱 한 번뿐이었다.",
+      "vocab": [
+        {
+          "lemma": "breathless",
+          "level": "고1핵심",
+          "meaning": "숨이 막히는, 숨 가쁜",
+          "pos": "형용사",
+          "tip": "breath(숨) + -less(~이 없는)의 결합이에요",
+          "word": "breathless"
+        },
+        {
+          "lemma": "calm",
+          "level": "중학필수",
+          "meaning": "침착함, 평온",
+          "pos": "명사",
+          "tip": "형용사 '차분한' 뜻 외에 명사로 '평정심'을 뜻하기도 해요",
+          "word": "calm"
+        }
+      ]
+    },
+    {
+      "en": "\"I was terribly scared,\" Anne told Mrs. Allan the next day. \"It felt like years while the boat drifted toward the bridge and the water rose higher every second. I prayed hard, Mrs. Allan, but I kept my eyes open. I knew God could only save me one way: by guiding the boat close enough to a wooden bridge post for me to climb up. Those posts are just old tree trunks covered with bumps and broken branches. Praying was right, of course, but I also had to do my part by keeping watch. I just repeated, 'Dear God, please bring the boat close to a post, and I'll do the rest,' over and over. In a moment like that, you don't worry about fancy words. Luckily, my prayer was answered. The boat bumped right against a post for a second. I threw the scarf and shawl over my shoulder and scrambled onto a big, helpful branch stub. There I was, Mrs. Allan, clinging tightly to that slippery old post with no way up or down. It wasn't romantic at all, though I didn't care about that just then. Nobody thinks about romance right after barely escaping from drowning. I said a thankful prayer immediately, and then focused completely on holding on tight. I knew I would probably need someone's help to get back to dry land.\"",
+      "ko": "\"정말 끔찍하게 무서웠어요.\" 다음 날 앤이 앨런 사모님에게 들려주었다. \"배가 다리 쪽으로 떠내려가고 매 순간 물이 차오르는데, 그 시간이 몇 년처럼 길게 느껴졌어요. 사모님, 정말 간절히 기도했지만 눈을 감진 않았어요. 하나님이 저를 살려 주실 유일한 방법은 제가 기어오를 수 있게 배를 다리 기둥 가까이 보내 주시는 것뿐이라는 걸 알았거든요. 아시잖아요, 그 기둥들이 옹이랑 부러진 가지 끄트머리가 잔뜩 달린 낡은 통나무라는 거요. 기도하는 것도 마땅한 일이지만, 눈을 부릅뜨고 망을 보며 제 몫을 다해야 한다는 것도 분명히 알았어요. 그저 '하나님, 제발 배를 기둥 가까이만 보내 주세요, 나머지는 제가 할게요'라고 몇 번이고 되뇌었죠. 그런 상황에서는 멋들어진 기도문을 지을 생각 따윈 못 하게 돼요. 그런데 정말 기도가 응답을 받았어요! 배가 잠깐 기둥에 쿵 부딪치자마자, 제가 얼른 스카프랑 숄을 어깨에 두르고 마침 거기 있던 큼직한 나뭇가지 끄트머리 위로 기어올랐거든요. 사모님, 그러고는 올라갈 데도 내려갈 데도 없이 그 미끈거리는 낡은 기둥에 매달려 있었지 뭐예요. 전혀 낭만적이지 않은 꼴이었지만 그땐 그런 생각할 겨를도 없었어요. 물에 빠져 죽을 뻔하다가 겨우 살아난 직후엔 아무도 낭만 같은 건 생각하지 않거든요. 저는 당장 감사 기도를 드리고 나서, 마른 땅으로 돌아가려면 누군가의 도움이 필요할 테니 꽉 붙잡고 버티는 데만 온 신경을 집중했어요.\"",
+      "vocab": [
+        {
+          "lemma": "cling",
+          "level": "수능빈출",
+          "meaning": "꼭 매달리다, 달라붙다",
+          "pos": "동사",
+          "tip": "cling to ~: ~에 떨어지지 않으려고 꽉 매달리다",
+          "word": "clinging"
+        },
+        {
+          "lemma": "slippery",
+          "level": "고1핵심",
+          "meaning": "미끄러운",
+          "pos": "형용사",
+          "tip": "동사 slip(미끄러지다)에서 파생된 형용사예요",
+          "word": "slippery"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "부사",
+          "tip": "at once, right away와 바꿔 쓸 수 있는 빈출 부사예요",
+          "word": "immediately"
+        },
+        {
+          "lemma": "focus",
+          "level": "중학필수",
+          "meaning": "집중하다",
+          "pos": "동사",
+          "tip": "focus on ~: ~에 온 신경을 집중하다",
+          "word": "focused"
+        }
+      ]
+    },
+    {
+      "en": "The flat boat drifted under the bridge and immediately sank in the middle of the stream. Ruby, Jane, and Diana were already waiting on the shore downstream. They saw the boat disappear right before their eyes and felt certain that Anne had drowned with it. For a moment, they stood completely frozen, pale with shock. Then they began screaming at the top of their lungs and ran wildly up through the woods. They didn't even pause at the main road to glance toward the bridge. Anne, holding tightly onto her shaky wooden post, saw them running away and heard their screams. Help would arrive soon, of course, but meanwhile, her position was terribly uncomfortable.",
+      "ko": "납작배는 다리 밑으로 떠내려가더니 물 한가운데서 금세 가라앉아 버렸다. 하류 강가에서 이미 기다리고 있던 루비, 제인, 다이애나는 배가 눈앞에서 사라지는 걸 보고 앤도 함께 물에 빠졌다고 굳게 믿어 버렸다. 세 아이는 충격으로 하얗게 질려 잠시 그 자리에 얼어붙었다. 그러더니 목청이 터져라 비명을 지르며 숲길을 따라 미친 듯이 뛰어 올라갔다. 큰길을 건널 때조차 다리 쪽을 흘끗 돌아볼 여유가 없었다. 흔들리는 나무 기둥에 필사적으로 매달려 있던 앤은 친구들이 뛰어가는 모습과 비명 소리를 똑똑히 보고 들었다. 곧 누군가 도우러 오긴 하겠지만, 그사이에 처한 앤의 신세는 여간 불편한 게 아니었다.",
+      "vocab": [
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "immediate(즉각적인) + -ly, 수능 독해 단골 부사!",
+          "word": "immediately"
+        },
+        {
+          "lemma": "disappear",
+          "level": "중학필수",
+          "meaning": "사라지다",
+          "pos": "동사",
+          "tip": "dis-(반대) + appear(나타나다), 자동사로 수동태 불가!",
+          "word": "disappear"
+        },
+        {
+          "lemma": "pause",
+          "level": "고1핵심",
+          "meaning": "잠시 멈추다",
+          "pos": "동사",
+          "tip": "stop보다 '잠깐 숨을 고르며 멈추다'는 뉘앙스예요.",
+          "word": "pause"
+        },
+        {
+          "lemma": "meanwhile",
+          "level": "수능빈출",
+          "meaning": "그동안에, 한편",
+          "pos": "부사",
+          "tip": "앞뒤 사건이 동시에 벌어질 때 연결어로 자주 나와요.",
+          "word": "meanwhile"
+        }
+      ]
+    },
+    {
+      "en": "The minutes passed slowly, and each one felt like an hour to the unlucky lily maid. Why wasn't anyone coming? Where had the girls gone? What if they had all fainted? What if nobody ever came to rescue her? What if her muscles grew so tired and stiff that she couldn't hold on any longer? Anne looked down at the dark green water below, full of long, oily shadows, and shivered. Her vivid imagination began to fill her mind with all kinds of scary possibilities.",
+      "ko": "시간이 천천히 흘렀고, 불운한 백합 아가씨에게 1분 1분은 마치 한 시간처럼 길게 느껴졌다. 왜 아무도 안 오지? 애들은 어디로 간 걸까? 혹시 다들 기절해 버린 건 아닐까? 영영 아무도 구하러 안 오면 어쩌지? 팔다리가 너무 뻐근하고 힘이 빠져서 더는 못 버티면 어떡하지? 앤은 기름진 긴 그림자가 일렁이는 시퍼런 물속을 내려다보며 몸을 부르르 떨었다. 생생한 상상력이 앤의 머릿속을 온갖 무시무시한 상상으로 채우기 시작했다.",
+      "vocab": [
+        {
+          "lemma": "faint",
+          "level": "고1핵심",
+          "meaning": "기절하다, 실신하다",
+          "pos": "동사",
+          "tip": "형용사로는 '희미한'이라는 뜻도 있어요!",
+          "word": "fainted"
+        },
+        {
+          "lemma": "rescue",
+          "level": "고1핵심",
+          "meaning": "구조하다, 구출하다",
+          "pos": "동사",
+          "tip": "save보다 위급한 상황에서 구해 내는 느낌이 강해요.",
+          "word": "rescue"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)의 명사형!",
+          "word": "imagination"
+        },
+        {
+          "lemma": "possibility",
+          "level": "수능빈출",
+          "meaning": "가능성",
+          "pos": "명사",
+          "tip": "possible(가능한)의 명사형, 복수형 -ies 철자 주의!",
+          "word": "possibilities"
+        }
+      ]
+    },
+    {
+      "en": "Then, just when she felt she could not bear the pain in her arms and wrists for another second, Gilbert Blythe came rowing under the bridge in Harmon Andrews's small boat!",
+      "ko": "바로 그때, 앤이 팔과 손목의 통증을 단 1초도 더 못 참겠다고 생각한 순간, 길버트 블라이스가 하먼 앤드류스 아저씨의 작은 배를 저어 다리 밑으로 들어왔다!",
+      "vocab": [
+        {
+          "lemma": "bear",
+          "level": "고1핵심",
+          "meaning": "견디다, 참다",
+          "pos": "동사",
+          "tip": "'곰' 말고 동사로 '참다/견디다'(can't bear ~) 뜻이 시험에 잘 나와요!",
+          "word": "bear"
+        },
+        {
+          "lemma": "pain",
+          "level": "중학필수",
+          "meaning": "고통, 아픔",
+          "pos": "명사",
+          "tip": "마음의 아픔과 몸의 통증 둘 다 써요.",
+          "word": "pain"
+        },
+        {
+          "lemma": "wrist",
+          "level": "중학필수",
+          "meaning": "손목",
+          "pos": "명사",
+          "tip": "맨 앞 w는 묵음이라 [리스트]로 발음해요.",
+          "word": "wrists"
+        }
+      ]
+    },
+    {
+      "en": "Gilbert glanced up and was completely amazed. There was a pale little face staring down at him with big gray eyes that looked both frightened and full of pride.",
+      "ko": "위쪽을 힐끗 올려다본 길버트는 입이 떡 벌어졌다. 잔뜩 겁에 질렸으면서도 자존심만큼은 꺾이지 않은 커다란 회색 눈동자를 한 하얗게 질린 작은 얼굴이 자기를 내려다보고 있었기 때문이다.",
+      "vocab": [
+        {
+          "lemma": "glance",
+          "level": "고1핵심",
+          "meaning": "힐끗 보다",
+          "pos": "동사",
+          "tip": "glance up/at: 잠깐 스치듯 빠르게 보는 동작이에요.",
+          "word": "glanced"
+        },
+        {
+          "lemma": "amaze",
+          "level": "중학필수",
+          "meaning": "몹시 놀라게 하다 (amazed: 몹시 놀란)",
+          "pos": "형용사",
+          "tip": "사람이 감정을 느낄 땐 -ed(amazed)를 써요.",
+          "word": "amazed"
+        },
+        {
+          "lemma": "stare",
+          "level": "고1핵심",
+          "meaning": "뚫어지게 쳐다보다, 응시하다",
+          "pos": "동사",
+          "tip": "glance(힐끗)와 반대! 눈을 떼지 않고 빤히 보는 거예요.",
+          "word": "staring"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne Shirley! How on earth did you get up there?\" he shouted.",
+      "ko": "\"앤 셜리! 도대체 거기엔 어떻게 올라간 거야?\" 길버트가 소리쳤다.",
+      "vocab": [
+        {
+          "lemma": "how on earth",
+          "level": "고1핵심",
+          "meaning": "도대체 어떻게",
+          "pos": "숙어",
+          "tip": "의문사 뒤에 on earth를 붙이면 '도대체 ~'라는 강조가 돼요!",
+          "word": "How on earth"
+        },
+        {
+          "lemma": "shout",
+          "level": "중학필수",
+          "meaning": "소리치다, 외치다",
+          "pos": "동사",
+          "tip": "cry out과 비슷한 뜻으로 큰 소리로 부를 때 써요.",
+          "word": "shouted"
+        }
+      ]
+    },
+    {
+      "en": "Without waiting for an answer, he rowed close to the wooden post and reached out his hand. Anne had no other choice. Holding onto Gilbert Blythe's hand, she climbed awkwardly down into the boat. She sat in the back, soaked and furious, with her arms full of her dripping shawl and wet cloth. It was certainly difficult to look dignified in a situation like this!",
+      "ko": "길버트는 대답도 기다리지 않고 나무 기둥 가까이 배를 대고 손을 내밀었다. 앤에게는 다른 수가 없었다. 길버트 블라이스의 손을 붙잡은 채 어기적거리며 배 안으로 기어 내려온 앤은 흠뻑 젖어 부글부글 끓는 기분으로 배 뒷자리에 털썩 주저앉았다. 두 팔에는 물이 뚝뚝 떨어지는 숄과 젖은 검은 천이 한가득 안겨 있었다. 이런 꼴로 도도하게 품위를 지키기란 정말이지 너무 어려운 노릇이었다!",
+      "vocab": [
+        {
+          "lemma": "have no other choice",
+          "level": "고1핵심",
+          "meaning": "다른 선택의 여지가 없다",
+          "pos": "숙어",
+          "tip": "had no choice (but to ~) 구문과 함께 자주 출제돼요.",
+          "word": "no other choice"
+        },
+        {
+          "lemma": "awkwardly",
+          "level": "수능빈출",
+          "meaning": "어색하게, 서투르게",
+          "pos": "부사",
+          "tip": "awkward(어색한, 불편한) + -ly!",
+          "word": "awkwardly"
+        },
+        {
+          "lemma": "dignified",
+          "level": "수능빈출",
+          "meaning": "위엄 있는, 품위 있는",
+          "pos": "형용사",
+          "tip": "dignity(존엄, 품위)에서 나온 형용사예요.",
+          "word": "dignified"
+        },
+        {
+          "lemma": "situation",
+          "level": "중학필수",
+          "meaning": "상황, 처지",
+          "pos": "명사",
+          "tip": "in a situation like this: 이런 상황에서.",
+          "word": "situation"
+        }
+      ]
+    },
+    {
+      "en": "\"What happened, Anne?\" asked Gilbert, picking up his oars.",
+      "ko": "\"무슨 일이야, 앤?\" 길버트가 노를 집어 들며 물었다.",
+      "vocab": [
+        {
+          "lemma": "pick up",
+          "level": "중학필수",
+          "meaning": "~을 집어 들다",
+          "pos": "숙어",
+          "tip": "이어동사라 명사가 짧으면 pick it up처럼 가운데 넣어요.",
+          "word": "picking up"
+        },
+        {
+          "lemma": "oar",
+          "level": "고1핵심",
+          "meaning": "(배의) 노",
+          "pos": "명사",
+          "tip": "row(노를 젓다)와 짝꿍으로 잘 나와요!",
+          "word": "oars"
+        }
+      ]
+    },
+    {
+      "en": "\"We were acting out the story of Elaine,\" Anne explained coldly, without even looking at her rescuer. \"I had to float down to Camelot in the royal boat—I mean, the flat boat. It started to leak, so I climbed onto the wooden post. The other girls ran to get help. Would you be kind enough to row me to the shore?\"",
+      "ko": "\"일레인 이야기를 놀이로 하고 있었어.\" 앤은 자기를 구해 준 사람 얼굴은 쳐다보지도 않은 채 싸늘하게 설명했다. \"내가 여왕의 배—아니, 납작배를 타고 카멜롯으로 떠내려가는 차례였거든. 그런데 배에 물이 새기 시작해서 기둥 위로 올라간 거야. 다른 애들은 사람 부르러 뛰어갔어. 나를 강가까지 배로 태워다 주겠니?\"",
+      "vocab": [
+        {
+          "lemma": "coldly",
+          "level": "중학필수",
+          "meaning": "차갑게, 냉담하게",
+          "pos": "부사",
+          "tip": "기온뿐 아니라 말투·태도가 쌀쌀할 때도 써요.",
+          "word": "coldly"
+        },
+        {
+          "lemma": "rescuer",
+          "level": "고1핵심",
+          "meaning": "구조자, 구해 준 사람",
+          "pos": "명사",
+          "tip": "rescue(구조하다) + -er(사람).",
+          "word": "rescuer"
+        },
+        {
+          "lemma": "leak",
+          "level": "수능빈출",
+          "meaning": "(물·정보 등이) 새다",
+          "pos": "동사",
+          "tip": "물뿐만 아니라 '비밀이 새어 나가다'에도 써요!",
+          "word": "leak"
+        }
+      ]
+    },
+    {
+      "en": "Gilbert politely rowed to the landing spot. Refusing any help from him, Anne jumped quickly onto the shore.",
+      "ko": "길버트는 군말 없이 친절하게 배 대는 곳까지 노를 저어 갔다. 앤은 그의 부축 따위는 딱 잘라 거절하고 날렵하게 뭍으로 뛰어내렸다.",
+      "vocab": [
+        {
+          "lemma": "politely",
+          "level": "중학필수",
+          "meaning": "정중하게, 예의 바르게",
+          "pos": "부사",
+          "tip": "반대말은 impolitely / rudely예요.",
+          "word": "politely"
+        },
+        {
+          "lemma": "refuse",
+          "level": "중학필수",
+          "meaning": "거절하다, 거부하다",
+          "pos": "동사",
+          "tip": "뒤에 to부정사를 주로 쓰며, 제안·도움을 거절할 때 써요.",
+          "word": "Refusing"
+        }
+      ]
+    },
+    {
+      "en": "\"Thank you very much for your help,\" she said proudly as she turned away. However, Gilbert had also jumped out of the boat and gently placed a hand on her arm to stop her.",
+      "ko": "\"도와줘서 대단히 고맙네.\" 앤은 도도하게 말하며 몸을 돌렸다. 하지만 길버트 역시 배에서 뛰어내려 앤이 가지 못하게 팔에 슬쩍 손을 올렸다.",
+      "vocab": [
+        {
+          "lemma": "proudly",
+          "level": "중학필수",
+          "meaning": "도도하게, 자랑스럽게",
+          "pos": "부사",
+          "tip": "여기서는 '자랑스러워서'가 아니라 '자존심 세우며 거만하게'라는 뜻!",
+          "word": "proudly"
+        },
+        {
+          "lemma": "place",
+          "level": "중학필수",
+          "meaning": "(~을) 놓다, 두다",
+          "pos": "동사",
+          "tip": "명사 '장소' 말고 동사로 '살며시 놓다'라는 뜻도 중요해요.",
+          "word": "placed"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne,\" he said quickly, \"listen to me. Can't we be good friends? I'm terribly sorry I teased you about your hair back then. I didn't mean to upset you—I only meant it as a joke. Besides, that happened such a long time ago. Honestly, I think your hair is really pretty now. Please, let's be friends.\"",
+      "ko": "\"앤,\" 길버트가 다급하게 말했다. \"내 말 좀 들어 봐. 우리 좋은 친구로 지내면 안 될까? 그때 네 머리색 가지고 놀린 건 정말 미안해. 널 화나게 하려던 게 아니라 그냥 장난이었어. 게다가 아주 옛날 일이잖아. 진짜로, 난 요즘 네 머리 색깔 엄청 예쁘다고 생각해. 제발, 우리 친구 하자.\"",
+      "vocab": [
+        {
+          "lemma": "tease",
+          "level": "고1핵심",
+          "meaning": "놀리다, 장난치다",
+          "pos": "동사",
+          "tip": "make fun of와 비슷한 뜻의 한 단어 동사예요.",
+          "word": "teased"
+        },
+        {
+          "lemma": "upset",
+          "level": "중학필수",
+          "meaning": "속상하게 하다, 화나게 하다",
+          "pos": "동사",
+          "tip": "형용사(속상한)와 동사(속상하게 하다) 모양이 같아요!",
+          "word": "upset"
+        },
+        {
+          "lemma": "besides",
+          "level": "수능빈출",
+          "meaning": "게다가, 그뿐만 아니라",
+          "pos": "부사",
+          "tip": "앞 내용에 이유를 하나 더 덧붙일 때 쓰여요 (in addition).",
+          "word": "Besides"
+        }
+      ]
+    },
+    {
+      "en": "For a moment, Anne hesitated. Beneath all her hurt pride, she felt something new and strange. The half-shy, half-eager expression in Gilbert's brown eyes was actually quite nice to look at. Her heart gave a quick, funny little jump. However, her old anger immediately hardened her shaky determination. The memory from two years ago flashed back as clearly as if it had happened yesterday. Gilbert had called her \"carrots\" and humiliated her in front of the whole school. To older people, her anger might seem as silly as the joke itself, yet time had not softened her feelings at all. She hated Gilbert Blythe! She would never forgive him!",
+      "ko": "앤은 순간 망설였다. 자존심이 상해 부글거리던 마음 한구석에서 묘하고 낯선 기분이 스멀스멀 올라왔다. 수줍어하면서도 간절하게 바라보는 길버트의 갈색 눈빛이 왠지 보기 좋았던 것이다. 심장이 콩닥 하고 이상하게 한 번 뛰었다. 하지만 해묵은 원망이 흔들리던 마음을 곧바로 딱딱하게 굳혀 버렸다. 2년 전 그날의 기억이 마치 어제 일처럼 선명하게 떠올랐다. 길버트는 전교생 앞에서 앤을 '홍당무'라고 부르며 창피를 주었었다. 어른들 눈에는 그 장난만큼이나 앤의 분노도 우습게 보였겠지만, 시간은 앤의 마음을 조금도 누그러뜨리지 못했다. 앤은 길버트 블라이스가 싫었다! 절대 용서하지 않을 거였다!",
+      "vocab": [
+        {
+          "lemma": "hesitate",
+          "level": "고1핵심",
+          "meaning": "망설이다, 주저하다",
+          "pos": "동사",
+          "tip": "don't hesitate to ~: 망설이지 말고 ~하다.",
+          "word": "hesitated"
+        },
+        {
+          "lemma": "expression",
+          "level": "중학필수",
+          "meaning": "표정, 표현",
+          "pos": "명사",
+          "tip": "문맥에 따라 '얼굴 표정'인지 '말의 표현'인지 구분해요!",
+          "word": "expression"
+        },
+        {
+          "lemma": "determination",
+          "level": "수능빈출",
+          "meaning": "결심, 투지, 단호함",
+          "pos": "명사",
+          "tip": "determine(결심하다)의 명사형!",
+          "word": "determination"
+        },
+        {
+          "lemma": "forgive",
+          "level": "중학필수",
+          "meaning": "용서하다",
+          "pos": "동사",
+          "tip": "변화형: forgive - forgave - forgiven.",
+          "word": "forgive"
+        }
+      ]
+    },
+    {
+      "en": "\"No,\" she replied coldly. \"I will never be friends with you, Gilbert Blythe, and I don't want to be!\"",
+      "ko": "\"싫어.\" 앤은 싸늘하게 대꾸했다. \"난 너랑 절대 친구 안 해, 길버트 블라이스! 되고 싶지도 않아!\"",
+      "vocab": [
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "answer보다 대화나 편지에 '응답/대꾸하다' 느낌으로 잘 쓰여요.",
+          "word": "replied"
+        },
+        {
+          "lemma": "coldly",
+          "level": "중학필수",
+          "meaning": "차갑게, 냉정하게",
+          "pos": "부사",
+          "tip": "-ly를 붙여 부사를 만든 기본 형태예요.",
+          "word": "coldly"
+        }
+      ]
+    },
+    {
+      "en": "\"Fine!\" Gilbert jumped back into his boat, his cheeks red with anger. \"I'll never ask you to be friends again, Anne Shirley. And I don't care anymore!\"",
+      "ko": "\"그래, 좋아!\" 길버트는 두 볼이 분노로 벌게진 채 배로 뛰어올랐다. \"다시는 너한테 친구 하자고 안 할 거야, 앤 셜리! 나도 이제 신경 안 써!\"",
+      "vocab": [
+        {
+          "lemma": "anger",
+          "level": "중학필수",
+          "meaning": "분노, 화",
+          "pos": "명사",
+          "tip": "angry(화난)의 명사형!",
+          "word": "anger"
+        },
+        {
+          "lemma": "anymore",
+          "level": "중학필수",
+          "meaning": "더 이상 (~않다)",
+          "pos": "부사",
+          "tip": "not ~ anymore: 이제는 더 이상 ~하지 않다.",
+          "word": "anymore"
+        }
+      ]
+    },
+    {
+      "en": "He rowed away with fast, angry strokes, and Anne walked up the steep path lined with ferns under the maple trees. She held her head up high, yet she noticed a strange feeling of regret. She almost wished she had answered Gilbert differently. Of course, he had insulted her terribly, but still—! All in all, Anne felt it would be a relief to sit down and have a good cry. She was completely exhausted, because the shock of her fear and the strain of holding on were finally hitting her.",
+      "ko": "길버트는 화가 난 듯 힘차게 노를 저어 멀어져 갔고, 앤은 단풍나무 아래 양치식물이 늘어선 가파른 오솔길을 걸어 올라갔다. 고개는 빳빳이 들었지만, 마음 한구석에는 이상하게도 후회 같은 기분이 스쳤다. 길버트에게 조금 다르게 대답했더라면 좋았을 걸, 하는 생각이 슬쩍 들었던 것이다. 물론 그가 끔찍하게 모욕을 준 건 맞지만, 그래도...! 어쨌든 앤은 어딘가에 털썩 주저앉아 실컷 울고 나면 속이 좀 후련할 것 같았다. 공포에 떨고 기둥에 매달려 버티느라 긴장이 한꺼번에 몰려와 온몸에 기운이 쏙 빠져 버린 탓이었다.",
+      "vocab": [
+        {
+          "lemma": "regret",
+          "level": "고1핵심",
+          "meaning": "후회, 유감",
+          "pos": "명사",
+          "tip": "동사로 '후회하다'도 되고, 명사로 '후회'도 돼요.",
+          "word": "regret"
+        },
+        {
+          "lemma": "insult",
+          "level": "수능빈출",
+          "meaning": "모욕하다, 창피를 주다",
+          "pos": "동사",
+          "tip": "앞쪽을 강세(INsult)로 읽으면 명사, 뒤(inSULT)는 동사!",
+          "word": "insulted"
+        },
+        {
+          "lemma": "relief",
+          "level": "고1핵심",
+          "meaning": "안도감, 후련함",
+          "pos": "명사",
+          "tip": "relieve(안도시키다)의 명사형! What a relief!(휴, 다행이다!)",
+          "word": "relief"
+        },
+        {
+          "lemma": "exhausted",
+          "level": "고1핵심",
+          "meaning": "기진맥진한, 완전히 지친",
+          "pos": "형용사",
+          "tip": "tired보다 훨씬 더 '녹초가 된' 느낌이에요.",
+          "word": "exhausted"
+        }
+      ]
+    },
+    {
+      "en": "Halfway up the path, she ran into Jane and Diana, who were rushing back to the pond in a total panic. They had found nobody at Orchard Slope because both Mr. and Mrs. Barry were out. There, Ruby Gillis had broken down crying uncontrollably, so they left her to calm down on her own. Meanwhile, Jane and Diana had raced through the Haunted Wood and across the stream to Green Gables. They hadn't found anyone there either, since Marilla had gone to Carmody and Matthew was busy making hay in the back field.",
+      "ko": "길을 반쯤 올라갔을 때, 앤은 완전히 패닉에 빠져 연못으로 다시 달려 내려오던 제인과 다이애나를 딱 마주쳤다. 배리 부부가 모두 외출 중이라 오처드 슬로프 집에는 아무도 없었다. 루비 길리스는 거기서 주저앉아 울음을 터뜨리며 진정을 못 했기 때문에, 둘은 루비가 스스로 가라앉히도록 내버려 두고 '유령의 숲'을 지나 개울을 건너 초록 지붕 집까지 내달렸던 것이다. 하지만 마릴라는 카모디에 가고 매슈는 뒷밭에서 건초를 만들고 있어서 거기에도 아무도 없었다.",
+      "vocab": [
+        {
+          "lemma": "run into",
+          "level": "고1핵심",
+          "meaning": "~와 우연히 마주치다",
+          "pos": "숙어",
+          "tip": "meet by chance와 같아요! '부딪히다' 뜻도 있어요.",
+          "word": "ran into"
+        },
+        {
+          "lemma": "panic",
+          "level": "고1핵심",
+          "meaning": "공황 상태, 극심한 공포",
+          "pos": "명사",
+          "tip": "in a panic: 공포에 질려 당황한 상태로.",
+          "word": "panic"
+        },
+        {
+          "lemma": "calm down",
+          "level": "중학필수",
+          "meaning": "진정하다, 가라앉히다",
+          "pos": "숙어",
+          "tip": "흥분하거나 놀란 마음을 차분하게 만들 때 꼭 쓰는 표현!",
+          "word": "calm down"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Anne!\" gasped Diana, throwing her arms around Anne's neck and crying with relief and joy. \"Oh, Anne—we thought—you had drowned—and we felt like murderers—because we made you play Elaine. And Ruby is crying nonstop—oh, Anne, how did you survive?\"",
+      "ko": "\"세상에, 앤!\" 다이애나가 앤의 목을 와락 끌어안고 안도와 기쁨의 눈물을 쏟으며 헐떡였다. \"오, 앤—우린 네가—물에 빠진 줄 알고—우리가 살인자라도 된 것 같았어—우리가 너한테 일레인 역을 시켰으니까. 루비도 계속 울고 불고 난리야—어머, 앤, 대체 어떻게 살아난 거야?\"",
+      "vocab": [
+        {
+          "lemma": "gasp",
+          "level": "고1핵심",
+          "meaning": "숨을 헐떡이다, 헉 하고 말하다",
+          "pos": "동사",
+          "tip": "놀라거나 숨이 차서 숨을 들이마시며 말할 때 써요.",
+          "word": "gasped"
+        },
+        {
+          "lemma": "drown",
+          "level": "고1핵심",
+          "meaning": "익사하다, 물에 빠져 죽다",
+          "pos": "동사",
+          "tip": "had drowned처럼 과거보다 더 앞선 일이라 과거완료가 쓰였어요.",
+          "word": "drowned"
+        },
+        {
+          "lemma": "survive",
+          "level": "중학필수",
+          "meaning": "살아남다, 생존하다",
+          "pos": "동사",
+          "tip": "명사형 survival(생존), survivor(생존자)도 함께 외워 두세요!",
+          "word": "survive"
+        }
+      ]
+    },
+    {
+      "en": "\"I climbed onto one of the wooden posts,\" Anne explained tiredly, \"and Gilbert Blythe came by in Mr. Andrews's boat and brought me to shore.\"",
+      "ko": "\"다리 기둥 하나에 기어올라가 있었어.\" 앤이 지친 목소리로 설명했다. \"그러다 길버트 블라이스가 앤드류스 아저씨 배를 타고 지나가다가 나를 뭍으로 데려다줬어.\"",
+      "vocab": [
+        {
+          "lemma": "climb",
+          "level": "중학필수",
+          "meaning": "기어오르다, 올라가다",
+          "pos": "동사",
+          "tip": "끝의 b는 묵음! [클라임]으로 발음해요.",
+          "word": "climbed"
+        },
+        {
+          "lemma": "shore",
+          "level": "중학필수",
+          "meaning": "물가, 강가, 해안",
+          "pos": "명사",
+          "tip": "바다나 호수, 강의 육지 쪽 가장자리를 뜻해요.",
+          "word": "shore"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Anne, how wonderful of him! Why, it's so romantic!\" said Jane, finally catching her breath enough to speak. \"Of course you'll talk to him after this.\"",
+      "ko": "\"와, 앤, 길버트 진짜 멋지다! 어머, 완전 로맨틱해!\" 제인이 마침내 말을 이을 만큼 숨을 돌리며 감탄했다. \"이 일 이후로 당연히 길버트랑 말 트겠지?\"",
+      "vocab": [
+        {
+          "lemma": "wonderful",
+          "level": "중학필수",
+          "meaning": "멋진, 훌륭한",
+          "pos": "형용사",
+          "tip": "how + 형용사 + of + 사람: '(누가) 정말 ~하구나!' 감탄문 패턴이에요.",
+          "word": "wonderful"
+        },
+        {
+          "lemma": "catch one's breath",
+          "level": "고1핵심",
+          "meaning": "숨을 고르다, 한숨 돌리다",
+          "pos": "숙어",
+          "tip": "숨이 찬 뒤 다시 정상 호흡을 되찾을 때 쓰는 관용구예요.",
+          "word": "catching her breath"
+        }
+      ]
+    },
+    {
+      "en": "\"Of course I won't,\" Anne snapped, showing a brief spark of her usual fierce spirit. \"And I never want to hear the word 'romantic' again, Jane Andrews! I'm terribly sorry you girls were so scared. It's all my fault. I'm sure I was born under an unlucky star. Everything I do gets me or my dearest friends into trouble. We lost your father's boat, Diana, and I have a strong feeling we won't be allowed to row on the pond anymore.\"",
+      "ko": "\"당연히 안 하지!\" 앤은 평소의 깐깐한 기세가 잠깐 되살아나며 쏘아붙였다. \"그리고 제발 '로맨틱'이라는 말 좀 다시는 꺼내지 마, 제인 앤드류스! 너희들 이렇게 겁먹게 해서 정말 미안해. 다 내 잘못이야. 난 분명 불운한 별을 타고났나 봐. 내가 하는 일마다 나 아니면 제일 소중한 친구들을 곤경에 빠뜨리잖아. 다이애나, 네 아빠 배도 잃어버렸으니 이제 다시는 연못에서 노 젓지 못하게 될 것 같은 불길한 예감이 들어.\"",
+      "vocab": [
+        {
+          "lemma": "snap",
+          "level": "고1핵심",
+          "meaning": "쏘아붙이다, 딱 잘라 말하다",
+          "pos": "동사",
+          "tip": "원래 '딱 부러지다'인데, 대화문에선 '날카롭게 쏘아붙이다' 뜻으로 자주 나와요!",
+          "word": "snapped"
+        },
+        {
+          "lemma": "fault",
+          "level": "중학필수",
+          "meaning": "잘못, 책임",
+          "pos": "명사",
+          "tip": "It's my fault: 다 내 잘못이야.",
+          "word": "fault"
+        },
+        {
+          "lemma": "allow",
+          "level": "중학필수",
+          "meaning": "허락하다",
+          "pos": "동사",
+          "tip": "be allowed to ~: ~하도록 허락받다(수동태 단골!).",
+          "word": "allowed"
+        }
+      ]
+    },
+    {
+      "en": "Anne's bad feeling turned out to be much more accurate than usual. Both the Barry and Cuthbert families were deeply shocked when they heard what had happened that afternoon.",
+      "ko": "앤의 불길한 예감은 평소보다 훨씬 정확하게 들어맞았다. 그날 오후에 벌어진 사건을 전해 들은 배리 댁과 커스버트 댁 식구들은 모두 기절할 듯이 놀라고 말았다.",
+      "vocab": [
+        {
+          "lemma": "turn out",
+          "level": "수능빈출",
+          "meaning": "~인 것으로 드러나다, 판명되다",
+          "pos": "숙어",
+          "tip": "turn out to be ~: 결국 ~임이 밝혀지다(수능 필수 숙어!).",
+          "word": "turned out"
+        },
+        {
+          "lemma": "accurate",
+          "level": "수능빈출",
+          "meaning": "정확한",
+          "pos": "형용사",
+          "tip": "예측, 시계, 정보가 딱 맞을 때 쓰는 단어예요.",
+          "word": "accurate"
+        },
+        {
+          "lemma": "shock",
+          "level": "중학필수",
+          "meaning": "충격을 주다 (shocked: 큰 충격을 받은)",
+          "pos": "형용사",
+          "tip": "surprised보다 훨씬 놀라고 정신이 아득해지는 느낌이에요.",
+          "word": "shocked"
+        }
+      ]
+    },
+    {
+      "en": "\"Will you ever learn to use some common sense, Anne?\" groaned Marilla.",
+      "ko": "\"앤, 넌 대체 언제쯤 철이 들어서 분별력 있게 굴 거니?\" 마릴라가 앓는 소리를 냈다.",
+      "vocab": [
+        {
+          "lemma": "common sense",
+          "level": "고1핵심",
+          "meaning": "상식, 분별력",
+          "pos": "명사",
+          "tip": "누구나 당연히 알아야 할 기본 판단력을 뜻해요.",
+          "word": "common sense"
+        },
+        {
+          "lemma": "groan",
+          "level": "고1핵심",
+          "meaning": "신음하듯 말하다, 투덜거리다",
+          "pos": "동사",
+          "tip": "답답하거나 아파서 '으으' 소리를 내며 말할 때 써요.",
+          "word": "groaned"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, yes, I think I will, Marilla,\" Anne replied hopefully. A good cry in the peaceful quiet of her east gable bedroom had calmed her nerves and brought back her usual cheerfulness. \"I think my chances of becoming sensible are brighter now than ever.\"",
+      "ko": "\"아, 네, 곧 그렇게 될 것 같아요, 마릴라.\" 앤이 희망찬 목소리로 대답했다. 동쪽 박공방의 고요한 혼자만의 공간에서 실컷 울고 나자 놀란 마음도 가라앉고 평소의 명랑함도 되찾은 터였다. \"이제 제가 철들 가능성이 그 어느 때보다 밝아진 것 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "hopefully",
+          "level": "중학필수",
+          "meaning": "희망적으로, 기대하며",
+          "pos": "부사",
+          "tip": "hopeful(희망에 찬) + -ly! '바라건대'라는 뜻으로도 써요.",
+          "word": "hopefully"
+        },
+        {
+          "lemma": "usual",
+          "level": "중학필수",
+          "meaning": "평소의, 늘 있는",
+          "pos": "형용사",
+          "tip": "as usual(평소처럼), than usual(평소보다) 덩어리로 익히세요.",
+          "word": "usual"
+        },
+        {
+          "lemma": "sensible",
+          "level": "수능빈출",
+          "meaning": "분별 있는, 현명한",
+          "pos": "형용사",
+          "tip": "sensitive(예민한/민감한)와 헷갈리지 마세요! 시험 단골 함정!",
+          "word": "sensible"
+        }
+      ]
+    },
+    {
+      "en": "\"I really don't see how,\" said Marilla.",
+      "ko": "\"내 눈엔 도무지 어째서 그런지 모르겠구나.\" 마릴라가 말했다.",
+      "vocab": [
+        {
+          "lemma": "really",
+          "level": "중학필수",
+          "meaning": "정말로, 도무지",
+          "pos": "부사",
+          "tip": "부정문에서 '정말로 ~않다'로 어조를 강조해요.",
+          "word": "really"
+        },
+        {
+          "lemma": "see",
+          "level": "중학필수",
+          "meaning": "이해하다, 알다",
+          "pos": "동사",
+          "tip": "눈으로 '보다' 말고 '이해하다(understand)' 뜻으로 아주 자주 쓰여요!",
+          "word": "see"
+        }
+      ]
+    },
+    {
+      "en": "\"Well,\" explained Anne, \"I learned a new and valuable lesson today. Ever since I came to Green Gables, I've been making mistakes, and each one has helped cure me of a big weakness. The amethyst brooch incident cured me of touching things that didn't belong to me. The Haunted Wood mistake cured me of letting my imagination run wild. The medicine cake mistake cured me of being careless in the kitchen. Dyeing my hair cured me of caring too much about my looks. I hardly ever think about my hair or nose now—well, very rarely. And today's mistake is going to cure me of being too romantic. I've decided there is no point in trying to be romantic in Avonlea. It was probably easy enough in the castles of Camelot hundreds of years ago, but romance isn't appreciated today. I'm quite sure you'll soon see a big improvement in me in this area, Marilla.\"",
+      "ko": "\"그게 말이죠,\" 앤이 조목조목 설명했다. \"오늘 아주 새롭고 값진 교훈을 얻었거든요. 초록 지붕 집에 온 뒤로 제가 계속 실수를 저질렀는데, 그때마다 제 큰 단점을 하나씩 고쳐 주었잖아요. 자수정 브로치 사건은 남의 물건에 함부로 손대는 버릇을 고쳐 주었고요. 유령의 숲 실수는 상상력이 멋대로 날뛰게 두는 버릇을 고쳐 주었어요. 진통제 케이크 실수는 요리할 때 덤벙대는 버릇을 고쳐 주었고, 머리 염색 사건은 외모에 지나치게 신경 쓰는 허영심을 고쳐 주었죠. 요즘은 머리카락이나 코 생각은 거의 안 해요—뭐, 아주 가끔만 빼고요. 그리고 오늘 실수는 제가 지나치게 로맨틱해지는 병을 고쳐 줄 거예요. 이제 깨달았는데, 에이번리에서는 로맨틱해지려고 애써 봐야 아무 소용이 없어요. 수백 년 전 탑이 솟은 카멜롯 성에서라면 쉬웠겠지만, 요즘 세상에서는 낭만 같은 걸 알아주지 않거든요. 머지않아 이 부분에서 제가 몰라보게 달라진 모습을 보시게 될 거예요, 마릴라.\"",
+      "vocab": [
+        {
+          "lemma": "valuable",
+          "level": "중학필수",
+          "meaning": "값진, 귀중한",
+          "pos": "형용사",
+          "tip": "invaluable은 '가치 없는'이 아니라 '매우 귀중한'이라는 뜻! 주의하세요.",
+          "word": "valuable"
+        },
+        {
+          "lemma": "weakness",
+          "level": "중학필수",
+          "meaning": "약점, 단점",
+          "pos": "명사",
+          "tip": "반대말은 strength(강점, 장점)예요.",
+          "word": "weakness"
+        },
+        {
+          "lemma": "careless",
+          "level": "고1핵심",
+          "meaning": "부주의한, 덤벙대는",
+          "pos": "형용사",
+          "tip": "care + -less(~이 없는)! 반대말은 careful이에요.",
+          "word": "careless"
+        },
+        {
+          "lemma": "improvement",
+          "level": "수능빈출",
+          "meaning": "발전, 개선, 향상",
+          "pos": "명사",
+          "tip": "improve(개선하다, 나아지다)의 명사형!",
+          "word": "improvement"
+        }
+      ]
+    },
+    {
+      "en": "\"I certainly hope so,\" said Marilla doubtfully.",
+      "ko": "\"제발 그랬으면 좋겠구나.\" 마릴라가 미심쩍다는 듯이 말했다.",
+      "vocab": [
+        {
+          "lemma": "certainly",
+          "level": "중학필수",
+          "meaning": "확실히, 물론",
+          "pos": "부사",
+          "tip": "definitely, surely와 비슷한 강조 부사예요.",
+          "word": "certainly"
+        },
+        {
+          "lemma": "doubtfully",
+          "level": "고1핵심",
+          "meaning": "의심스럽게, 미심쩍어하며",
+          "pos": "부사",
+          "tip": "doubt(의심)에서 b는 묵음! [다우트풀리]로 읽어요.",
+          "word": "doubtfully"
+        }
+      ]
+    },
+    {
+      "en": "However, Matthew had been sitting quietly in his corner. When Marilla left the room, he gently placed a hand on Anne's shoulder.",
+      "ko": "하지만 구석에 조용히 앉아 있던 매슈는 마릴라가 방을 나가자 앤의 어깨에 다정하게 손을 얹었다.",
+      "vocab": [
+        {
+          "lemma": "quietly",
+          "level": "중학필수",
+          "meaning": "조용히",
+          "pos": "부사",
+          "tip": "quiet(조용한)와 quite(꽤) 철자 헷갈리지 않게 조심!",
+          "word": "quietly"
+        },
+        {
+          "lemma": "gently",
+          "level": "중학필수",
+          "meaning": "부드럽게, 다정하게",
+          "pos": "부사",
+          "tip": "gentle(온화한) + -ly (le가 ly로 바뀌어요).",
+          "word": "gently"
+        }
+      ]
+    },
+    {
+      "en": "\"Don't give up all your romance, Anne,\" he whispered shyly. \"A little bit of it is a good thing—not too much, of course—but keep a little of it, Anne, keep a little of it.\"",
+      "ko": "\"네 낭만을 다 버리진 말아라, 앤.\" 매슈가 수줍게 속삭였다. \"조금쯤은 좋은 거란다—물론 너무 지나치면 안 되겠지만—그래도 조금은 간직하렴, 앤. 조금은 간직하렴.\"",
+      "vocab": [
+        {
+          "lemma": "give up",
+          "level": "중학필수",
+          "meaning": "포기하다, 그만두다",
+          "pos": "숙어",
+          "tip": "뒤에 동사가 올 땐 꼭 -ing 형태(동명사)를 써요!",
+          "word": "give up"
+        },
+        {
+          "lemma": "whisper",
+          "level": "중학필수",
+          "meaning": "속삭이다",
+          "pos": "동사",
+          "tip": "매슈가 마릴라 몰래 작게 말하는 따뜻한 장면이에요.",
+          "word": "whispered"
+        },
+        {
+          "lemma": "shyly",
+          "level": "중학필수",
+          "meaning": "수줍게, 수줍어하며",
+          "pos": "부사",
+          "tip": "shy(수줍은) + -ly! y를 i로 고치지 않고 그대로 붙여요.",
+          "word": "shyly"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "[내용 이해] 다리 기둥에 매달려 있다가 길버트에게 구조된 앤은 그 뒤 어떤 행동을 했나요?",
+      "options": [
+        "길버트에게 진심으로 사과를 받아들여 바로 친구가 되었다.",
+        "다시는 배를 타지 않겠다고 길버트와 약속했다.",
+        "과거에 놀림받은 기억이 떠올라 친구가 되자는 제안을 차갑게 거절했다.",
+        "루비와 다이애나를 구해 달라고 길버트에게 부탁했다."
+      ],
+      "answer": 2,
+      "explanation": "앤은 길버트에게 구출되어 고마움을 느끼고 잠시 흔들리기도 했지만, 2년 전 학교에서 '홍당무(carrots)'라고 놀림받은 기억이 생생하게 떠올라 결국 친구 제안을 차갑게 거절했어요."
+    },
+    {
+      "question": "[어휘] 다음 문장에서 밑줄 친 'sensible'의 뜻으로 알맞은 것은? \"I think my chances of becoming sensible are brighter now than ever.\"",
+      "options": [
+        "매우 예민하고 상처받기 쉬운",
+        "분별 있고 현명한",
+        "낭만적이고 공상에 빠진",
+        "어색하고 서투른"
+      ],
+      "answer": 1,
+      "explanation": "'sensible'은 '분별 있는, 현명한'이라는 뜻으로, 마릴라와 앤의 대화에서 '철이 들고 분별력 있게 되다'라는 맥락으로 쓰였어요. 참고로 '예민한/민감한'은 'sensitive'예요!"
+    },
+    {
+      "question": "[어휘] 다음 문장에서 'turned out'이 문맥상 뜻하는 바로 가장 알맞은 것은? \"Anne's bad feeling turned out to be much more accurate than usual.\"",
+      "options": [
+        "~인 것으로 드러나다 (판명되다)",
+        "갑자기 방향을 바꾸다",
+        "불을 끄고 잠자리에 들다",
+        "큰소리로 거절하다"
+      ],
+      "answer": 0,
+      "explanation": "'turn out'은 '(결과가) ~인 것으로 드러나다/판명되다'라는 뜻의 수능 빈출 숙어예요. 따라서 앤의 불길한 예감이 평소보다 훨씬 정확하게 맞아떨어졌다는 뜻이 돼요."
+    }
+  ]
+}

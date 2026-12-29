@@ -1,0 +1,899 @@
+{
+  "chapter": 26,
+  "title_en": "The Story Club Is Formed",
+  "title_ko": "이야기 클럽이 탄생하다",
+  "summary_ko": "콘서트 후유증으로 시끌벅적한 에이번리 학교와 열세 살이 된 앤의 거침없는 창작 이야기가 펼쳐집니다.",
+  "paragraphs": [
+    {
+      "en": "The younger students of Avonlea found it hard to settle back into their ordinary daily routine. For Anne especially, life felt terribly dull and meaningless after weeks of pure excitement. Could she ever return to the quiet, simple joys from before the concert? At first, as she told Diana, she did not really think she could.",
+      "ko": "에이번리의 어린 학생들은 다시 평범한 일상으로 돌아가는 게 쉽지 않았어요. 특히 앤에게는 몇 주 동안 이어진 설렘이 끝나고 나니, 하루하루가 끔찍할 만큼 밋밋하고 재미없게 느껴졌죠. 콘서트 전의 그 조용하고 소소한 즐거움으로 과연 돌아갈 수 있을까요? 처음에 앤은 다이애나에게 도저히 그럴 수 없을 것 같다고 말했어요.",
+      "vocab": [
+        {
+          "lemma": "ordinary",
+          "level": "중학필수",
+          "meaning": "평범한, 보통의",
+          "pos": "형용사",
+          "tip": "daily routine(일상) 같은 표현과 자주 어울려 쓰여요.",
+          "word": "ordinary"
+        },
+        {
+          "lemma": "meaningless",
+          "level": "고1핵심",
+          "meaning": "의미 없는, 무의미한",
+          "pos": "형용사",
+          "tip": "명사 meaning 뒤에 '~이 없는'을 뜻하는 -less가 붙은 말이에요.",
+          "word": "meaningless"
+        },
+        {
+          "lemma": "excitement",
+          "level": "중학필수",
+          "meaning": "설렘, 흥분",
+          "pos": "명사",
+          "tip": "동사 excite(흥분시키다)의 명사형이에요.",
+          "word": "excitement"
+        }
+      ]
+    },
+    {
+      "en": "“I am completely certain, Diana, that life will never be the same as in the old days,” Anne said gloomily, as if talking about fifty years ago. “Maybe I will get used to it eventually, but concerts seem to ruin everyday life. I suppose that is why Marilla disapproves of them. Marilla is such a sensible woman. It must be much better to be sensible, yet I do not want to be that way because sensible people are so unromantic. Mrs. Lynde says there is zero chance of me ever becoming sensible, though you never know. Right now, I feel like I might grow up to be sensible after all. Maybe that is only because I am exhausted. I simply could not fall asleep for hours last night. I just lay awake and pictured the concert over and over again. Still, that is one wonderful thing about big events—it is so lovely to look back on them.”",
+      "ko": "“다이애나, 난 확신해. 내 인생은 이제 옛날과 절대 같아질 수 없을 거야.” 앤이 마치 적어도 50년 전 일을 떠올리는 것처럼 우울한 목소리로 말했어요. “시간이 지나면 익숙해질지도 모르지만, 콘서트는 사람을 평범한 일상에 못 견디게 망쳐 놓는 것 같아. 그래서 마릴라 아주머니도 콘서트를 못마땅해하시나 봐. 아주머니는 정말 분별력 있는 분이잖아. 분별력 있게 사는 게 훨씬 낫긴 하겠지만, 그래도 난 그런 사람이 되고 싶진 않아. 너무 낭만이 없거든. 린드 아주머니는 내가 그렇게 될 걱정은 눈곱만큼도 없대. 하지만 앞일은 모르는 거잖아. 지금 기분엔 나도 언젠가 분별력 있는 어른이 될 것만 같아. 뭐, 그냥 피곤해서 그런 거겠지만. 어젯밤엔 몇 시간이나 도무지 잠이 안 오더라. 눈을 말똥말똥 뜨고 누워서 콘서트 장면을 몇 번이고 머릿속으로 다시 그렸어. 그래도 이런 큰 행사에 멋진 점이 하나 있다면, 나중에 뒤돌아볼 때 정말 행복하다는 거야.”",
+      "vocab": [
+        {
+          "lemma": "gloomily",
+          "level": "고1핵심",
+          "meaning": "우울하게, 침울하게",
+          "pos": "부사",
+          "tip": "형용사 gloomy(우울한)에 -ly가 붙은 부사예요.",
+          "word": "gloomily"
+        },
+        {
+          "lemma": "disapprove",
+          "level": "수능빈출",
+          "meaning": "못마땅해하다, 반대하다",
+          "pos": "동사",
+          "tip": "disapprove of ~ 형태로 '~을 탐탁지 않게 여기다'라는 뜻이에요.",
+          "word": "disapproves"
+        },
+        {
+          "lemma": "sensible",
+          "level": "수능빈출",
+          "meaning": "분별력 있는, 현명한",
+          "pos": "형용사",
+          "tip": "sensitive(민감한)와 철자가 비슷하니 뜻을 꼭 구별하세요!",
+          "word": "sensible"
+        },
+        {
+          "lemma": "look back on",
+          "level": "고1핵심",
+          "meaning": "~을 되돌아보다, 회상하다",
+          "pos": "숙어",
+          "tip": "과거의 기억이나 경험을 떠올릴 때 자주 쓰는 구동사예요.",
+          "word": "look back on"
+        }
+      ]
+    },
+    {
+      "en": "Eventually, however, Avonlea school slipped back into its usual routine and old interests. Of course, the concert left a few marks behind. Ruby Gillis and Emma White argued over who got the better seat on stage. They no longer shared a desk, ending a strong three-year friendship. Josie Pye and Julia Bell refused to speak for three months. Josie had told Bessie Wright that Julia’s bow before reciting looked like a chicken jerking its head, and Bessie passed it right along to Julia. None of the Sloanes would talk to the Bells either. The Bells insisted the Sloanes had too many parts in the show, and the Sloanes snapped back that the Bells could not even handle their own small parts. Finally, Charlie Sloane got into a fight with Moody Spurgeon MacPherson, who claimed Anne Shirley acted stuck-up about her recitation. Moody Spurgeon lost the fight, so his sister, Ella May, stopped speaking to Anne for the rest of the winter. Aside from these minor conflicts, life in Miss Stacy’s little classroom ran smoothly and peacefully.",
+      "ko": "하지만 결국 에이번리 학교도 예전 리듬을 되찾고 평소 하던 공부와 관심사로 돌아왔어요. 물론 콘서트가 남긴 뒤끝이 아예 없었던 건 아니에요. 루비 길리스와 엠마 화이트는 무대 자리 순서를 놓고 다툰 뒤로 더 이상 같은 책상에 앉지 않게 되었고, 3년이나 이어진 소중한 우정이 깨져 버렸어요. 조시 파이와 줄리아 벨은 석 달 동안 서로 말도 섞지 않았어요. 조시가 베시 라이트에게 ‘줄리아가 암송하려고 일어나서 인사할 때 꼭 닭이 고개를 끄덕이는 것 같다’고 뒷담화를 했는데, 베시가 그걸 줄리아한테 그대로 일러바쳤거든요. 슬론 집안 아이들과 벨 집안 아이들도 서로 완전히 등을 돌렸어요. 벨 집안에서 슬론 애들이 공연 순서를 너무 많이 차지했다고 따지자, 슬론 애들이 ‘너희는 그 적은 순서도 제대로 못 해내잖아’ 하고 맞받아쳤기 때문이죠. 마지막으로 찰리 슬론은 무디 스퍼전 맥퍼슨과 한바탕 주먹다짐을 벌였어요. 무디가 앤 셜리가 암송을 잘한다고 너무 잘난 척한다며 험담을 했거든요. 결국 무디가 두들겨 맞았고, 그 바람에 무디의 여동생 엘라 메이는 남은 겨울 내내 앤과 말을 끊어 버렸어요. 이런 사소한 마찰만 빼면, 스테이시 선생님의 작은 왕국은 규칙적이고 평화롭게 잘 굴러갔답니다.",
+      "vocab": [
+        {
+          "lemma": "routine",
+          "level": "중학필수",
+          "meaning": "일상, 정해진 일과",
+          "pos": "명사",
+          "tip": "매일 규칙적으로 반복하는 생활 습관이나 일과를 뜻해요.",
+          "word": "routine"
+        },
+        {
+          "lemma": "insist",
+          "level": "고1핵심",
+          "meaning": "주장하다, 우겨대다",
+          "pos": "동사",
+          "tip": "insist + (that) 주어 + 동사 형태로 강하게 주장할 때 써요.",
+          "word": "insisted"
+        },
+        {
+          "lemma": "minor",
+          "level": "수능빈출",
+          "meaning": "사소한, 작은",
+          "pos": "형용사",
+          "tip": "major(중대한, 주요한)의 반대말로 시험에 단골로 나와요.",
+          "word": "minor"
+        },
+        {
+          "lemma": "conflict",
+          "level": "수능빈출",
+          "meaning": "갈등, 충돌",
+          "pos": "명사",
+          "tip": "사람이나 집단 사이의 다툼, 의견 충돌을 나타내는 핵심 단어예요.",
+          "word": "conflicts"
+        }
+      ]
+    },
+    {
+      "en": "The winter weeks passed quickly. It was an unusually mild winter with very little snow, so Anne and Diana could walk to school along the Birch Path almost every day. On Anne’s birthday, they hurried lightly down the path, keeping their eyes and ears sharp even while chattering nonstop. Miss Stacy had announced an upcoming essay on “A Winter’s Walk in the Woods,” so they needed to notice every detail.",
+      "ko": "겨울 몇 주가 금세 흘러갔어요. 유난히 포근한 겨울이라 눈이 거의 내리지 않아서, 앤과 다이애나는 거의 매일 ‘자작나무 오솔길’을 따라 학교에 다닐 수 있었어요. 앤의 생일날에도 두 친구는 쉴 새 없이 수다를 떨면서도 눈과 귀를 바짝 세운 채 가볍게 길을 걸어 내려갔어요. 스테이시 선생님이 곧 ‘겨울 숲길 산책’이라는 주제로 작문 숙제를 낼 거라고 해서, 주변을 꼼꼼히 관찰해야 했거든요.",
+      "vocab": [
+        {
+          "lemma": "unusually",
+          "level": "중학필수",
+          "meaning": "유난히, 평소와 다르게",
+          "pos": "부사",
+          "tip": "usual(평범한)에 부정 접두사 un-과 부사 어미 -ly가 붙었어요.",
+          "word": "unusually"
+        },
+        {
+          "lemma": "upcoming",
+          "level": "고1핵심",
+          "meaning": "다가오는, 곧 있을",
+          "pos": "형용사",
+          "tip": "명사 앞에서 '곧 예정된'이라는 뜻으로 자주 쓰여요.",
+          "word": "upcoming"
+        },
+        {
+          "lemma": "detail",
+          "level": "중학필수",
+          "meaning": "세부 사항, 세세한 부분",
+          "pos": "명사",
+          "tip": "in detail(자세히)이라는 표현도 함께 익혀 두세요.",
+          "word": "detail"
+        }
+      ]
+    },
+    {
+      "en": "“Just imagine, Diana, I am thirteen years old today,” Anne said in an amazed voice. “I can hardly believe I am officially a teenager. When I woke up this morning, I felt like everything around me must be different. You have been thirteen for a month already, so maybe it is not as exciting for you as it is for me. Being thirteen makes life feel so much more interesting. In just two more years, I will be a real grown-up. It is such a relief to know that I can use fancy words then without anyone laughing at me.”",
+      "ko": "“다이애나, 생각해 봐. 내가 오늘 열세 살이 됐어!” 앤이 경외감 가득한 목소리로 말했어요. “내가 이제 진짜 십 대라니 도저히 믿기지가 않아. 오늘 아침에 눈을 떴을 때는 세상 모든 게 다 달라졌을 것만 같더라니까. 넌 이미 한 달 전부터 열세 살이었으니 나만큼 새롭진 않겠지만, 난 삶이 훨씬 더 흥미진진해진 기분이야. 이제 2년만 더 지나면 진짜 어른이 되잖아! 그때가 되면 아무한테도 비웃음당하지 않고 어려운 단어도 마음껏 쓸 수 있을 거라니, 정말 큰 위안이 돼.”",
+      "vocab": [
+        {
+          "lemma": "amazed",
+          "level": "중학필수",
+          "meaning": "몹시 놀란, 감탄한",
+          "pos": "형용사",
+          "tip": "사람이 느끼는 감정은 -ed(amazed), 놀라움을 주는 대상은 -ing(amazing)로 써요.",
+          "word": "amazed"
+        },
+        {
+          "lemma": "hardly",
+          "level": "중학필수",
+          "meaning": "거의 ~하지 않다",
+          "pos": "부사",
+          "tip": "not이 없어도 문장을 부정으로 만드는 준부정어예요.",
+          "word": "hardly"
+        },
+        {
+          "lemma": "relief",
+          "level": "수능빈출",
+          "meaning": "안도감, 위안",
+          "pos": "명사",
+          "tip": "동사형은 relieve(덜어주다, 안도시키다)예요.",
+          "word": "relief"
+        }
+      ]
+    },
+    {
+      "en": "“Ruby Gillis says she plans to have a boyfriend the moment she turns fifteen,” said Diana.",
+      "ko": "“루비 길리스는 열다섯 살 되자마자 남자친구를 사귈 거래.” 다이애나가 말했어요.",
+      "vocab": [
+        {
+          "lemma": "plan to",
+          "level": "중학필수",
+          "meaning": "~할 계획이다",
+          "pos": "동사",
+          "tip": "plan은 뒤에 to부정사를 써서 미래의 계획을 나타내요.",
+          "word": "plans to"
+        },
+        {
+          "lemma": "the moment",
+          "level": "고1핵심",
+          "meaning": "~하자마자",
+          "pos": "숙어",
+          "tip": "접속사 as soon as와 똑같이 '~하는 순간 바로'라는 뜻으로 문장을 이어 줘요.",
+          "word": "the moment"
+        }
+      ]
+    },
+    {
+      "en": "“Ruby Gillis thinks about nothing except boys,” Anne said with scorn. “She is actually thrilled whenever someone writes her name on a teasing note, even though she pretends to be furious. Wait—that was a pretty unkind thing to say. Mrs. Allan says we should never make unkind remarks, though they slip out before we even think, don’t they? I simply cannot mention Josie Pye without saying something mean, so I never talk about her at all. Maybe you noticed that. I am trying hard to be just like Mrs. Allan, because I think she is perfect. Mr. Allan thinks so too. Mrs. Lynde says he practically worships her, and she doubts a minister should love any human being that much. Still, Diana, even ministers are human and have their own biggest flaws like everyone else. Last Sunday afternoon, Mrs. Allan and I had a fascinating talk about our biggest flaws. Only a few topics are proper for Sundays, and that is one of them. My worst flaw is daydreaming too much and forgetting my responsibilities. I am working very hard to overcome it, and now that I am thirteen, maybe I will do much better.”",
+      "ko": "“루비 길리스는 머릿속에 온통 남자애 생각뿐이라니까.” 앤이 코웃음을 치며 말했어요. “누가 장난으로 자기 이름을 써서 놀려도 화난 척하면서 속으론 엄청 좋아한다니까. 아, 방금 건 좀 못된 말이었네. 앨런 사모님께서 남을 깎아내리는 말은 절대 하지 말라고 하셨는데, 생각하기도 전에 자꾸 튀어나와 버리지 뭐야. 난 조시 파이 얘기만 하면 꼭 못된 말이 나와서 아예 입에도 안 올려. 너도 눈치챘을걸? 난 앨런 사모님을 최대한 닮으려고 노력 중이야. 사모님은 정말 완벽하시거든. 앨런 목사님도 똑같이 생각하실걸. 린드 아주머니 말씀으론 목사님이 사모님을 거의 떠받들다시피 하신대. 목사님이 한 인간을 그렇게까지 깊이 사랑하는 게 옳은지 모르겠다시면서 말이야. 그래도 다이애나, 목사님도 결국 사람이고 누구나처럼 고치기 힘든 약점 하나쯤은 있는 법이잖아. 지난 일요일 오후에 앨런 사모님과 그 ‘가장 큰 약점’에 대해 아주 흥미로운 이야기를 나눴어. 일요일에 나누기에 알맞은 주제가 몇 개 안 되는데, 그게 바로 그중 하나거든. 내 가장 큰 약점은 상상을 너무 많이 하다가 할 일을 까먹는 거야. 그걸 극복하려고 열심히 애쓰고 있으니, 이제 진짜 열세 살도 됐고 앞으론 좀 더 잘해 나가지 않을까?”",
+      "vocab": [
+        {
+          "lemma": "thrilled",
+          "level": "고1핵심",
+          "meaning": "몹시 신난, 들뜬",
+          "pos": "형용사",
+          "tip": "very excited보다 훨씬 짜릿하고 들뜬 기분을 나타낼 때 써요.",
+          "word": "thrilled"
+        },
+        {
+          "lemma": "pretend",
+          "level": "중학필수",
+          "meaning": "~인 척하다",
+          "pos": "동사",
+          "tip": "pretend to + 동사원형 구조로 '~하는 체하다'라는 뜻이 돼요.",
+          "word": "pretends"
+        },
+        {
+          "lemma": "responsibility",
+          "level": "수능빈출",
+          "meaning": "책임, 해야 할 일",
+          "pos": "명사",
+          "tip": "형용사 responsible(책임감 있는)에서 파생된 핵심 명사예요.",
+          "word": "responsibilities"
+        },
+        {
+          "lemma": "overcome",
+          "level": "수능빈출",
+          "meaning": "극복하다, 이겨내다",
+          "pos": "동사",
+          "tip": "overcome-overcame-overcome으로 변하며 시련이나 약점을 이길 때 꼭 쓰여요.",
+          "word": "overcome"
+        }
+      ]
+    },
+    {
+      "en": "“In four more years, we can wear our hair pinned up,” said Diana. “Alice Bell is only sixteen and already puts hers up, which I think is ridiculous. I am going to wait until I turn seventeen.”",
+      "ko": "“4년만 더 있으면 우리도 머리를 틀어 올릴 수 있겠다.” 다이애나가 말했어요. “앨리스 벨은 아직 열여섯 살밖에 안 됐는데 벌써 올림머리를 하고 다니잖아. 좀 우스꽝스럽지 않아? 난 열일곱 살 될 때까지 기다릴 거야.”",
+      "vocab": [
+        {
+          "lemma": "ridiculous",
+          "level": "수능빈출",
+          "meaning": "우스꽝스러운, 말도 안 되는",
+          "pos": "형용사",
+          "tip": "어이없거나 터무니없는 상황을 비판할 때 자주 나오는 단어예요.",
+          "word": "ridiculous"
+        },
+        {
+          "lemma": "until",
+          "level": "중학필수",
+          "meaning": "~할 때까지",
+          "pos": "부사",
+          "tip": "어떤 행동이나 상태가 특정 시점까지 계속 이어질 때 쓰는 연결어예요.",
+          "word": "until"
+        }
+      ]
+    },
+    {
+      "en": "“If I had Alice Bell’s crooked nose,” Anne declared, “I would not—oh, wait! I will not finish that thought because it is way too mean. Besides, I was comparing her nose to mine, and that is pure vanity. Ever since someone praised my nose long ago, I worry I think about it too much. Still, it really makes me feel better. Oh, Diana, look—a rabbit! Let’s remember that for our woods essay. I honestly think the woods are just as lovely in winter as in summer. Everything is so white and quiet, as if the trees are fast asleep and having sweet dreams.”",
+      "ko": "“내가 만약 앨리스 벨처럼 삐뚤어진 코를 가졌다면….” 앤이 단호하게 말하다가 멈췄어요. “아, 아니야! 하려던 말은 안 할래. 너무 못된 말이거든. 게다가 내 코랑 비교하고 있었으니 이건 허영심이지 뭐야. 예전에 내 코가 예쁘다는 칭찬을 들은 뒤로 자꾸 내 코 생각을 너무 많이 하는 것 같아. 그래도 내 코를 생각하면 마음이 참 든든하긴 해. 어머, 다이애나, 저기 봐! 토끼야! 저건 우리 숲길 작문에 꼭 기억해 뒀다가 쓰자. 난 진짜 숲은 여름만큼이나 겨울에도 똑같이 아름다운 것 같아. 온통 하얗고 고요해서 마치 나무들이 곤히 잠들어 예쁜 꿈을 꾸고 있는 것 같잖아.”",
+      "vocab": [
+        {
+          "lemma": "declare",
+          "level": "수능빈출",
+          "meaning": "단언하다, 선언하다",
+          "pos": "동사",
+          "tip": "say보다 훨씬 확신에 차서 분명하게 말할 때 쓰는 동사예요.",
+          "word": "declared"
+        },
+        {
+          "lemma": "compare",
+          "level": "중학필수",
+          "meaning": "비교하다",
+          "pos": "동사",
+          "tip": "compare A to/with B 형태로 'A와 B를 비교하다'라는 뜻이 돼요.",
+          "word": "comparing"
+        },
+        {
+          "lemma": "praise",
+          "level": "고1핵심",
+          "meaning": "칭찬하다",
+          "pos": "동사",
+          "tip": "명사로 '칭찬'이라는 뜻도 있으며, 반대말은 criticize(비판하다)예요.",
+          "word": "praised"
+        }
+      ]
+    },
+    {
+      "en": "“I do not mind writing that essay when the time comes,” Diana sighed. “I can handle describing the woods, but the assignment due on Monday is awful. Imagine Miss Stacy expecting us to invent a whole story right out of our own heads!”",
+      "ko": "“그 숲길 작문은 때가 되면 어떻게든 써 보겠어.” 다이애나가 한숨을 쉬며 말했어요. “숲에 대해 쓰는 건 괜찮은데, 당장 월요일까지 내야 하는 작문이 진짜 끔찍해. 세상에, 스테이시 선생님이 우리 머릿속에서 완전히 새로운 이야기를 지어내라니 말이 돼?”",
+      "vocab": [
+        {
+          "lemma": "handle",
+          "level": "고1핵심",
+          "meaning": "다루다, 해내다",
+          "pos": "동사",
+          "tip": "어려운 일이나 상황을 감당해서 처리한다는 뜻으로 정말 자주 쓰여요.",
+          "word": "handle"
+        },
+        {
+          "lemma": "assignment",
+          "level": "수능빈출",
+          "meaning": "과제, 숙제",
+          "pos": "명사",
+          "tip": "동사 assign(배정하다, 과제를 주다)의 명사형이에요.",
+          "word": "assignment"
+        },
+        {
+          "lemma": "invent",
+          "level": "중학필수",
+          "meaning": "지어내다, 발명하다",
+          "pos": "동사",
+          "tip": "물건을 발명할 때뿐 아니라 이야기를 머릿속으로 '지어내다'라는 뜻도 있어요.",
+          "word": "invent"
+        }
+      ]
+    },
+    {
+      "en": "“Why, that is as easy as blinking!” Anne replied.",
+      "ko": "“어머, 그건 눈 한 번 깜빡이는 것처럼 쉬운 일인데!” 앤이 대답했어요.",
+      "vocab": [
+        {
+          "lemma": "easy",
+          "level": "중학필수",
+          "meaning": "쉬운",
+          "pos": "형용사",
+          "tip": "as easy as ~는 '~만큼 아주 쉬운'이라는 재미있는 비유 표현이에요.",
+          "word": "easy"
+        },
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "대화문이나 소설에서 answer 대신 정말 자주 쓰이는 동사예요.",
+          "word": "replied"
+        }
+      ]
+    },
+    {
+      "en": "“It is easy for you because you have a great imagination,” Diana shot back. “What would you do if you were born without one? I guess you already finished your essay?”",
+      "ko": "“넌 상상력이 풍부하니까 쉽겠지.” 다이애나가 쏘아붙였어요. “만약 상상력 없이 태어났으면 어쩔 뻔했어? 넌 벌써 작문 다 끝냈지?”",
+      "vocab": [
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)에서 나온 필수 명사예요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "shoot back",
+          "level": "고1핵심",
+          "meaning": "쏘아붙이다, 곧바로 받아치다",
+          "pos": "숙어",
+          "tip": "상대방의 말에 지지 않고 즉각 응수할 때 쓰는 생생한 표현이에요.",
+          "word": "shot back"
+        },
+        {
+          "lemma": "finish",
+          "level": "중학필수",
+          "meaning": "끝내다, 마치다",
+          "pos": "동사",
+          "tip": "finish는 뒤에 동명사(-ing)를 목적어로 취하는 대표 동사예요.",
+          "word": "finished"
+        }
+      ]
+    },
+    {
+      "en": "Anne nodded, trying hard not to look too proud of herself, and failing completely.",
+      "ko": "앤은 고개를 끄덕였어요. 애써 잘난 척하는 표정을 감추려 했지만, 완전히 실패하고 말았죠.",
+      "vocab": [
+        {
+          "lemma": "nod",
+          "level": "중학필수",
+          "meaning": "고개를 끄덕이다",
+          "pos": "동사",
+          "tip": "단모음+단자음으로 끝나 과거형은 d를 한 번 더 써서 nodded가 돼요.",
+          "word": "nodded"
+        },
+        {
+          "lemma": "proud of",
+          "level": "중학필수",
+          "meaning": "~을 자랑스러워하는",
+          "pos": "숙어",
+          "tip": "be proud of ~ 형태로 '~을 뿌듯해하다, 자랑스러워하다'를 나타내요.",
+          "word": "proud of"
+        },
+        {
+          "lemma": "completely",
+          "level": "고1핵심",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "형용사 complete(완전한)에 -ly가 붙은 부사예요.",
+          "word": "completely"
+        }
+      ]
+    },
+    {
+      "en": "“I wrote it last Monday evening. It is called ‘The Jealous Rival; or In Death Not Divided.’ When I read it to Marilla, she called it total nonsense. Then I read it to Matthew, and he said it was wonderful. That is the kind of critic I like! It is a sad, sweet story, and I cried like a baby while writing it. It follows two lovely young women, Cordelia Montmorency and Geraldine Seymour, who lived in the same village and cared deeply for each other. Cordelia was a royal brunette with dark, midnight hair and flashing dark eyes. Geraldine was a graceful blonde with golden hair and soft, purple eyes.”",
+      "ko": "“지난 월요일 저녁에 썼어. 제목은 ‘질투하는 연적, 혹은 죽음도 갈라놓지 못한 사이’야. 마릴라 아주머니께 읽어 드렸더니 터무니없는 헛소리라고 하시더라. 그런데 매튜 아저씨께 읽어 드렸더니 아주 멋지다고 하셨어! 내가 딱 좋아하는 비평가 스타일이지. 슬프면서도 애절한 이야기인데, 쓰면서 어린애처럼 엉엉 울었지 뭐야. 같은 마을에 살며 서로를 끔찍이 아끼던 코델리아 몽모랑시와 제럴딘 시모어라는 두 아름다운 아가씨 이야기야. 코델리아는 칠흑 같은 검은 머리에 까만 눈동자가 반짝이는 여왕 같은 흑발 미인이었고, 제럴딘은 금빛 머리에 부드러운 보랏빛 눈동자를 가진 우아한 금발 미인이었어.”",
+      "vocab": [
+        {
+          "lemma": "jealous",
+          "level": "고1핵심",
+          "meaning": "질투하는, 시기하는",
+          "pos": "형용사",
+          "tip": "be jealous of ~는 '~을 질투하다'라는 표현으로 자주 쓰여요.",
+          "word": "Jealous"
+        },
+        {
+          "lemma": "nonsense",
+          "level": "고1핵심",
+          "meaning": "헛소리, 말도 안 되는 것",
+          "pos": "명사",
+          "tip": "non(아닌) + sense(이치)가 합쳐져 '이치에 안 맞는 말'을 뜻해요.",
+          "word": "nonsense"
+        },
+        {
+          "lemma": "critic",
+          "level": "수능빈출",
+          "meaning": "비평가, 평론가",
+          "pos": "명사",
+          "tip": "동사는 criticize(비판하다), 형용사는 critical(비판적인/중요한)이에요.",
+          "word": "critic"
+        }
+      ]
+    },
+    {
+      "en": "“I have never seen anyone with purple eyes,” Diana said doubtfully.",
+      "ko": "“난 보라색 눈을 가진 사람은 한 번도 본 적이 없는데.” 다이애나가 의심스러운 듯 말했어요.",
+      "vocab": [
+        {
+          "lemma": "anyone",
+          "level": "중학필수",
+          "meaning": "아무도, 누구든",
+          "pos": "명사",
+          "tip": "never와 함께 쓰이면 '아무도 ~않다'라는 강한 부정이 돼요.",
+          "word": "anyone"
+        },
+        {
+          "lemma": "doubtfully",
+          "level": "고1핵심",
+          "meaning": "의심스럽게, 미심쩍어하며",
+          "pos": "부사",
+          "tip": "doubt(의심)에서 나온 부사로, 묵음 b는 소리 내지 않아요!",
+          "word": "doubtfully"
+        }
+      ]
+    },
+    {
+      "en": "“Me neither—I just imagined them. I wanted something truly unusual. Geraldine also had a smooth, snow-white ‘alabaster brow.’ I finally learned what an alabaster brow is. That is one of the great advantages of being thirteen. You know so much more than you did when you were only twelve.”",
+      "ko": "“나도 못 봤어. 그냥 상상한 거야. 남들과는 다른 특별한 걸 원했거든. 제럴딘은 또 하얗고 매끄러운 ‘설화석고 같은 이마’를 가졌지. 나 드디어 그게 무슨 뜻인지 알아냈어! 이게 바로 열세 살이 된 큰 장점 중 하나라니까. 고작 열두 살이었을 때보다 아는 게 훨씬 많아지잖아.”",
+      "vocab": [
+        {
+          "lemma": "unusual",
+          "level": "중학필수",
+          "meaning": "특이한, 평범하지 않은",
+          "pos": "형용사",
+          "tip": "usual(평범한) 앞에 반대 접두사 un-이 붙은 단어예요.",
+          "word": "unusual"
+        },
+        {
+          "lemma": "finally",
+          "level": "중학필수",
+          "meaning": "마침내, 드디어",
+          "pos": "부사",
+          "tip": "오래 기다리거나 노력한 끝에 이루어진 일을 나타낼 때 써요.",
+          "word": "finally"
+        },
+        {
+          "lemma": "advantage",
+          "level": "수능빈출",
+          "meaning": "장점, 이점",
+          "pos": "명사",
+          "tip": "반대말은 disadvantage(단점)이고, take advantage of(~을 이용하다)도 꼭 알아 두세요.",
+          "word": "advantages"
+        }
+      ]
+    },
+    {
+      "en": "“Well, what happened to Cordelia and Geraldine?” asked Diana, who was starting to feel quite curious about their fate.",
+      "ko": "“그래서 코델리아랑 제럴딘은 결국 어떻게 됐는데?” 다이애나가 두 주인공의 운명이 슬슬 궁금해지기 시작하며 물었어요.",
+      "vocab": [
+        {
+          "lemma": "happen",
+          "level": "중학필수",
+          "meaning": "일어나다, 생기다",
+          "pos": "동사",
+          "tip": "What happened to ~?는 '~에게 무슨 일이 일어났니?'라는 회화 필수 표현이에요.",
+          "word": "happened"
+        },
+        {
+          "lemma": "curious",
+          "level": "고1핵심",
+          "meaning": "궁금해하는, 호기심이 많은",
+          "pos": "형용사",
+          "tip": "be curious about ~는 '~에 대해 궁금해하다'라는 핵심 구문이에요.",
+          "word": "curious"
+        },
+        {
+          "lemma": "fate",
+          "level": "수능빈출",
+          "meaning": "운명",
+          "pos": "명사",
+          "tip": "개인의 힘으로 바꾸기 힘든 앞날이나 결말을 뜻하는 명사예요.",
+          "word": "fate"
+        }
+      ]
+    },
+    {
+      "en": "“They grew up together in beauty until they turned sixteen. Then Bertram DeVere arrived in their hometown and fell in love with lovely Geraldine. When her horse bolted and pulled her carriage out of control, he saved her life. She fainted in his arms, and he carried her three miles home because the carriage was completely smashed. I found it rather hard to imagine the proposal since I had no experience to guide me. I asked Ruby Gillis if she knew how men usually propose. With so many married sisters, I figured she would be an expert on the subject. Ruby told me she had hidden in the hallway pantry when Malcolm Andres proposed to her sister Susan. According to Ruby, Malcolm told Susan that his dad had put the farm in his own name, and then asked, ‘What do you say, darling, about getting married this fall?’ And Susan replied, ‘Yes—no—I don’t know—let me see’—and just like that, they were engaged! Still, I didn’t think that kind of proposal sounded very romantic, so I had to use my own imagination as best I could. I made it super poetic and grand, and Bertram dropped to his knees, even though Ruby says nobody does that nowadays. Geraldine accepted him in a speech that filled a whole page. Believe me, I worked really hard on that speech. I rewrote it five times, and I consider it my masterpiece. Bertram gave her a diamond ring and a ruby necklace, and promised to take her to Europe for a honeymoon because he was extremely wealthy.",
+      "ko": "“두 사람은 열여섯 살이 될 때까지 나란히 아름답게 자랐어. 그러던 어느 날 버트람 드비어가 고향 마을에 찾아왔다가 어여쁜 제랄딘과 사랑에 빠졌지. 제랄딘이 탄 마차의 말이 갑자기 미친 듯이 날뛰었을 때, 버트람이 목숨을 구해 줬거든. 제랄딘은 그의 품에 안겨 기절했고, 마차가 산산조각이 난 바람에 버트람이 집까지 무려 3마일이나 안고 걸어갔어. 그런데 청혼 장면을 상상하기가 꽤 어렵더라고. 내가 직접 겪어 본 적이 없어서 참고할 게 없었거든. 그래서 루비 길리스한테 남자들은 보통 어떻게 청혼하는지 아냐고 물어봤지. 결혼한 언니들이 그렇게 많으니까 그쪽으로는 전문가일 거라고 생각했거든. 루비 말로는, 말콤 앤드레스가 자기 언니 수잔한테 청혼할 때 복도 식료품 창고에 숨어서 다 엿들었대. 말콤이 수잔한테 아버지가 자기 이름으로 농장을 물려주셨다고 말하더니, ‘내 사랑, 올가을에 우리 결혼하는 게 어때?’라고 물었다나 봐. 그러니까 수잔이 ‘좋아요—아니—모르겠어요—어디 보자’ 하고 대답했고, 그렇게 순식간에 약혼이 성사됐대! 하지만 그런 청혼은 영 로맨틱하지가 않잖아. 그래서 결국 내가 할 수 있는 한 최선을 다해 직접 상상해 냈지. 아주 화려하고 시적으로 꾸몄고, 루비는 요즘 세상에 누가 그렇게 하냐고 했지만 버트람을 무릎까지 꿇게 했어. 제랄딘은 무려 한 페이지나 되는 긴 연설로 청혼을 받아들였지. 그 대사를 쓰느라 얼마나 공을 들였는지 몰라. 다섯 번이나 고쳐 썼는데, 내 최고 걸작이라고 자부해. 버트람은 제랄딘에게 다이아몬드 반지와 루비 목걸이를 선물했고, 엄청난 부자였기 때문에 유럽으로 신혼여행을 가자고 약속했어.",
+      "vocab": [
+        {
+          "lemma": "faint",
+          "level": "고1핵심",
+          "meaning": "기절하다, 실신하다",
+          "pos": "동사",
+          "tip": "faint in one's arms = ~의 품에서 기절하다",
+          "word": "fainted"
+        },
+        {
+          "lemma": "proposal",
+          "level": "고1핵심",
+          "meaning": "청혼, 제안",
+          "pos": "명사",
+          "tip": "동사 propose(청혼하다/제안하다)의 명사형",
+          "word": "proposal"
+        },
+        {
+          "lemma": "engaged",
+          "level": "수능빈출",
+          "meaning": "약혼한, 몰두한",
+          "pos": "형용사",
+          "tip": "be engaged to ~ = ~와 약혼하다 (수능에서는 '바쁜/관여한' 뜻도 자주 나옴)",
+          "word": "engaged"
+        },
+        {
+          "lemma": "masterpiece",
+          "level": "고1핵심",
+          "meaning": "걸작, 명작",
+          "pos": "명사",
+          "tip": "master(거장) + piece(작품) = 거장의 작품(걸작)",
+          "word": "masterpiece"
+        }
+      ]
+    },
+    {
+      "en": "But then, sadly, dark shadows began to fall over their path. Cordelia was secretly in love with Bertram herself. When Geraldine told her about the engagement, she became furious, especially after seeing the necklace and the diamond ring. All her love for Geraldine turned into bitter hatred, and she swore Geraldine would never marry Bertram. Yet she pretended to remain Geraldine’s loyal friend as usual. One evening, they were standing on a bridge above a wild, rushing stream. Thinking no one was watching, Cordelia pushed Geraldine over the edge with a cruel, mocking laugh, ‘Ha, ha, ha!’ Luckily, Bertram saw everything and immediately dived into the strong current, shouting, ‘I will save you, my matchless Geraldine!’ Sadly, he had forgotten that he couldn’t swim, so they both drowned while holding tightly to each other. Their bodies washed ashore soon afterward. They were buried together in one grave, and their funeral was truly grand, Diana. Ending a story with a funeral is so much more romantic than ending with a wedding. As for Cordelia, she lost her mind from deep guilt and was locked away in a mental hospital. I thought that was a very fitting punishment for her crime.”",
+      "ko": "하지만 아아, 곧 두 사람의 앞길에 어두운 그림자가 드리우기 시작했어. 사실 코델리아도 몰래 버트람을 사랑하고 있었거든. 제랄딘이 약혼 소식을 들려주자 코델리아는 머리끝까지 화가 났고, 특히 목걸이와 다이아몬드 반지를 보자 분노가 폭발했지. 제랄딘을 향한 애정은 전부 지독한 증오로 변했고, 절대 버트람과 결혼하지 못하게 하겠다고 맹세했어. 그러면서도 겉으로는 예전과 다름없이 친한 친구인 척 연기했지. 어느 날 저녁, 두 사람이 거세게 흐르는 급류 위 다리에 서 있었어. 코델리아는 아무도 없는 줄 알고 ‘하하하!’ 하고 섬뜩하게 비웃으며 제랄딘을 다리 난간 너머로 밀어 버렸지. 하지만 버트람이 그 장면을 전부 목격했고, ‘내가 당신을 구하겠소, 세상에 둘도 없는 나의 제랄딘!’ 하고 외치며 즉시 거센 물살 속으로 뛰어들었어. 하지만 안타깝게도, 자기가 수영을 못 한다는 걸 깜빡한 바람에 두 사람은 서로를 꼭 껴안은 채 함께 물에 빠져 죽고 말았지. 얼마 지나지 않아 두 사람의 시신이 물가로 떠밀려 왔어. 둘은 하나의 무덤에 나란히 묻혔고, 장례식은 정말이지 웅장했어, 다이애나. 이야기는 결혼식보다 장례식으로 끝내는 게 훨씬 더 로맨틱하거든. 한편 코델리아는 죄책감에 미쳐 버려서 정신병원에 갇혔지. 자기 죄에 딱 맞는 시적인 벌을 받았다고 생각해.”",
+      "vocab": [
+        {
+          "lemma": "furious",
+          "level": "고1핵심",
+          "meaning": "몹시 화가 난, 격노한",
+          "pos": "형용사",
+          "tip": "angry보다 훨씬 강한 '노발대발한' 느낌",
+          "word": "furious"
+        },
+        {
+          "lemma": "pretend",
+          "level": "중학필수",
+          "meaning": "~인 척하다",
+          "pos": "동사",
+          "tip": "pretend to + 동사원형 = ~인 척하다",
+          "word": "pretended"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "부사",
+          "tip": "right away, at once와 같은 뜻",
+          "word": "immediately"
+        },
+        {
+          "lemma": "punishment",
+          "level": "고1핵심",
+          "meaning": "처벌, 벌",
+          "pos": "명사",
+          "tip": "동사 punish(처벌하다) + 명사형 어미 -ment",
+          "word": "punishment"
+        }
+      ]
+    },
+    {
+      "en": "“How wonderful!” sighed Diana, who shared Matthew’s taste in stories. “I don’t understand how you can invent such thrilling adventures right out of your own head, Anne. I wish my imagination were as good as yours.”",
+      "ko": "“어머, 너무 멋지다!” 매슈 아저씨처럼 무조건 칭찬부터 해 주는 감상파 다이애나가 감탄하며 한숨을 내쉬었어. “앤, 어떻게 네 머릿속에서 이렇게 스릴 넘치는 이야기를 다 지어낼 수 있는지 신기해. 내 상상력도 너만큼 좋았으면 좋겠다.”",
+      "vocab": [
+        {
+          "lemma": "thrilling",
+          "level": "고1핵심",
+          "meaning": "스릴 넘치는, 아주 흥미진진한",
+          "pos": "형용사",
+          "tip": "감정을 주는 대상에는 -ing, 느끼는 사람에는 thrilled",
+          "word": "thrilling"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)의 명사형",
+          "word": "imagination"
+        }
+      ]
+    },
+    {
+      "en": "“It could be, if you would just develop it,” said Anne cheerfully. “I’ve just come up with a plan, Diana. Let’s start our very own story club and write stories for practice. I’ll help you out until you can write them on your own. You really should train your imagination, you know. Miss Stacy says so, too. We just have to do it the right way. I told her about the Haunted Wood, and she said we went about it the wrong way that time.”",
+      "ko": "“키우기만 하면 너도 충분히 좋아질 수 있어!” 앤이 기운을 북돋아 주며 말했어. “방금 좋은 생각이 떠올랐어, 다이애나. 우리 둘만의 이야기 클럽을 만들어서 연습 삼아 소설을 써 보는 거야. 네가 혼자서도 쓸 수 있을 때까지 내가 옆에서 도와줄게. 상상력도 계속 가꾸어야 하거든. 스테이시 선생님도 그렇게 말씀하셨어. 단, 올바른 방법으로 해야 한대. 선생님께 ‘유령의 숲’ 이야기를 해 드렸더니, 그땐 우리가 잘못된 방식으로 상상력을 썼다고 하셨거든.”",
+      "vocab": [
+        {
+          "lemma": "develop",
+          "level": "중학필수",
+          "meaning": "기르다, 발전시키다",
+          "pos": "동사",
+          "tip": "능력이나 아이디어를 '키우다·발전시키다'라는 뜻으로 수능에 단골 등장",
+          "word": "develop"
+        },
+        {
+          "lemma": "come up with",
+          "level": "수능빈출",
+          "meaning": "(아이디어·계획을) 떠올리다",
+          "pos": "숙어",
+          "tip": "come up with a plan/idea = 계획/아이디어를 생각해 내다",
+          "word": "come up with"
+        },
+        {
+          "lemma": "practice",
+          "level": "중학필수",
+          "meaning": "연습",
+          "pos": "명사",
+          "tip": "for practice = 연습 삼아, 연습용으로",
+          "word": "practice"
+        }
+      ]
+    },
+    {
+      "en": "This is how the story club began. At first, it was limited to just Diana and Anne, but soon they expanded it to include Jane Andrews, Ruby Gillis, and one or two others who felt their imaginations needed work. No boys were allowed to join—even though Ruby Gillis argued that letting them in would make things more exciting—and every member had to write one story a week.",
+      "ko": "이야기 클럽은 이렇게 해서 세상에 탄생했다. 처음에는 다이애나와 앤 둘뿐이었지만, 곧 제인 앤드루스와 루비 길리스, 그리고 자기 상상력도 좀 다듬어야겠다고 생각한 친구 한두 명을 더 받아들이며 규모를 넓혔다. 남학생은 가입이 금지되었는데—루비 길리스는 남자애들이 들어오면 더 재밌을 거라고 주장하긴 했지만—모든 회원은 일주일에 이야기를 한 편씩 써야 했다.",
+      "vocab": [
+        {
+          "lemma": "limit",
+          "level": "고1핵심",
+          "meaning": "제한된, 한정된",
+          "pos": "형용사",
+          "tip": "be limited to ~ = ~로 제한되다",
+          "word": "limited"
+        },
+        {
+          "lemma": "expand",
+          "level": "수능빈출",
+          "meaning": "확장하다, 넓히다",
+          "pos": "동사",
+          "tip": "규모·범위를 키울 때 쓰는 핵심 동사 (반의어: shrink 줄어들다)",
+          "word": "expanded"
+        },
+        {
+          "lemma": "include",
+          "level": "중학필수",
+          "meaning": "포함하다",
+          "pos": "동사",
+          "tip": "반의어 exclude(제외하다)와 짝지어 외우기",
+          "word": "include"
+        },
+        {
+          "lemma": "argue",
+          "level": "수능빈출",
+          "meaning": "주장하다, 논쟁하다",
+          "pos": "동사",
+          "tip": "여기서는 '자기 의견을 주장하다'라는 뜻",
+          "word": "argued"
+        }
+      ]
+    },
+    {
+      "en": "“It’s super interesting,” Anne told Marilla. “Each girl has to read her story aloud, and then we discuss it together. We plan to treasure all our stories and save them to read to our future children and grandchildren. We each write under a pen name. Mine is Rosamond Montmorency. All the girls do pretty well. Ruby Gillis is a bit overly romantic. She puts way too much love talk into her stories, and you know too much is worse than too little. Jane never includes any romance because she says it makes her feel awkward when she reads it aloud. Jane’s stories are very practical and down-to-earth. Meanwhile, Diana puts way too many murders in hers. She says most of the time she doesn’t know what to do with her characters, so she just kills them off to get rid of them. I almost always have to tell them what to write about, which isn’t hard because I have millions of ideas.”",
+      "ko": "“정말이지 너무 재밌어요.” 앤이 마릴라 아주머니에게 들려주었다. “각자 자기 이야기를 소리 내어 읽고 나서 다 같이 이야기를 나눠요. 그 원고들을 소중히 간직해 뒀다가 나중에 우리 후손들한테도 읽어 줄 거예요. 모두 필명을 쓰는데, 제 필명은 로자먼드 몽모랑시예요. 애들 다 꽤 잘 써요. 루비 길리스는 좀 감상적인 편이에요. 이야기에 연애 얘기를 너무 많이 집어넣는데, 아시다시피 과한 건 모자란 것보다 못하잖아요. 반면에 제인은 연애 얘기를 아예 안 넣어요. 소리 내어 읽을 때 너무 쑥스럽대요. 제인 이야기는 아주 현실적이고 차분하죠. 그리고 다이애나는 자기 이야기에 살인 사건을 너무 많이 넣어요. 등장인물들을 어떻게 처리해야 할지 모를 때가 많아서, 그냥 없애 버리려고 다 죽여 버린대요. 결국 무슨 주제로 쓸지 거의 매번 제가 정해 줘야 하지만, 전 아이디어가 수백만 개나 있으니까 하나도 안 어려워요.”",
+      "vocab": [
+        {
+          "lemma": "aloud",
+          "level": "중학필수",
+          "meaning": "소리 내어",
+          "pos": "부사",
+          "tip": "read aloud = 소리 내어 읽다 (남에게 들리도록 소리를 내는 느낌)",
+          "word": "aloud"
+        },
+        {
+          "lemma": "awkward",
+          "level": "고1핵심",
+          "meaning": "어색한, 쑥스러운",
+          "pos": "형용사",
+          "tip": "분위기나 기분이 '어색하고 민망한' 상황에 꼭 쓰는 단어",
+          "word": "awkward"
+        },
+        {
+          "lemma": "practical",
+          "level": "수능빈출",
+          "meaning": "현실적인, 실용적인",
+          "pos": "형용사",
+          "tip": "이론보다 실제 현실에 맞는 느낌 (명사형 practice)",
+          "word": "practical"
+        },
+        {
+          "lemma": "get rid of",
+          "level": "고1핵심",
+          "meaning": "~을 없애다, 제거하다",
+          "pos": "숙어",
+          "tip": "remove와 비슷한 뜻의 회화·독해 단골 숙어",
+          "word": "get rid of"
+        }
+      ]
+    },
+    {
+      "en": "“I think this story-writing business is the silliest idea yet,” Marilla grumbled. “You’ll fill your heads with nonsense and waste time you should be spending on your schoolwork. Reading stories is bad enough, but writing them is even worse.”",
+      "ko": "“이 소설 쓰기란 건 여태까지 네가 벌인 일 중에 제일 한심한 짓 같구나.” 마릴라가 코웃음을 치며 말했다. “머릿속에 온통 허황된 생각만 잔뜩 집어넣고, 공부에 써야 할 시간만 낭비할 게 뻔해. 소설을 읽는 것도 안 좋은데 직접 쓰기까지 하다니 더 가관이구나.”",
+      "vocab": [
+        {
+          "lemma": "grumble",
+          "level": "고1핵심",
+          "meaning": "투덜거리다, 불평하다",
+          "pos": "동사",
+          "tip": "불만스럽게 툴툴거리며 말할 때 쓰는 동사",
+          "word": "grumbled"
+        },
+        {
+          "lemma": "nonsense",
+          "level": "중학필수",
+          "meaning": "터무니없는 소리, 허튼소리",
+          "pos": "명사",
+          "tip": "non(아닌) + sense(이치) = 이치에 맞지 않는 말",
+          "word": "nonsense"
+        },
+        {
+          "lemma": "waste",
+          "level": "중학필수",
+          "meaning": "낭비하다",
+          "pos": "동사",
+          "tip": "waste time (in) -ing = ~하느라 시간을 낭비하다",
+          "word": "waste"
+        }
+      ]
+    },
+    {
+      "en": "“But we make sure to put a moral lesson in every single story, Marilla,” explained Anne. “I insist on that. All the good characters are rewarded, and all the bad ones receive the punishment they deserve. I’m sure that has a healthy effect on us. The moral is what really matters—Mr. Allan says so. I read one of my stories to him and Mrs. Allan, and they both agreed the lesson was wonderful. The only problem was that they laughed in all the wrong places. I like it much better when people cry. Jane and Ruby almost always cry when I reach the saddest parts. Diana wrote to her Aunt Josephine about our club, and her aunt replied asking us to send some of our stories. So we neatly copied our four best ones and mailed them. Miss Josephine Barry wrote back saying she had never read anything so funny in her entire life. That confused us a bit because all the stories were super sad and almost everyone died. Still, I’m glad Miss Barry enjoyed them. It proves our club is bringing some good into the world. Mrs. Allan says that should be our goal in everything we do. I truly try to keep that as my goal, though I often forget when I’m having fun. I hope I can be a little like Mrs. Allan when I grow up. Do you think there’s any chance of that, Marilla?”",
+      "ko": "“하지만 마릴라 아주머니, 우린 모든 이야기에 교훈을 담으려고 정말 신경 써요.” 앤이 설명했다. “그 점만큼은 제가 꼭 고집하거든요. 착한 사람은 모두 상을 받고, 나쁜 사람은 딱 그에 맞는 벌을 받아요. 분명 우리한테 아주 건전한 영향을 줄 거예요. 교훈이야말로 제일 중요한 거죠. 앨런 목사님도 그러셨어요. 목사님 부부께 제 이야기 하나를 읽어 드렸더니 두 분 다 교훈이 아주 훌륭하다고 입을 모으셨어요. 다만 엉뚱한 대목에서 자꾸 웃으셔서 문제였죠. 전 사람들이 우는 게 훨씬 좋아요. 제인이랑 루비는 제가 제일 슬픈 대목을 읽을 때면 거의 매번 눈물을 흘리거든요. 다이애나가 조세핀 이모님께 우리 클럽 이야기를 편지로 썼더니, 이모님이 답장으로 몇 편 보내 보라고 하셨어요. 그래서 제일 잘 쓴 네 편을 예쁘게 베껴서 보내 드렸죠. 그런데 조세핀 배리 아주머니께서 평생 그렇게 웃긴 글은 처음 읽어 봤다고 답장을 주신 거예요! 이야기가 하나같이 엄청 슬프고 등장인물도 거의 다 죽는데 왜 웃기다고 하셨는지 조금 어리둥절했어요. 그래도 배리 아주머니가 마음에 들어 하셨다니 기뻐요. 우리 클럽이 세상에 좋은 일을 하고 있다는 증거잖아요. 앨런 사모님께서도 우리가 무슨 일을 하든 선한 목적을 가져야 한다고 말씀하셨어요. 저도 진짜 그걸 목표로 삼으려고 노력하는데, 신나게 놀다 보면 자꾸 잊어버려요. 저도 크면 앨런 사모님처럼 조금은 닮고 싶어요. 그럴 가능성이 좀 있을까요, 마릴라 아주머니?”",
+      "vocab": [
+        {
+          "lemma": "insist",
+          "level": "수능빈출",
+          "meaning": "주장하다, 고집하다",
+          "pos": "동사",
+          "tip": "insist on ~ = ~을 고집하다, 강력히 요구하다",
+          "word": "insist"
+        },
+        {
+          "lemma": "reward",
+          "level": "고1핵심",
+          "meaning": "보상을 주다, 상을 주다",
+          "pos": "동사",
+          "tip": "수동태 be rewarded = 상/보상을 받다",
+          "word": "rewarded"
+        },
+        {
+          "lemma": "confuse",
+          "level": "중학필수",
+          "meaning": "혼란스럽게 하다, 어리둥절하게 만들다",
+          "pos": "동사",
+          "tip": "헷갈리게 만들 때 쓰는 동사 (형용사 confused = 헷갈린)",
+          "word": "confused"
+        },
+        {
+          "lemma": "goal",
+          "level": "중학필수",
+          "meaning": "목표, 목적",
+          "pos": "명사",
+          "tip": "aim, object, purpose와 비슷한 뜻",
+          "word": "goal"
+        }
+      ]
+    },
+    {
+      "en": "“I wouldn’t say there’s much of a chance,” was Marilla’s dry, encouraging reply. “I’m certain Mrs. Allan was never such a silly, forgetful little girl as you are.”",
+      "ko": "“글쎄, 그리 큰 가망은 없어 보이는구나.” 마릴라가 무뚝뚝한 격려(?)를 건넸다. “분명 앨런 사모님은 어릴 적에 너처럼 그렇게 덤벙대고 건망증 심한 꼬마는 아니셨을 거야.”",
+      "vocab": [
+        {
+          "lemma": "certain",
+          "level": "중학필수",
+          "meaning": "확신하는, 틀림없는",
+          "pos": "형용사",
+          "tip": "be certain that ~ = ~라고 확신하다 (be sure that과 동일)",
+          "word": "certain"
+        },
+        {
+          "lemma": "forgetful",
+          "level": "고1핵심",
+          "meaning": "잘 잊어버리는, 건망증이 있는",
+          "pos": "형용사",
+          "tip": "forget(잊다) + -ful(~하기 쉬운)",
+          "word": "forgetful"
+        }
+      ]
+    },
+    {
+      "en": "“No, maybe not, but she wasn’t always as good as she is now either,” said Anne seriously. “She told me so herself—I mean, she admitted she was a terrible troublemaker when she was young and was always getting into trouble. Hearing that made me feel so encouraged. Is it awful of me, Marilla, to feel encouraged when I hear that other people used to be naughty and playful? Mrs. Lynde says it is. She says she’s always shocked when she hears anyone ever misbehaved, no matter how young they were. Mrs. Lynde once heard a minister confess that as a boy he stole a strawberry tart from his aunt’s pantry, and she never respected him again after that. Honestly, I wouldn’t feel that way at all. I would think it was truly brave of him to confess it. And I would think how encouraging it is for young boys today—who do bad things and feel sorry afterward—to know that they might still grow up to become ministers anyway. That’s how I feel, Marilla.”",
+      "ko": "“그렇긴 하죠. 하지만 사모님도 옛날부터 지금처럼 훌륭하셨던 건 아니래요.” 앤이 진지하게 말했다. “직접 그렇게 말씀하셨어요. 어릴 때는 어마어마한 말썽꾸러기여서 맨날 사고를 치고 다니셨대요. 그 얘기를 들으니까 어찌나 힘이 나던지! 마릴라 아주머니, 다른 사람들도 어릴 때 장난꾸러기에 말썽을 부렸다는 얘길 듣고 용기를 얻는 건 아주 나쁜 일인가요? 린드 아주머니는 나쁜 거라고 하시던데요. 린드 아주머니는 누군가 아무리 어렸을 때라도 버릇없이 굴었다는 얘기만 들으면 늘 충격을 받으신대요. 한 번은 어떤 목사님이 어릴 적 이모님 식료품 창고에서 딸기 타르트를 훔쳤다고 고백하는 걸 들으신 뒤로, 그 목사님을 다시는 존경하지 않으셨대요. 하지만 저라면 절대 그렇게 생각하지 않을 거예요. 솔직히 고백한 게 정말 멋지고 훌륭하다고 생각했을걸요. 게다가 요즘도 말썽을 피우고 나서 후회하는 어린 남자애들이 그 얘기를 들으면, ‘나도 커서 목사님이 될 수도 있겠구나’ 하고 얼마나 큰 용기를 얻겠어요! 전 그렇게 생각해요, 마릴라 아주머니.”",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "수능빈출",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "잘못이나 사실을 '인정하다' (참고: confess = 고백하다)",
+          "word": "admitted"
+        },
+        {
+          "lemma": "encouraged",
+          "level": "고1핵심",
+          "meaning": "용기를 얻은, 격려받은",
+          "pos": "형용사",
+          "tip": "감정을 느낀 주어가 사람이므로 과거분사 -ed 형태 사용",
+          "word": "encouraged"
+        },
+        {
+          "lemma": "confess",
+          "level": "고1핵심",
+          "meaning": "고백하다, 자백하다",
+          "pos": "동사",
+          "tip": "숨겨 왔던 잘못을 솔직히 털어놓을 때 쓰는 동사",
+          "word": "confess"
+        },
+        {
+          "lemma": "respect",
+          "level": "중학필수",
+          "meaning": "존경하다",
+          "pos": "동사",
+          "tip": "have respect for ~ = ~를 존경하다 (명사/동사 모두 쓰임)",
+          "word": "respected"
+        }
+      ]
+    },
+    {
+      "en": "“The way I feel right now, Anne,” said Marilla, “is that it’s high time you finished washing those dishes. You’ve taken half an hour longer than you should have because of all your chattering. Learn to finish your work first and talk afterward.”",
+      "ko": "“지금 내 기분으로 말하자면, 앤,” 마릴라가 말했다. “넌 당장 그 설거지부터 끝내야 할 시간이 한참 지났다는 거다. 그렇게 쉴 새 없이 재잘거리느라 평소보다 30분은 더 걸렸잖아. 일부터 먼저 끝내고 수다는 그다음에 떠는 걸 배우렴.”",
+      "vocab": [
+        {
+          "lemma": "high time",
+          "level": "수능빈출",
+          "meaning": "진작 ~해야 할 때, 마땅히 ~할 시간",
+          "pos": "숙어",
+          "tip": "It's high time + 주어 + 과거동사 = 진작 ~했어야 할 때이다",
+          "word": "high time"
+        },
+        {
+          "lemma": "chatter",
+          "level": "고1핵심",
+          "meaning": "재잘거림, 수다",
+          "pos": "명사",
+          "tip": "동사 chatter(재잘거리다)에서 온 명사/동명사",
+          "word": "chattering"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "이야기 클럽(Story Club)과 앤의 소설에 대한 설명으로 본문의 내용과 일치하지 않는 것은?",
+      "options": [
+        "앤의 소설에서 버트람과 제랄딘은 비극적인 죽음을 맞이하고 함께 묻혔다.",
+        "이야기 클럽은 처음에 앤과 다이애나 둘이 시작했지만 곧 다른 여자아이들도 합류했다.",
+        "남학생들은 일주일에 한 편씩만 쓴다면 클럽에 가입할 수 있었다.",
+        "조세핀 배리 아주머니는 슬픈 이야기들을 읽고 무척 재미있다고 답장을 보냈다."
+      ],
+      "answer": 2,
+      "explanation": "남학생들은 아예 가입이 금지되었어요(No boys were allowed to join). 일주일에 이야기 한 편씩 쓰기는 여자 회원들의 규칙이었답니다!"
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 단어로 가장 알맞은 것은? \"Miss Barry wrote that the sad stories were super funny, which ________ Anne and her friends.\"",
+      "options": [
+        "encouraged",
+        "confused",
+        "respected",
+        "rewarded"
+      ],
+      "answer": 1,
+      "explanation": "슬픈 이야기인데 어른들이 자꾸 웃거나 재미있다고 답장해서 앤을 '어리둥절하게/혼란스럽게 했다(confused)'가 문맥에 가장 잘 어울려요!"
+    },
+    {
+      "question": "본문에서 다이애나가 등장인물을 어떻게 처리해야 할지 모를 때 '그들을 없애 버리다'라는 뜻으로 쓴 표현은?",
+      "options": [
+        "come up with them",
+        "get rid of them",
+        "go about them",
+        "put up with them"
+      ],
+      "answer": 1,
+      "explanation": "get rid of ~는 '~을 없애다, 제거하다'라는 뜻의 아주 유용한 숙어예요!"
+    }
+  ]
+}

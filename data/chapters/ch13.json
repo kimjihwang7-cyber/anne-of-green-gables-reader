@@ -1,0 +1,653 @@
+{
+  "chapter": 13,
+  "title_en": "The Delights of Anticipation",
+  "title_ko": "기다리는 즐거움",
+  "summary_ko": "주일학교 소풍과 꿈의 아이스크림을 손꼽아 기다리며 들뜬 앤이, 마릴라의 자수정 브로치를 보고 또 어떤 상상을 펼칠까요?",
+  "paragraphs": [
+    {
+      "en": "\"It's time for Anne to come in and do her sewing,\" said Marilla. She glanced at the clock and then looked out into the warm, golden August afternoon, where everything seemed sleepy in the heat. \"She stayed out playing with Diana for over half an hour longer than I allowed. Now she's sitting on the woodpile, chatting nonstop with Matthew, even though she knows very well she should be working. Of course, he's listening to her like a complete fool. I have never seen a man so charmed by a child. Clearly, the more she talks and the stranger things she says, the happier he gets. Anne Shirley, come inside right this minute, do you hear me?\"",
+      "ko": "\"앤이 들어와서 바느질할 시간이 지났는데.\" 마릴라가 시계를 힐끗 보고는, 더위 속에 모든 게 나른하게 졸고 있는 8월의 황금빛 오후 풍경을 내다보며 말했어요. \"다이애나랑 내가 허락한 시간보다 30분이나 더 놀다 오더니, 이제는 장작더미 위에 걸터앉아서 매튜한테 쉴 새 없이 수다를 떨고 있잖아. 자기 할 일이 있다는 걸 뻔히 알면서 말이지. 물론 저 양반도 바보처럼 넋을 놓고 듣고 있겠지. 저렇게 애한테 푹 빠진 남자는 생전 처음 보네. 애가 말을 많이 하고 엉뚱한 소리를 할수록 오히려 더 좋아하니 말이야. 앤 셜리, 지금 당장 이리 들어와! 내 말 들려?\"",
+      "vocab": [
+        {
+          "lemma": "glance",
+          "level": "고1핵심",
+          "meaning": "힐끗 보다",
+          "pos": "동사",
+          "tip": "glance at ~: ~를 힐끗 보다 (잠깐 빠르게 보는 느낌)",
+          "word": "glanced"
+        },
+        {
+          "lemma": "allow",
+          "level": "중학필수",
+          "meaning": "허락하다",
+          "pos": "동사",
+          "tip": "allow + 목적어 + to동사원형: ~가 …하도록 허락하다",
+          "word": "allowed"
+        },
+        {
+          "lemma": "charm",
+          "level": "고1핵심",
+          "meaning": "매혹된, 푹 빠진",
+          "pos": "형용사",
+          "tip": "be charmed by ~: ~에 마음을 빼앗기다, 매료되다",
+          "word": "charmed"
+        }
+      ]
+    },
+    {
+      "en": "A quick series of sharp taps on the west window brought Anne flying in from the yard. Her eyes were shining, her cheeks were lightly flushed pink, and her loose hair streamed behind her like a bright waterfall.",
+      "ko": "서쪽 창문을 똑똑똑 두드리는 날카로운 소리가 나자, 앤이 마당에서 날아오듯 뛰어 들어왔어요. 두 눈은 반짝반짝 빛났고, 두 볼은 발그레하게 물들었으며, 땋지 않고 풀어 헤친 머리카락은 뒤로 환한 폭포수처럼 찰랑거렸죠.",
+      "vocab": [
+        {
+          "lemma": "series",
+          "level": "고1핵심",
+          "meaning": "연속, 잇따른 것",
+          "pos": "명사",
+          "tip": "a series of + 복수명사: 일련의 ~, 잇따른 ~ (단·복수 형태가 같음)",
+          "word": "series"
+        },
+        {
+          "lemma": "flush",
+          "level": "고1핵심",
+          "meaning": "(얼굴 등이) 붉어진, 발그레한",
+          "pos": "형용사",
+          "tip": "동사 flush(붉어지다)의 과거분사가 형용사로 쓰였어요",
+          "word": "flushed"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Marilla!\" she cried breathlessly. \"There is going to be a Sunday-school picnic next week in Mr. Harmon Andrews's field, right near the Lake of Shining Waters! And Mrs. Superintendent Bell and Mrs. Rachel Lynde are going to make ice cream. Think about it, Marilla—ice cream! Oh, Marilla, can I go?\"",
+      "ko": "\"오, 마릴라!\" 앤이 숨을 헐떡이며 외쳤어요. \"다음 주에 주일학교 소풍을 간대요! 반짝이는 호수 바로 옆에 있는 하몬 앤드루스 아저씨네 들판에서요! 게다가 벨 교장 선생님 사모님이랑 레이첼 린드 아주머니가 아이스크림을 만드신대요. 상상해 봐요, 마릴라, 아이스크림이라니요! 아, 마릴라, 저도 가도 되죠?\"",
+      "vocab": [
+        {
+          "lemma": "breathlessly",
+          "level": "고1핵심",
+          "meaning": "숨이 차서, 숨을 헐떡이며",
+          "pos": "부사",
+          "tip": "breath(숨) + -less(없는) + -ly(부사) = 숨 쉴 틈도 없이",
+          "word": "breathlessly"
+        },
+        {
+          "lemma": "field",
+          "level": "중학필수",
+          "meaning": "들판, 밭",
+          "pos": "명사",
+          "tip": "넓은 풀밭이나 경기장, 학문 '분야'라는 뜻으로도 자주 나와요",
+          "word": "field"
+        }
+      ]
+    },
+    {
+      "en": "\"Just look at the clock, please, Anne. What time did I tell you to come inside?\"",
+      "ko": "\"앤, 우선 시계부터 좀 보렴. 내가 몇 시까지 들어오라고 했지?\"",
+      "vocab": [
+        {
+          "lemma": "look at",
+          "level": "중학필수",
+          "meaning": "~를 보다",
+          "pos": "숙어",
+          "tip": "시선을 한 곳에 집중해 바라볼 때 쓰는 기본 구동사예요",
+          "word": "look at"
+        },
+        {
+          "lemma": "inside",
+          "level": "중학필수",
+          "meaning": "안으로, 실내로",
+          "pos": "부사",
+          "tip": "come inside는 '집 안으로 들어오다'라는 뜻이에요",
+          "word": "inside"
+        }
+      ]
+    },
+    {
+      "en": "\"Two o'clock—but isn't the picnic wonderful news, Marilla? Please, may I go? Oh, I have never been to a picnic before. I have always dreamed about picnics, but I have never—\"",
+      "ko": "\"두 시요—하지만 소풍 간다는 거 정말 멋지지 않아요, 마릴라? 제발 저도 가게 해 주세요! 전 태어나서 한 번도 소풍에 가 본 적이 없단 말이에요. 꿈속에서만 그려 봤지, 한 번도—\"",
+      "vocab": [
+        {
+          "lemma": "wonderful",
+          "level": "중학필수",
+          "meaning": "멋진, 훌륭한",
+          "pos": "형용사",
+          "tip": "isn't ~ wonderful?은 감탄을 담은 부정의문문('정말 멋지지 않아요?')이에요",
+          "word": "wonderful"
+        },
+        {
+          "lemma": "dream",
+          "level": "중학필수",
+          "meaning": "꿈꾸다, 간절히 바라다",
+          "pos": "동사",
+          "tip": "dream about/of ~: ~에 대해 꿈꾸다, ~를 동경하다",
+          "word": "dreamed"
+        }
+      ]
+    },
+    {
+      "en": "\"Yes, I told you to come in at two o'clock. And now it is a quarter to three. I would like to know why you didn't obey me, Anne.\"",
+      "ko": "\"그래, 분명 두 시에 들어오라고 했어. 그런데 지금은 세 시 15분 전이구나. 앤, 왜 내 말을 듣지 않았는지 이유나 좀 들어 보자.\"",
+      "vocab": [
+        {
+          "lemma": "quarter",
+          "level": "중학필수",
+          "meaning": "4분의 1, 15분",
+          "pos": "명사",
+          "tip": "a quarter to three는 '세 시 15분 전(2:45)'이라는 시간 표현이에요",
+          "word": "quarter"
+        },
+        {
+          "lemma": "obey",
+          "level": "고1핵심",
+          "meaning": "따르다, 복종하다",
+          "pos": "동사",
+          "tip": "반대말은 disobey(거역하다), 명사는 obedience(순종)예요",
+          "word": "obey"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, I really meant to, Marilla, truly I did. But you have no idea how fascinating Idlewild is. And then, of course, I had to tell Matthew about the picnic. Matthew is such a sympathetic listener. Please, can I go?\"",
+      "ko": "\"그게, 정말로 시간 맞추려고 했어요, 마릴라, 진짜예요! 하지만 아이들와일드가 얼마나 매력적인 곳인지 마릴라는 상상도 못 하실걸요. 게다가 매튜 아저씨한테 소풍 얘기도 꼭 해 드려야 했고요. 매튜 아저씨는 제 말을 정말 잘 들어주시거든요. 제발, 저 가도 되죠?\"",
+      "vocab": [
+        {
+          "lemma": "mean",
+          "level": "중학필수",
+          "meaning": "의도하다, ~할 작정이었다",
+          "pos": "동사",
+          "tip": "mean to + 동사원형: ~할 생각이다 (과거형 meant [멘트])",
+          "word": "meant"
+        },
+        {
+          "lemma": "fascinating",
+          "level": "수능빈출",
+          "meaning": "매혹적인, 대단히 흥미로운",
+          "pos": "형용사",
+          "tip": "사람을 푹 빠지게 만드는 매력에는 fascinating, 반한 감정은 fascinated를 써요",
+          "word": "fascinating"
+        },
+        {
+          "lemma": "sympathetic",
+          "level": "수능빈출",
+          "meaning": "공감해 주는, 다정한",
+          "pos": "형용사",
+          "tip": "sympathy(공감, 동정)에서 나온 형용사로, 남의 이야기를 진심으로 들어주는 태도를 뜻해요",
+          "word": "sympathetic"
+        }
+      ]
+    },
+    {
+      "en": "\"You'll have to learn to resist the charm of Idle-whatever-you-call-it. When I tell you to come in at a certain time, I mean that exact time, not half an hour later. And you don't need to stop and chat with sympathetic listeners along the way, either. As for the picnic, of course you can go. You're a Sunday-school student, and I wouldn't refuse to let you go when all the other girls are going.\"",
+      "ko": "\"그 아이들-뭐시기 하는 곳의 유혹부터 이겨 내는 법을 배워야겠구나. 내가 몇 시에 들어오라고 하면 딱 그 시간을 말하는 거지, 30분 뒤를 뜻하는 게 아니야. 오는 길에 다정한 청중 붙잡고 수다 떨 필요도 없고. 소풍은 물론 가도 되지. 너도 주일학교 학생인데, 다른 여자애들이 다 가는 데 너만 못 가게 막을 리가 있니.\"",
+      "vocab": [
+        {
+          "lemma": "resist",
+          "level": "고1핵심",
+          "meaning": "저항하다, 참다, 이겨 내다",
+          "pos": "동사",
+          "tip": "유혹이나 충동을 참을 때 resist the temptation/charm처럼 써요",
+          "word": "resist"
+        },
+        {
+          "lemma": "certain",
+          "level": "중학필수",
+          "meaning": "특정한, 정해진",
+          "pos": "형용사",
+          "tip": "명사 앞에서는 '어떤/특정한', be certain에서는 '확신하는'이라는 뜻이 돼요",
+          "word": "certain"
+        },
+        {
+          "lemma": "refuse",
+          "level": "중학필수",
+          "meaning": "거절하다",
+          "pos": "동사",
+          "tip": "refuse to + 동사원형: ~하기를 거절하다",
+          "word": "refuse"
+        }
+      ]
+    },
+    {
+      "en": "\"But—but,\" Anne hesitated, \"Diana says everyone has to bring a basket of food to share. As you know, Marilla, I can't cook. I don't mind going to a picnic without puffed sleeves so much, but I would feel deeply embarrassed if I had to go without a basket. It has been worrying me ever since Diana told me.\"",
+      "ko": "\"하지만—하지만요,\" 앤이 머뭇거리며 말했어요. \"다이애나 말이, 다들 먹을 걸 담은 바구니를 하나씩 챙겨 와야 한대요. 마릴라도 아시다시피 저는 요리를 못 하잖아요. 게다가… 퍼프 소매 없는 옷을 입고 가는 건 그럭저럭 참을 수 있지만, 빈손으로 바구니도 없이 가야 한다면 너무 부끄러울 것 같아요. 다이애나한테 그 말을 들은 뒤로 계속 마음이 무거웠어요.\"",
+      "vocab": [
+        {
+          "lemma": "hesitate",
+          "level": "고1핵심",
+          "meaning": "망설이다, 머뭇거리다",
+          "pos": "동사",
+          "tip": "명사형은 hesitation(망설임). 말이나 행동을 바로 못 하고 주저할 때 써요",
+          "word": "hesitated"
+        },
+        {
+          "lemma": "deeply embarrassed",
+          "level": "고1핵심",
+          "meaning": "몹시 창피한, 크게 당황한",
+          "pos": "형용사",
+          "tip": "embarrassed는 사람이 느끼는 부끄러움(-ed), 상황을 말할 땐 embarrassing(-ing)",
+          "word": "deeply embarrassed"
+        },
+        {
+          "lemma": "worry",
+          "level": "중학필수",
+          "meaning": "걱정시키다, 괴롭히다",
+          "pos": "동사",
+          "tip": "주어(그 일)가 나를 걱정시킨다는 능동 진행형으로 쓰였어요",
+          "word": "worrying"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, you don't need to worry about it anymore. I'll bake enough food to fill a basket for you.\"",
+      "ko": "\"그럼 이제 더는 걱정할 필요 없겠네. 내가 바구니에 가득 담을 만큼 구워 줄게.\"",
+      "vocab": [
+        {
+          "lemma": "anymore",
+          "level": "중학필수",
+          "meaning": "더 이상 (~않다)",
+          "pos": "부사",
+          "tip": "부정문(don't ~ anymore)에서 '이제 더는 ~않다'를 뜻해요",
+          "word": "anymore"
+        },
+        {
+          "lemma": "fill",
+          "level": "중학필수",
+          "meaning": "가득 채우다",
+          "pos": "동사",
+          "tip": "fill A with B는 'A를 B로 채우다'라는 뜻이에요",
+          "word": "fill"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, you dear, good Marilla! You are so kind to me! Oh, I am so grateful to you!\"",
+      "ko": "\"오, 착하고 다정하신 마릴라! 저한테 어쩜 이렇게 잘해 주세요! 정말 정말 감사해요!\"",
+      "vocab": [
+        {
+          "lemma": "grateful",
+          "level": "고1핵심",
+          "meaning": "감사하는, 고마워하는",
+          "pos": "형용사",
+          "tip": "be grateful to + 사람: ~에게 감사하다 (thankful과 비슷한 수능 빈출 형용사!)",
+          "word": "grateful"
+        },
+        {
+          "lemma": "kind",
+          "level": "중학필수",
+          "meaning": "친절한, 다정한",
+          "pos": "형용사",
+          "tip": "be kind to ~: ~에게 친절하다",
+          "word": "kind"
+        }
+      ]
+    },
+    {
+      "en": "Finishing her string of \"ohs,\" Anne threw herself into Marilla's arms and happily kissed her pale cheek. It was the very first time in Marilla's whole life that a child had freely kissed her face. Once again, a sudden feeling of surprising sweetness thrilled her. Secretly, she was deeply pleased by Anne's sudden hug, which was probably why she spoke sharply:",
+      "ko": "'오' 하는 감탄사를 다 쏟아낸 앤은 마릴라의 품에 와락 안기더니 창백한 볼에 신나게 입을 맞췄어요. 마릴라가 평생을 살아오면서 어린아이의 입술이 자발적으로 자기 얼굴에 닿은 건 이번이 난생처음이었습니다. 낯설지만 달콤한 그 기분이 또다시 마릴라의 마음을 짜릿하게 흔들었어요. 속으로는 앤의 갑작스러운 애정 표현이 무척이나 기뻤고, 아마 그래서 오히려 짐짓 무뚝뚝하게 말했을 겁니다.",
+      "vocab": [
+        {
+          "lemma": "pale",
+          "level": "고1핵심",
+          "meaning": "창백한, 핏기 없는",
+          "pos": "형용사",
+          "tip": "얼굴빛이 하얗게 질렸거나 건강해 보이지 않을 때 자주 쓰는 단어예요",
+          "word": "pale"
+        },
+        {
+          "lemma": "thrill",
+          "level": "고1핵심",
+          "meaning": "짜릿하게 하다, 크게 설레게 하다",
+          "pos": "동사",
+          "tip": "형용사 thrilled(몹시 신난)의 원형 동사 thrill의 과거형이에요",
+          "word": "thrilled"
+        },
+        {
+          "lemma": "secretly",
+          "level": "중학필수",
+          "meaning": "몰래, 속으로",
+          "pos": "부사",
+          "tip": "secret(비밀) + -ly = 남모르게, 속으로",
+          "word": "Secretly"
+        }
+      ]
+    },
+    {
+      "en": "\"There, there, stop this kissing nonsense. I would much rather see you do exactly as you're told. As for cooking, I plan to start teaching you soon. But you are so scatterbrained, Anne, that I've been waiting to see if you would calm down and become a bit steadier first. You have to stay focused when you cook, instead of stopping halfway through to let your mind wander everywhere. Now, get out your patchwork and finish your square before teatime.\"",
+      "ko": "\"그만, 그만, 쓸데없이 뽀뽀하고 그러지 마. 나는 네가 시키는 대로 딱딱 잘하는 걸 보는 게 훨씬 좋구나. 요리 말인데, 조만간 가르쳐 줄 생각이야. 하지만 앤, 네가 워낙 정신이 사방팔방으로 날아다니니까, 그전에 좀 차분해지고 진득해지나 지켜보던 참이었지. 요리할 때는 정신을 바짝 차려야지, 한창 하다가 중간에 멈춰서 온 세상 상상에 빠져 있으면 안 된다. 자, 이제 조각보 바느질 꺼내서 간식 시간 전까지 네모 하나 다 꿰매 놓으렴.\"",
+      "vocab": [
+        {
+          "lemma": "steady",
+          "level": "고1핵심",
+          "meaning": "차분한, 꾸준한, 흔들리지 않는",
+          "pos": "형용사",
+          "tip": "자음+y로 끝나는 형용사 steady의 비교급이라 y가 i로 바뀌고 -er이 붙었어요",
+          "word": "steadier"
+        },
+        {
+          "lemma": "focused",
+          "level": "고1핵심",
+          "meaning": "집중하는",
+          "pos": "형용사",
+          "tip": "stay focused: 집중한 상태를 유지하다 (stay + 형용사 = ~한 상태를 유지하다)",
+          "word": "focused"
+        },
+        {
+          "lemma": "wander",
+          "level": "수능빈출",
+          "meaning": "(생각·발걸음 등이) 떠돌다, 딴 데로 가다",
+          "pos": "동사",
+          "tip": "wonder(궁금해하다)와 철자 혼동 주의! a가 들어간 wander는 '돌아다니다/산만해지다'예요",
+          "word": "wander"
+        }
+      ]
+    },
+    {
+      "en": "\"I do not like patchwork,\" said Anne sadly, pulling out her sewing basket and sitting down with a sigh in front of a little pile of red and white diamond pieces. \"I think some kinds of sewing could be nice, but there is no room for imagination in patchwork. It's just one tiny seam after another, and you never feel like you are getting anywhere. Still, I would much rather be Anne of Green Gables sewing patchwork than Anne anywhere else with nothing to do but play. I just wish time went by as fast when sewing patches as it does when I'm playing with Diana. Oh, we have such wonderful times, Marilla! I have to supply most of the imagination, which I can easily do, and Diana is simply perfect in every other way. You know that small piece of land across the stream between our farm and Mr. Barry's? It belongs to Mr. William Bell, and right in the corner there is a little circle of white birch trees—the most romantic spot, Marilla! Diana and I have our playhouse there. We call it Idlewild. Isn't that a poetic name? Honestly, it took me quite a while to think of it. I stayed awake almost an entire night before I came up with it. Then, right as I was falling asleep, it hit me like a flash of inspiration. Diana was thrilled when she heard it! We have fixed up our house beautifully. You really must come and see it, Marilla—won't you? We use big stones covered with moss for seats, and we put wooden boards from tree to tree for shelves. All our dishes sit on them. Of course, every dish is broken, but it's the easiest thing in the world to pretend they are whole. There is one piece of a plate with red and yellow ivy painted on it that is especially lovely. We keep it in our living room, and we keep the fairy glass there, too. The fairy glass is as pretty as a dream. Diana found it in the woods behind their chicken coop. It is full of tiny rainbows—little young rainbows that haven't grown big yet. Diana's mother told her it broke off an old hanging lamp they once owned. Still, it's much nicer to imagine the fairies lost it one night at a royal ball, so we call it the fairy glass. Matthew is going to make us a table. Oh, and we named that little round pond over in Mr. Barry's field Willowmere. I got that name from the book Diana lent me. That was such an exciting book, Marilla! The main character had five men in love with her. I would be happy with just one, wouldn't you? She was very beautiful and went through terrible hardships. She could also faint effortlessly. I would love to be able to faint, wouldn't you, Marilla? It is so romantic! Yet I am really very healthy, even though I am so thin. I think I am gaining a little weight, though. Don't you think so? I check my elbows every morning when I wake up to see if any dimples are forming. Diana is having a new dress made with elbow-length sleeves, and she is going to wear it to the picnic. Oh, I really hope the weather is nice next Wednesday! I don't think I could stand the disappointment if anything stopped me from going. I suppose I would survive it, but I'm sure it would be a lifelong sadness. Even going to a hundred picnics later in life wouldn't make up for missing this one. They are going to have boats on the Lake of Shining Waters—and ice cream, like I told you! I have never tasted ice cream. Diana tried to explain what it tastes like, but I guess ice cream is one of those things that is simply beyond imagination.\"",
+      "ko": "\"저는 조각보 바느질이 정말 싫어요.\" 앤이 시무룩하게 말하며 바느질 바구니를 꺼내더니, 빨강과 하양 마름모꼴 천 조각이 소복이 쌓인 앞에 한숨을 푹 내쉬며 주저앉았어요. \"다른 바느질은 괜찮을 수도 있겠지만, 조각보에는 상상력을 발휘할 틈이 전혀 없단 말이에요. 그저 작은 솔기 하나 꿰매고 또 하나 꿰매다 보면 도무지 끝이 안 나는 기분이 들어요. 그래도 물론, 다른 데서 하루 종일 놀기만 하는 앤보다는 초록 지붕 집에서 조각보 바느질하는 앤이 백배는 더 좋긴 하지만요. 다만 다이애나랑 놀 때처럼 바느질할 때도 시간이 휙휙 지나갔으면 좋겠어요. 아, 마릴라, 우리 둘이 노는 게 얼마나 근사한지 몰라요! 상상력은 주로 제가 담당하지만 그런 건 식은 죽 먹기이고, 다이애나는 그 밖의 모든 면에서 완전 완벽하거든요. 우리 농장이랑 배리 아저씨네 사이로 흐르는 시냇물 건너편에 작은 땅 아시죠? 윌리엄 벨 아저씨 땅인데, 그 구석에 하얀 자작나무들이 동그랗게 둘러선 데가 있어요. 세상에서 제일 낭만적인 곳이에요, 마릴라! 다이애나랑 제가 거기에 소꿉집을 차렸거든요. 이름은 '아이들와일드'라고 지었어요. 너무 시적이지 않아요? 진짜로, 그 이름 떠올리는 데 한참 걸렸다니까요. 거의 밤을 꼴딱 새우다시피 하고 나서야 겨우 생각해 냈어요. 막 잠이 들려던 순간에 영감처럼 딱 번뜩였지 뭐예요. 다이애나도 듣자마자 완전 감격했어요! 우리가 집을 얼마나 멋지게 꾸몄는지 몰라요. 마릴라도 꼭 한 번 구경 오셔야 해요, 네? 이끼가 소복이 낀 커다란 돌을 의자로 쓰고, 나무랑 나무 사이에 널빤지를 걸쳐서 선반을 만들었어요. 거기에 우리 그릇도 다 올려놓았고요. 물론 전부 깨진 그릇들이긴 하지만, 온전한 새 그릇이라고 상상하는 건 세상에서 제일 쉬운 일이잖아요. 특히 빨강이랑 노랑 담쟁이덩굴 무늬가 그려진 접시 조각이 진짜 예뻐요. 그건 거실에 모셔 두고 있고, 거기에 '요정 유리'도 있어요. 요정 유리는 정말 꿈결같이 예쁘거든요. 다이애나가 닭장 뒤 숲속에서 주워 온 건데, 안에 작은 무지개들이 가득해요—아직 크게 자라지 않은 아기 무지개들이요! 다이애나 어머니 말씀으론 예전에 쓰던 매달아 두는 램프에서 떨어져 나온 유리 조각이래요. 그래도 어느 날 밤 요정들이 무도회를 열었다가 잃어버린 거라고 상상하는 게 훨씬 좋으니까 우린 요정 유리라고 불러요. 매튜 아저씨가 우리한테 탁자도 만들어 주시기로 했어요. 아, 그리고 배리 아저씨네 들판에 있는 동그란 연못 이름은 '윌로우미어'라고 지었어요. 다이애나가 빌려준 책에서 따온 이름이에요. 그 책 정말 손에 땀을 쥐게 재밌었어요, 마릴라! 여주인공을 좋아하는 남자가 무려 다섯 명이나 나와요. 저는 한 명만 있어도 만족할 텐데, 마릴라도 그렇죠? 그 여주인공은 엄청나게 예쁘고 온갖 험난한 시련을 겪어요. 게다가 기절도 식은 죽 먹기처럼 아주 쉽게 잘하더라고요. 저도 그렇게 기절할 수 있으면 좋겠어요, 마릴라도 부럽지 않으세요? 너무 낭만적이잖아요! 하지만 저는 이렇게 말랐어도 사실은 엄청나게 건강하거든요. 그래도 요즘 살이 좀 찌고 있는 것 같아요. 마릴라가 보기에도 그렇지 않아요? 팔꿈치에 보조개가 생기나 보려고 매일 아침 일어나자마자 확인한다니까요. 다이애나는 팔꿈치 길이 소매가 달린 새 원피스를 맞추고 있대요. 소풍 갈 때 그걸 입을 거래요. 아, 다음 주 수요일 날씨가 진짜 좋았으면 좋겠어요! 무슨 일이 생겨서 소풍에 못 가게 되면 그 실망감을 도저히 견딜 수 없을 것 같아요. 뭐 어떻게든 살아가긴 하겠지만, 평생 남을 슬픔이 될 게 분명해요. 나중에 커서 소풍을 백 번 더 간다고 해도 이번 소풍을 놓친 걸 대신할 수는 없을 거예요. 반짝이는 호수에서 배도 띄운대요—그리고 아까 말씀드렸듯이 아이스크림도 있대요! 전 아이스크림을 한 번도 먹어 본 적이 없어요. 다이애나가 어떤 맛인지 설명해 주려고 했는데, 제 생각엔 아이스크림은 인간의 상상을 뛰어넘는 그런 음식인 것 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)의 명사형! beyond imagination은 '상상을 초월하는'이라는 자주 나오는 표현이에요",
+          "word": "imagination"
+        },
+        {
+          "lemma": "inspiration",
+          "level": "수능빈출",
+          "meaning": "영감, 번뜩이는 생각",
+          "pos": "명사",
+          "tip": "동사는 inspire(영감을 주다). 창작이나 아이디어 맥락에서 자주 나와요",
+          "word": "inspiration"
+        },
+        {
+          "lemma": "hardship",
+          "level": "수능빈출",
+          "meaning": "고난, 시련, 어려움",
+          "pos": "명사",
+          "tip": "hard(힘든) + -ship(상태) = 힘든 상황, 역경",
+          "word": "hardships"
+        },
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망, 낙담",
+          "pos": "명사",
+          "tip": "disappoint(실망시키다) + -ment(명사화)",
+          "word": "disappointment"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne, you have talked nonstop for ten whole minutes by the clock,\" said Marilla. \"Now, just out of curiosity, see if you can stay quiet for the same amount of time.\"",
+      "ko": "\"앤, 시계로 재 보니까 네가 꼬박 십 분 동안 한마디도 안 쉬고 떠들었구나.\" 마릴라가 말했어요. \"자, 이번에는 그냥 호기심 삼아 하는 말인데, 딱 그만큼의 시간 동안 입 좀 다물고 있을 수 있는지 어디 한번 해 보자.\"",
+      "vocab": [
+        {
+          "lemma": "curiosity",
+          "level": "고1핵심",
+          "meaning": "호기심",
+          "pos": "명사",
+          "tip": "curious(궁금한)의 명사형! out of curiosity는 '호기심에, 궁금해서'라는 유용한 표현이에요",
+          "word": "curiosity"
+        },
+        {
+          "lemma": "amount",
+          "level": "중학필수",
+          "meaning": "양, 정도",
+          "pos": "명사",
+          "tip": "the same amount of time: 똑같은 양의 시간",
+          "word": "amount"
+        }
+      ]
+    },
+    {
+      "en": "Anne stayed quiet just as Marilla asked. For the rest of the week, however, she talked about the picnic, thought about the picnic, and dreamed about the picnic. On Saturday, it rained, and she got so anxious that the rain might continue through Wednesday that Marilla made her sew an extra patchwork square to calm her nerves.",
+      "ko": "앤은 마릴라가 원한 대로 입을 꼭 다물었습니다. 하지만 그 주의 남은 날 동안 내내 앤은 소풍 이야기만 하고, 소풍 생각만 하고, 꿈에서도 소풍만 꿨어요. 토요일에 비가 내리자, 이 비가 수요일까지 계속 이어져서 소풍날까지 내리면 어쩌나 하고 안절부절못하며 너무 들떠 있길래, 마릴라는 앤의 들뜬 마음을 가라앉히려고 조각보 네모를 하나 더 꿰매게 했습니다.",
+      "vocab": [
+        {
+          "lemma": "however",
+          "level": "중학필수",
+          "meaning": "하지만, 그러나",
+          "pos": "부사",
+          "tip": "문장 중간에 콤마(,)와 함께 쓰여 앞 내용과 흐름을 뒤집는 연결어예요",
+          "word": "however"
+        },
+        {
+          "lemma": "anxious",
+          "level": "고1핵심",
+          "meaning": "불안해하는, 초조한",
+          "pos": "형용사",
+          "tip": "안 좋은 일이 생길까 봐 조마조마할 때 쓰는 핵심 형용사 (명사: anxiety)",
+          "word": "anxious"
+        },
+        {
+          "lemma": "continue",
+          "level": "중학필수",
+          "meaning": "계속하다, 이어지다",
+          "pos": "동사",
+          "tip": "continue + to동사 / -ing 둘 다 쓸 수 있어요",
+          "word": "continue"
+        }
+      ]
+    },
+    {
+      "en": "On Sunday, on the way home from church, Anne quietly told Marilla that a chill of excitement ran through her whole body when the minister announced the picnic from the front of the church.",
+      "ko": "일요일에 교회에서 집으로 돌아오는 길, 앤은 마릴라에게 조용히 털어놓았어요. 목사님이 강단에서 소풍 소식을 알리시는 순간, 흥분 때문에 온몸이 진짜로 오싹하게 차가워지는 기분이 들었다고요.",
+      "vocab": [
+        {
+          "lemma": "excitement",
+          "level": "중학필수",
+          "meaning": "흥분, 설렘",
+          "pos": "명사",
+          "tip": "excite(흥분시키다) + -ment. with excitement = 설렘으로, 흥분해서",
+          "word": "excitement"
+        },
+        {
+          "lemma": "announce",
+          "level": "고1핵심",
+          "meaning": "발표하다, 알리다",
+          "pos": "동사",
+          "tip": "공식적으로 여러 사람 앞에서 소식을 전할 때 쓰는 동사예요",
+          "word": "announced"
+        }
+      ]
+    },
+    {
+      "en": "\"Such a shiver of excitement went up and down my back, Marilla! Until that moment, I don't think I had truly believed there was really going to be a picnic. I couldn't help worrying that I had just imagined the whole thing. But when a minister announces something in church, you simply have to believe it!\"",
+      "ko": "\"마릴라, 등줄기를 타고 짜릿한 전율이 쫙 오르내리는 거 있죠! 그전까지는 진짜로 소풍을 간다는 게 도무지 믿기지가 않았거든요. 자꾸만 제가 혼자 상상으로 지어낸 거면 어쩌나 겁이 났다니까요. 하지만 목사님이 교회에서 직접 말씀하시니까, 이제는 안 믿을 수가 없잖아요!\"",
+      "vocab": [
+        {
+          "lemma": "cannot help -ing",
+          "level": "수능빈출",
+          "meaning": "~하지 않을 수 없었다",
+          "pos": "숙어",
+          "tip": "cannot help + 동명사(-ing): ~하지 않을 수 없다 (수능·내신 단골 표현!)",
+          "word": "couldn't help"
+        },
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "had + imagined(과거완료)로 그보다 더 전에 상상했을까 봐 걱정했다는 시간 순서를 보여 줘요",
+          "word": "imagined"
+        }
+      ]
+    },
+    {
+      "en": "\"You set your heart too much on things, Anne,\" said Marilla with a sigh. \"I'm afraid there will be many disappointments waiting for you in life.\"",
+      "ko": "\"앤, 너는 매사에 너무 마음을 깊이 두는구나.\" 마릴라가 한숨을 쉬며 말했어요. \"살다 보면 앞으로 크게 실망할 일이 참 많을 텐데 걱정이구나.\"",
+      "vocab": [
+        {
+          "lemma": "sigh",
+          "level": "고1핵심",
+          "meaning": "한숨",
+          "pos": "명사",
+          "tip": "발음은 [사이]로 gh가 묵음이에요. 동사('한숨 쉬다')로도 쓰여요",
+          "word": "sigh"
+        },
+        {
+          "lemma": "afraid",
+          "level": "중학필수",
+          "meaning": "유감스럽게도 ~인 것 같은, 걱정되는",
+          "pos": "형용사",
+          "tip": "I'm afraid ~는 '무섭다'가 아니라 '안타깝게도 ~인 것 같아'라는 완곡한 표현이에요",
+          "word": "afraid"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Marilla, looking forward to things is half the fun of them!\" cried Anne. \"You might not actually get the things you want, but nothing can stop you from enjoying the excitement of waiting for them. Mrs. Lynde says, 'Lucky are the people who expect nothing, because they will never be disappointed.' Still, I think it would be worse to expect nothing at all than to feel disappointed.\"",
+      "ko": "\"오, 마릴라, 무언가를 손꼽아 기다리는 게 그 즐거움의 절반이나 되는걸요!\" 앤이 외쳤어요. \"원하는 걸 막상 손에 못 넣을 수도 있겠지만, 그렇다고 기다리면서 설레는 재미까지 빼앗아 갈 수 있는 건 아무것도 없잖아요. 린드 아주머니는 '아무것도 기대하지 않는 사람은 복이 있나니, 실망할 일도 없을 것이기 때문이다'라고 하셨지만요. 저는 실망하는 것보다 아무것도 기대하지 않는 게 훨씬 더 슬플 것 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "look forward to",
+          "level": "중학필수",
+          "meaning": "~를 손꼽아 기다리다, 기대하다",
+          "pos": "숙어",
+          "tip": "여기서 to는 전치사라서 뒤에 명사나 동명사(-ing)가 와요! (시험 단골)",
+          "word": "looking forward to"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "기대하다, 예상하다",
+          "pos": "동사",
+          "tip": "expect + 목적어 + to부정사 구조로도 많이 쓰여요",
+          "word": "expect"
+        },
+        {
+          "lemma": "disappointed",
+          "level": "중학필수",
+          "meaning": "실망한",
+          "pos": "형용사",
+          "tip": "사람이 느끼는 감정이니까 과거분사형(-ed) disappointed를 써요",
+          "word": "disappointed"
+        }
+      ]
+    },
+    {
+      "en": "That day, Marilla wore her amethyst brooch to church, just as usual. She always wore her amethyst brooch to church. Leaving it at home would have felt almost disrespectful to her—just as bad as forgetting her Bible or her offering coin. That amethyst brooch was Marilla's most treasured possession. An uncle who had been a sailor had given it to her mother, and her mother had later passed it down to Marilla. It was an old-fashioned oval pin holding a tiny braid of her mother's hair, framed by a circle of very fine purple amethysts. Marilla knew too little about gemstones to realize how valuable the amethysts actually were. Still, she thought they were very pretty and was always happily aware of their soft purple glow at her throat, right above her best brown dress, even though she couldn't see it herself.",
+      "ko": "그날도 마릴라는 평소처럼 교회에 갈 때 자수정 브로치를 달았습니다. 마릴라는 교회에 갈 때마다 늘 그 자수정 브로치를 착용했어요. 그걸 빼놓고 가는 건 성경책이나 헌금 동전을 깜빡하는 것만큼이나 불경스럽고 큰 잘못처럼 여겨졌거든요. 그 자수정 브로치는 마릴라가 가장 소중히 여기는 보물이었습니다. 선원이었던 외삼촌이 마릴라의 어머니께 선물한 것을, 어머니가 돌아가시면서 마릴라에게 물려주신 것이었죠. 낡은 타원형 모양의 브로치 안에는 어머니의 머리카락 한 가닥이 땋여서 들어 있었고, 그 둘레를 아주 질 좋은 보랏빛 자수정들이 빙 둘러싸고 있었습니다. 마릴라는 보석에 대해 잘 몰라서 그 자수정이 실제로 얼마나 귀하고 값비싼지는 몰랐어요. 그래도 마릴라 눈엔 무척 아름다워 보였고, 가장 아끼는 갈색 드레스 깃 바로 위 목덜미에서 은은한 보랏빛이 반짝인다는 걸 자기 눈으로 직접 볼 수 없는데도 늘 기분 좋게 의식하고 있었습니다.",
+      "vocab": [
+        {
+          "lemma": "possession",
+          "level": "수능빈출",
+          "meaning": "소유물, 소지품",
+          "pos": "명사",
+          "tip": "동사 possess(소유하다)의 명사형! s가 두 번씩(ss...ss) 들어가니 철자 주의",
+          "word": "possession"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 알다",
+          "pos": "동사",
+          "tip": "too ~ to부정사: '너무 ~해서 …할 수 없다' (너무 몰라서 깨닫지 못하다)",
+          "word": "realize"
+        },
+        {
+          "lemma": "valuable",
+          "level": "중학필수",
+          "meaning": "귀중한, 값비싼",
+          "pos": "형용사",
+          "tip": "invaluable은 '값어치를 매길 수 없을 만큼 귀중한'이라는 뜻이니 주의하세요!",
+          "word": "valuable"
+        },
+        {
+          "lemma": "aware",
+          "level": "고1핵심",
+          "meaning": "알고 있는, 의식하는",
+          "pos": "형용사",
+          "tip": "be aware of ~: ~를 알고 있다, 의식하고 있다",
+          "word": "aware"
+        }
+      ]
+    },
+    {
+      "en": "Anne had been filled with excited admiration the very first time she saw that brooch.",
+      "ko": "앤은 그 브로치를 처음 본 순간부터 황홀한 감탄에 푹 빠져 버렸었습니다.",
+      "vocab": [
+        {
+          "lemma": "admiration",
+          "level": "고1핵심",
+          "meaning": "감탄, 존경",
+          "pos": "명사",
+          "tip": "동사 admire(감탄하다, 존경하다)의 명사형이에요",
+          "word": "admiration"
+        },
+        {
+          "lemma": "excited",
+          "level": "중학필수",
+          "meaning": "신난, 들뜬",
+          "pos": "형용사",
+          "tip": "감정을 느낀 주어가 사람이거나 사람의 감정(admiration)을 꾸밀 때 써요",
+          "word": "excited"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Marilla, it is such a gorgeous brooch! I don't know how you can pay attention to the sermon or the prayers while you are wearing it. I know I couldn't! I think amethysts are just lovely. They look just like what I used to think diamonds were like. A long time ago, before I had ever seen a diamond, I read about them and tried to imagine what they looked like. I thought they would be beautiful, shining purple stones. One day, when I finally saw a real diamond in a lady's ring, I was so disappointed that I cried! Of course, it was very pretty, but it wasn't my idea of a diamond at all. Will you let me hold the brooch for just one minute, Marilla? Do you think amethysts might be the souls of good violets?\"",
+      "ko": "\"오, 마릴라, 정말 눈부시게 우아한 브로치예요! 그걸 달고 계시면서 어떻게 설교 말씀이나 기도에 집중하실 수 있는지 모르겠어요. 저 같으면 절대 못 할 텐데요! 자수정은 정말 너무 사랑스러워요. 옛날에 제가 다이아몬드가 이렇게 생겼을 거라고 상상했던 바로 그 모습이에요. 아주 오래전에 다이아몬드를 한 번도 본 적 없었을 때, 책에서 읽고 어떻게 생겼을까 혼자 상상해 본 적이 있거든요. 전 다이아몬드가 반짝반짝 빛나는 예쁜 보라색 보석일 줄 알았어요. 그러다 어느 날 어떤 부인 손에 낀 진짜 다이아몬드를 처음 보고는, 너무 실망해서 엉엉 울어 버렸잖아요! 물론 그것도 아주 예쁘긴 했지만, 제가 생각하던 다이아몬드는 전혀 아니었거든요. 마릴라, 딱 1분만 그 브로치를 제 손에 쥐어 봐도 될까요? 마릴라 생각엔 자수정이 착한 제비꽃들의 영혼이 변한 거 아닐까요?\"",
+      "vocab": [
+        {
+          "lemma": "gorgeous",
+          "level": "고1핵심",
+          "meaning": "아주 멋진, 화려한",
+          "pos": "형용사",
+          "tip": "very pretty보다 훨씬 강하게 감탄할 때 쓰는 일상·수능 빈출 단어예요",
+          "word": "gorgeous"
+        },
+        {
+          "lemma": "pay attention to",
+          "level": "중학필수",
+          "meaning": "~에 주의를 기울이다, 집중하다",
+          "pos": "숙어",
+          "tip": "focus on ~과 바꿔 쓸 수 있는 필수 숙어예요",
+          "word": "pay attention to"
+        },
+        {
+          "lemma": "soul",
+          "level": "중학필수",
+          "meaning": "영혼, 마음",
+          "pos": "명사",
+          "tip": "선한 제비꽃들의 영혼이라는 앤 특유의 시적인 표현에 쓰였어요",
+          "word": "souls"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "마릴라가 교회에 갈 때마다 늘 챙겨 달던 자수정 브로치는 원래 누구에게서 물려받은 것인가요?",
+      "options": [
+        "다이애나의 어머니",
+        "선원이었던 외삼촌이 마릴라의 어머니에게 준 것",
+        "주일학교 벨 교장 선생님 부인",
+        "린드 아주머니의 결혼 선물"
+      ],
+      "answer": 1,
+      "explanation": "선원이었던 외삼촌이 마릴라의 어머니에게 선물한 브로치를, 어머니가 마릴라에게 물려주셨어요."
+    },
+    {
+      "question": "앤이 말한 'looking forward to things is half the fun of them'에서 'looking forward to'의 뜻으로 알맞은 것은?",
+      "options": [
+        "~를 포기하다",
+        "~를 뒤돌아보다",
+        "~를 손꼽아 기다리다",
+        "~를 깜빡 잊다"
+      ],
+      "answer": 2,
+      "explanation": "'look forward to'는 '~를 기대하며 손꼽아 기다리다'라는 뜻의 필수 숙어예요. 뒤에는 명사나 동명사(-ing)가 옵니다."
+    },
+    {
+      "question": "다음 중 글에 쓰인 단어 'couldn't help worrying'의 의미로 가장 알맞은 것은?",
+      "options": [
+        "도와줄 수 없었다",
+        "걱정하지 않을 수 없었다",
+        "걱정을 멈출 수 있었다",
+        "아무 생각도 안 났다"
+      ],
+      "answer": 1,
+      "explanation": "'cannot help + 동사원형-ing'는 '~하지 않을 수 없다(어쩔 수 없이 ~하다)'라는 뜻의 수능 빈출 구문이에요!"
+    }
+  ]
+}

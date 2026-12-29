@@ -1,0 +1,1427 @@
+{
+  "chapter": 30,
+  "title_en": "The Queen’s Class Is Organized",
+  "title_ko": "퀸스 진학반이 꾸려지다",
+  "summary_ko": "11월의 어느 저녁, 스테이시 선생님이 다녀가셨다는 마릴라의 말에 앤은 혹시 수업 시간에 몰래 소설책을 읽다가 들킨 일 때문일까 봐 잔뜩 긴장하며 자기만의 고백을 쏟아냅니다.",
+  "paragraphs": [
+    {
+      "en": "Marilla set her knitting on her lap and leaned back in her chair. Her eyes felt tired. Lately, they had been getting tired very often, so she vaguely thought about getting new glasses on her next trip to town.",
+      "ko": "마릴라는 뜨개질감을 무릎 위에 내려놓고 의자에 몸을 뒤로 기댔습니다. 눈이 침침했습니다. 요즘 들어 눈이 자주 피곤해져서, 다음에 시내에 나가면 안경을 새로 맞춰야겠다고 막연히 생각했습니다.",
+      "vocab": [
+        {
+          "lemma": "lean back",
+          "level": "중학필수",
+          "meaning": "몸을 뒤로 기대다",
+          "pos": "숙어",
+          "tip": "lean은 '기대다, 기울이다'라는 뜻이에요. lean forward(앞으로 기울이다)와 짝으로 외워 두세요.",
+          "word": "leaned back"
+        },
+        {
+          "lemma": "lately",
+          "level": "중학필수",
+          "meaning": "최근에, 요즘",
+          "pos": "부사",
+          "tip": "late(늦은)에 -ly가 붙으면 '늦게'가 아니라 '최근에'라는 뜻이 되니 주의하세요!",
+          "word": "Lately"
+        },
+        {
+          "lemma": "vaguely",
+          "level": "수능빈출",
+          "meaning": "막연히, 희미하게",
+          "pos": "부사",
+          "tip": "형용사 vague(모호한, 막연한)에서 나온 부사예요. 독해에서 자주 등장하는 수능 단골 어휘입니다.",
+          "word": "vaguely"
+        }
+      ]
+    },
+    {
+      "en": "It was almost dark outside. The late November twilight had settled around Green Gables, and the only light in the kitchen came from the dancing red flames in the stove.",
+      "ko": "밖은 거의 어두워졌습니다. 11월의 짙은 땅거미가 초록 지붕 집에 내려앉았고, 부엌을 비추는 빛이라고는 난로 속에서 춤추듯 일렁이는 붉은 불꽃뿐이었습니다.",
+      "vocab": [
+        {
+          "lemma": "twilight",
+          "level": "고1핵심",
+          "meaning": "황혼, 땅거미 질 무렵",
+          "pos": "명사",
+          "tip": "해가 지고 난 뒤 어스름한 저녁 빛을 뜻해요. 새벽녘 여명을 뜻하기도 합니다.",
+          "word": "twilight"
+        },
+        {
+          "lemma": "settle",
+          "level": "수능빈출",
+          "meaning": "내려앉다, 자리 잡다",
+          "pos": "동사",
+          "tip": "'정착하다, 해결하다' 뜻도 중요하지만 여기처럼 안개·어둠이 '조용히 내려앉다'로도 자주 쓰여요.",
+          "word": "settled"
+        },
+        {
+          "lemma": "flame",
+          "level": "중학필수",
+          "meaning": "불꽃, 불길",
+          "pos": "명사",
+          "tip": "fire가 '불' 전체라면 flame은 '활활 타오르는 불꽃 하나하나'를 가리켜요.",
+          "word": "flames"
+        }
+      ]
+    },
+    {
+      "en": "Anne sat cross-legged on the rug in front of the stove. She was staring into the warm, cheerful glow, where the sunshine of a hundred summers seemed to pour out of the burning maple wood. She had been reading, but her book had slipped to the floor. Now she was daydreaming with a soft smile on her lips. Shining castles were taking shape out of the mists and rainbows of her lively imagination. Wonderful, thrilling adventures were happening to her in a land above the clouds—adventures that always ended in victory and never got her into trouble like real life did.",
+      "ko": "앤은 난로 앞 양탄자 위에 양반다리로 앉아 있었습니다. 타오르는 단풍나무 장작에서 백 번의 여름 햇살이 배어 나오는 듯한 따뜻하고 환한 불빛을 넋 놓고 바라보고 있었죠. 아까까지 책을 읽고 있었지만 책은 이미 바닥으로 미끄러져 떨어졌고, 이제 앤은 입가에 잔잔한 미소를 띤 채 공상에 빠져 있었습니다. 생생한 상상력이 피워 올린 안개와 무지개 속에서 반짝이는 성들이 모양을 갖춰 갔습니다. 구름 너머 세상에서는 멋지고 짜릿한 모험들이 펼쳐졌어요. 현실처럼 사고를 치는 법 없이 언제나 멋진 승리로 끝나는 모험들이었습니다.",
+      "vocab": [
+        {
+          "lemma": "glow",
+          "level": "고1핵심",
+          "meaning": "은은한 불빛, 광채",
+          "pos": "명사",
+          "tip": "눈부신 빛보다는 난로나 노을처럼 따뜻하고 은은하게 빛나는 느낌을 줘요.",
+          "word": "glow"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)의 명사형이에요. image(이미지)와 한 가족입니다.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "thrilling",
+          "level": "고1핵심",
+          "meaning": "짜릿한, 아주 신나는",
+          "pos": "형용사",
+          "tip": "사물이 사람에게 스릴을 '주는' 느낌일 때 -ing를 써요. 사람이 느낄 땐 thrilled!",
+          "word": "thrilling"
+        },
+        {
+          "lemma": "victory",
+          "level": "중학필수",
+          "meaning": "승리, 성공",
+          "pos": "명사",
+          "tip": "반대말 defeat(패배)와 함께 외워 두면 좋아요.",
+          "word": "victory"
+        }
+      ]
+    },
+    {
+      "en": "Marilla looked at her with a gentle affection she would never have shown in brighter light. Only this soft mix of firelight and shadow allowed her true feelings to appear. Marilla had never learned how to express love easily with warm words or open looks. Still, she had grown to love this slim, gray-eyed girl deeply—perhaps even more strongly because she kept it hidden. In fact, her love made her worry about spoiling Anne too much. She felt uneasy, almost as if caring so deeply for another person might be wrong. Maybe she tried to make up for it without realizing it, by being stricter and more critical than she would have been with anyone else. Of course, Anne had no idea how much Marilla loved her. Sometimes Anne felt a little sad, thinking that Marilla was hard to please and lacked warmth and understanding. Whenever that thought came up, though, Anne quickly scolded herself and remembered everything she owed to Marilla.",
+      "ko": "마릴라는 불빛과 그림자가 부드럽게 섞인 어둠 속에서만 살짝 드러낼 수 있는 다정한 눈빛으로 앤을 바라보았습니다. 밝은 대낮이었다면 절대 내비치지 않았을 애정이었죠. 따뜻한 말이나 다정한 표정으로 사랑을 쉽게 표현하는 법은 마릴라가 끝내 배우지 못한 것이었습니다. 그래도 마릴라는 이 가냘프고 회색 눈을 가진 소녀를 깊이 사랑하게 되었고, 겉으로 드러내지 않는 만큼 그 마음은 더욱 깊고 단단했습니다. 사실 그 사랑 때문에 오히려 앤을 너무 오냐오냐 키우게 될까 봐 걱정이 되곤 했습니다. 누군가에게 이토록 온 마음을 쏟는 게 어쩐지 잘못된 일인 양 마음이 편치 않았죠. 그래서 마릴라는 자기도 모르게 그 마음을 덜어내려는 듯, 남들보다 앤에게 더 엄격하게 굴고 깐깐하게 지적하곤 했습니다. 물론 앤은 마릴라가 자신을 얼마나 사랑하는지 전혀 몰랐습니다. 가끔은 마릴라가 너무 까다롭고 다정함이나 이해심이 부족하다고 서운해할 때도 있었어요. 하지만 그런 생각이 들 때마다 앤은 마릴라에게 받은 은혜를 떠올리며 얼른 스스로를 꾸짖곤 했습니다.",
+      "vocab": [
+        {
+          "lemma": "affection",
+          "level": "수능빈출",
+          "meaning": "애정, 깊은 정",
+          "pos": "명사",
+          "tip": "show affection for ~(에게 애정을 보이다)처럼 쓰이는 중요한 감정 어휘예요.",
+          "word": "affection"
+        },
+        {
+          "lemma": "express",
+          "level": "중학필수",
+          "meaning": "표현하다",
+          "pos": "동사",
+          "tip": "ex(밖으로)+press(누르다) → 마음속 생각을 밖으로 눌러 내보낸다는 뜻이에요.",
+          "word": "express"
+        },
+        {
+          "lemma": "critical",
+          "level": "수능빈출",
+          "meaning": "비판적인, 깐깐하게 지적하는",
+          "pos": "형용사",
+          "tip": "'매우 중요한(결정적인)'과 '비판적인' 두 가지 뜻 모두 수능에 정말 자주 나와요.",
+          "word": "critical"
+        },
+        {
+          "lemma": "owe",
+          "level": "고1핵심",
+          "meaning": "빚지다, 신세를 지다",
+          "pos": "동사",
+          "tip": "owe A to B는 'A를 B에게 빚지고 있다(B 덕분이다)'라는 중요 구문이에요.",
+          "word": "owed"
+        }
+      ]
+    },
+    {
+      "en": "“Anne,” Marilla said suddenly, “Miss Stacy stopped by this afternoon while you were out with Diana.”",
+      "ko": "“앤,” 마릴라가 갑자기 말문을 열었습니다. “오늘 오후에 네가 다이애나랑 밖에 나가 있을 때 스테이시 선생님이 다녀가셨단다.”",
+      "vocab": [
+        {
+          "lemma": "suddenly",
+          "level": "중학필수",
+          "meaning": "갑자기",
+          "pos": "부사",
+          "tip": "all of a sudden과 바꿔 쓸 수 있어요.",
+          "word": "suddenly"
+        },
+        {
+          "lemma": "stop by",
+          "level": "고1핵심",
+          "meaning": "잠깐 들르다",
+          "pos": "숙어",
+          "tip": "drop by와 같은 뜻으로, 지나가는 길에 잠시 방문할 때 자주 쓰는 표현이에요.",
+          "word": "stopped by"
+        }
+      ]
+    },
+    {
+      "en": "Anne snapped back from her daydream world with a jump and a sigh.",
+      "ko": "앤은 깜짝 놀라 한숨을 내쉬며 자기만의 상상 세계에서 현실로 돌아왔습니다.",
+      "vocab": [
+        {
+          "lemma": "snap back",
+          "level": "고1핵심",
+          "meaning": "번쩍 정신을 차리다, 재빨리 되돌아오다",
+          "pos": "숙어",
+          "tip": "snap은 '딱 소리를 내다'라는 뜻인데, 여기서는 꿈에서 현실로 튕겨 돌아온 느낌을 줘요.",
+          "word": "snapped back"
+        },
+        {
+          "lemma": "sigh",
+          "level": "중학필수",
+          "meaning": "한숨",
+          "pos": "명사",
+          "tip": "gh가 묵음이라 [사이]라고 읽어요. 동사로 '한숨을 쉬다'로도 쓰입니다.",
+          "word": "sigh"
+        }
+      ]
+    },
+    {
+      "en": "“Really? Oh, I’m so sorry I wasn’t home! Why didn’t you call me, Marilla? Diana and I were only over in the Haunted Wood. It’s so lovely in the woods right now. All the little plants—the ferns, the silky leaves, and the wild berries—have gone to sleep, just as if someone tucked them in until spring under a blanket of leaves. I think a tiny gray fairy with a rainbow scarf tiptoed through on the last moonlit night and did it. Diana wouldn’t say much about that idea, though. She has never forgotten the scolding her mother gave her for imagining ghosts in the Haunted Wood. It really hurt Diana’s imagination—it ruined it, actually. Mrs. Lynde says Myrtle Bell has a ruined life, too. I asked Ruby Gillis why Myrtle’s life was ruined, and Ruby guessed it was because her boyfriend broke his promise to her. Ruby thinks about nothing except boys, and the older she gets, the worse it gets. Boys are fine in their own place, but you shouldn’t drag them into every conversation, should you? Diana and I are seriously thinking about promising each other never to get married. Instead, we’ll stay cheerful single ladies and live together forever! Diana hasn’t quite made up her mind yet, though, because she thinks it might be more heroic to marry a wild, handsome, reckless young man and reform him. Diana and I talk a lot about serious topics now, you know. We feel so much older than before, so it doesn’t seem right to talk about childish things anymore. It feels so serious to be almost fourteen, Marilla. Last Wednesday, Miss Stacy took all of us teenage girls down to the brook and talked to us about it. She said we must be extremely careful about the habits we build and the goals we choose in our teens. By the time we turn twenty, our character will be shaped and the foundation for our whole future life will be set. And she said if that foundation is weak, we can never build anything truly worthwhile on top of it. Diana and I talked it all over on the way home from school. We felt deeply serious, Marilla. So we decided to be very careful, build good habits, learn everything we can, and be as sensible as possible. That way, by the time we’re twenty, our characters will be properly built. Honestly, it’s scary to think about turning twenty, Marilla—it sounds terribly old and grown up! Anyway, why did Miss Stacy come here this afternoon?”",
+      "ko": "“정말요? 아, 제가 집에 없었다니 너무 아쉬워요! 마릴라, 왜 저를 안 부르셨어요? 다이애나랑 저는 그저 유령의 숲에 있었을 뿐인데요. 지금 숲속이 얼마나 예쁜지 몰라요. 양치식물이랑 보드라운 나뭇잎, 산딸기 같은 작은 숲속 식구들이 봄이 올 때까지 나뭇잎 이불을 덮고 잠든 것 같았어요. 제 생각엔 지난 달빛 환한 밤에 무지개 스카프를 두른 작은 회색 요정이 살금살금 걸어와 이불을 덮어 준 게 틀림없어요. 그런데 다이애나는 그 얘기에 별 반응을 안 보이더라고요. 유령의 숲에 귀신이 산다고 상상했다가 어머니한테 혼난 일을 아직도 못 잊었거든요. 그게 다이애나 상상력을 정말 망쳐 놓았어요. 린드 아주머니는 머틀 벨도 인생이 망가진 사람이라고 하셨어요. 제가 루비 길리스한테 머틀 언니 인생이 왜 망가졌냐고 물었더니, 사귀던 남자가 약속을 저버려서 그런 것 같대요. 루비는 온통 남자 생각뿐이라 나이를 먹을수록 더 심해진다니까요. 남자들도 제자리에 있을 땐 괜찮지만, 모든 대화에 끼워 넣을 필요는 없잖아요, 그렇죠? 다이애나랑 저는 평생 결혼하지 말고 사이좋은 독신 숙녀로 함께 살자고 진지하게 약속할까 생각 중이에요. 하지만 다이애나는 아직 마음을 완전히 못 정했대요. 거칠고 잘생기고 대책 없는 남자와 결혼해서 바른 사람으로 교화시키는 게 더 영웅적인 일일지도 모른다고 생각하거든요. 요즘 저랑 다이애나는 진지한 주제로 이야기를 많이 나눠요. 예전보다 훨씬 어른이 된 기분이라서 유치한 얘기만 하는 건 안 어울리는 것 같거든요. 이제 곧 열네 살이 된다는 건 정말 진지하고 무거운 일이에요, 마릴라. 지난 수요일에 스테이시 선생님이 십 대인 우리 여학생들을 모두 시냇가로 데려가서 이야기를 해 주셨어요. 선생님은 십 대 때 어떤 습관을 들이고 어떤 목표를 고르는지 정말 조심해야 한다고 하셨어요. 스무 살이 될 때쯤이면 성격이 다 자리 잡고 앞으로 살아갈 온 생애의 기초가 놓이기 때문이래요. 그리고 그 기초가 부실하면 그 위에는 진짜 가치 있는 걸 절대 세울 수 없다고 하셨죠. 집으로 돌아오는 길에 다이애나랑 그 얘기를 깊이 나눠 봤어요. 우리는 정말 진지해졌답니다, 마릴라. 그래서 스무 살이 됐을 때 바른 인격을 갖출 수 있도록 아주 조심해서 좋은 습관을 들이고, 할 수 있는 건 다 배우고, 최대한 분별 있게 행동하기로 결심했어요. 솔직히 스무 살이 된다고 생각하면 너무 무섭기도 해요, 마릴라. 엄청나게 나이가 많고 어른이 된 것 같잖아요! 그런데 스테이시 선생님은 오늘 오후에 왜 오셨던 거예요?”",
+      "vocab": [
+        {
+          "lemma": "reform",
+          "level": "수능빈출",
+          "meaning": "교화하다, 개혁하다",
+          "pos": "동사",
+          "tip": "re(다시)+form(만들다) → 잘못된 사람이나 제도를 바르게 고친다는 뜻이에요.",
+          "word": "reform"
+        },
+        {
+          "lemma": "foundation",
+          "level": "수능빈출",
+          "meaning": "기초, 토대",
+          "pos": "명사",
+          "tip": "건물의 주춧돌이나 인생·학문의 밑바탕을 뜻하는 수능 필수 명사입니다.",
+          "word": "foundation"
+        },
+        {
+          "lemma": "worthwhile",
+          "level": "고1핵심",
+          "meaning": "가치 있는, 보람 있는",
+          "pos": "형용사",
+          "tip": "시간이나 노력을 들일 만한 가치가 있다는 뜻이에요. worth와 헷갈리지 말고 한 단어로 익혀 두세요.",
+          "word": "worthwhile"
+        },
+        {
+          "lemma": "sensible",
+          "level": "수능빈출",
+          "meaning": "분별 있는, 현명한",
+          "pos": "형용사",
+          "tip": "sensitive(예민한, 민감한)와 철자가 비슷해서 수능 어휘 문제에 단골로 헷갈리게 나와요!",
+          "word": "sensible"
+        }
+      ]
+    },
+    {
+      "en": "“That’s what I want to tell you, Anne, if you’ll ever give me a chance to get a word in. She was talking about you.”",
+      "ko": "“네가 나한테 말할 틈이나 주면 지금 말하려고 했잖니, 앤. 네 이야기를 하러 오셨단다.”",
+      "vocab": [
+        {
+          "lemma": "chance",
+          "level": "중학필수",
+          "meaning": "기회",
+          "pos": "명사",
+          "tip": "give ~ a chance to V는 '~에게 V할 기회를 주다'라는 자주 쓰이는 패턴이에요.",
+          "word": "chance"
+        },
+        {
+          "lemma": "get a word in",
+          "level": "고1핵심",
+          "meaning": "한마디 끼어들다, 말할 틈을 얻다",
+          "pos": "숙어",
+          "tip": "상대방이 너무 말을 많이 해서 끼어들기 힘들 때 자주 쓰는 구어체 숙어예요.",
+          "word": "get a word in"
+        }
+      ]
+    },
+    {
+      "en": "“About me?” Anne looked quite scared. Then she blushed and cried out:",
+      "ko": "“저에 대해서요?” 앤은 꽤 겁먹은 표정을 지었습니다. 그러다 금세 얼굴이 빨개지며 소리쳤습니다.",
+      "vocab": [
+        {
+          "lemma": "scared",
+          "level": "중학필수",
+          "meaning": "겁먹은, 무서워하는",
+          "pos": "형용사",
+          "tip": "be scared of ~(을 무서워하다) 형태로 자주 쓰여요.",
+          "word": "scared"
+        },
+        {
+          "lemma": "blush",
+          "level": "고1핵심",
+          "meaning": "얼굴이 빨개지다, 수줍어하다",
+          "pos": "동사",
+          "tip": "부끄럽거나 당황해서 볼이 붉어지는 걸 뜻해요. 화장품 '블러셔(blusher)'도 여기서 나왔어요!",
+          "word": "blushed"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, I know what she was saying! I meant to tell you, Marilla, honestly I did, but I forgot. Yesterday afternoon, Miss Stacy caught me reading Ben Hur in class when I should have been studying Canadian history. Jane Andrews lent it to me. I was reading it during lunch break, and I had just reached the chariot race when the bell rang. I was dying to know how it ended—though I was sure Ben Hur had to win, because anything else wouldn’t be fair. So I opened my history book on top of my desk and hid Ben Hur between the desk and my knee. I looked just like I was studying history, while I was actually enjoying Ben Hur. I was so absorbed in it that I didn’t notice Miss Stacy walking down the aisle. Suddenly I looked up, and there she was, staring down at me with disappointed eyes. You can’t imagine how deeply embarrassed I felt, Marilla, especially when I heard Josie Pye giggling. Miss Stacy took Ben Hur away, though she didn’t say a word right then. She kept me inside during break and talked to me. She said I had done something very wrong in two ways. First, I was wasting time that belonged to my studies. Second, I was tricking my teacher by pretending to read history instead of a storybook. Until that moment, Marilla, I had never realized that what I was doing was dishonest. I was shocked. I cried hard and begged Miss Stacy to forgive me, promising I would never do it again. I even offered to punish myself by not looking at Ben Hur for a whole week—not even to see who won the chariot race! But Miss Stacy said she wouldn’t ask for that, and she forgave me kindly. So I think it wasn’t very nice of her to come all the way here and tell you about it after all.”",
+      "ko": "“아, 선생님이 무슨 말씀을 하셨는지 알아요! 마릴라, 솔직히 말씀드리려고 했는데 깜빡 잊어버렸어요. 어제 오후 수업 시간에 제가 캐나다 역사를 공부해야 할 때 몰래 <벤허>를 읽다가 스테이시 선생님께 들켰거든요. 제인 앤드루스가 빌려준 책이에요. 점심시간에 읽다가 마차 경주 장면이 딱 나왔는데 수업 종이 울린 거예요. 결말이 너무 궁금해서 미칠 것 같았어요. 물론 이야기 전개상 당연히 벤허가 이겨야 공평하겠지만요. 그래서 책상 위에는 역사책을 펼쳐 두고, 책상과 무릎 사이에 <벤허>를 숨겼어요. 겉으로는 열심히 역사를 공부하는 척하면서 속으로는 <벤허>를 재미있게 읽고 있었죠. 너무 푹 빠진 나머지 선생님이 복도로 걸어오시는 줄도 몰랐어요. 문득 고개를 들었더니 선생님이 실망한 눈빛으로 저를 내려다보고 계시지 뭐예요. 제가 얼마나 창피하고 민망했는지 말로 다 못 해요, 마릴라. 특히 조시 파이가 키득거리는 소리를 들었을 때는요. 선생님은 그 자리에서는 아무 말씀도 안 하시고 <벤허>만 압수하셨어요. 대신 쉬는 시간에 저를 남기셔서 이야기를 하셨죠. 제가 두 가지 큰 잘못을 했다고 하셨어요. 첫째는 공부에 써야 할 시간을 낭비한 것, 둘째는 소설책을 읽으면서 역사책을 읽는 척 선생님을 속인 것이래요. 마릴라, 저는 그 순간까지 제가 하는 행동이 정직하지 못한 거라는 걸 전혀 깨닫지 못했어요. 정말 충격을 받았죠. 그래서 엉엉 울면서 선생님께 용서해 달라고, 다시는 그런 짓을 안 하겠다고 빌었어요. 벌을 받는 셈 치고 일주일 동안은 마차 경주에서 누가 이기는지조차 안 보고 <벤허>를 쳐다보지도 않겠다고 말씀드렸죠. 하지만 스테이시 선생님은 그럴 필요 없다며 다정하게 용서해 주셨어요. 그런데 이제 와서 마릴라한테까지 찾아와 일러바치시다니, 너무하신 것 같아요.”",
+      "vocab": [
+        {
+          "lemma": "absorbed",
+          "level": "수능빈출",
+          "meaning": "푹 빠진, 열중한",
+          "pos": "형용사",
+          "tip": "be absorbed in ~(~에 몰두하다)는 독해에 정말 자주 나오는 필수 수거예요!",
+          "word": "absorbed"
+        },
+        {
+          "lemma": "disappointed",
+          "level": "고1핵심",
+          "meaning": "실망한",
+          "pos": "형용사",
+          "tip": "사람이 실망감을 '느끼는' 상태이므로 과거분사(-ed) 형태를 써요.",
+          "word": "disappointed"
+        },
+        {
+          "lemma": "embarrassed",
+          "level": "고1핵심",
+          "meaning": "당황한, 창피한",
+          "pos": "형용사",
+          "tip": "r이 두 개, s가 두 개(embarrassed) 들어가는 철자를 꼭 확인해 두세요!",
+          "word": "embarrassed"
+        },
+        {
+          "lemma": "dishonest",
+          "level": "고1핵심",
+          "meaning": "정직하지 못한, 속이는",
+          "pos": "형용사",
+          "tip": "honest(정직한) 앞에 반대 접두사 dis-가 붙은 단어예요. h가 묵음이라 발음에 주의하세요.",
+          "word": "dishonest"
+        }
+      ]
+    },
+    {
+      "en": "“Miss Stacy never mentioned anything like that to me, Anne. It is only your guilty conscience bothering you. You have no reason to bring storybooks to school anyway. You read far too many novels as it is. When I was a girl, I wasn’t even allowed to look at a novel.”",
+      "ko": "“스테이시 선생님은 나한테 그런 얘기 한마디도 안 하셨다, 앤. 네 양심이 찔려서 혼자 지레 겁먹은 거지. 애초에 학교에 이야기책을 가져갈 일이 뭐가 있니. 넌 안 그래도 소설을 너무 많이 읽어. 내가 어릴 때는 소설책은 쳐다보지도 못하게 했단다.”",
+      "vocab": [
+        {
+          "lemma": "mention",
+          "level": "고1핵심",
+          "meaning": "언급하다, 말하다",
+          "pos": "동사",
+          "tip": "'~에 대해 언급하다'라고 할 때 about을 붙이지 않고 바로 목적어(mention something)를 써요!",
+          "word": "mentioned"
+        },
+        {
+          "lemma": "guilty",
+          "level": "고1핵심",
+          "meaning": "죄책감을 느끼는, 유죄의",
+          "pos": "형용사",
+          "tip": "반대말 innocent(결백한, 순수한)과 세트로 자주 출제돼요.",
+          "word": "guilty"
+        },
+        {
+          "lemma": "conscience",
+          "level": "수능빈출",
+          "meaning": "양심",
+          "pos": "명사",
+          "tip": "con(함께)+science(알다) → 내 마음속에서 함께 옳고 그름을 아는 것, 즉 '양심'이에요. conscious(의식하는)와 구별하세요!",
+          "word": "conscience"
+        },
+        {
+          "lemma": "allow",
+          "level": "중학필수",
+          "meaning": "허락하다",
+          "pos": "동사",
+          "tip": "be allowed to V는 '~하는 것이 허락되다'라는 뜻의 대표 수동태 표현이에요.",
+          "word": "allowed"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, how can you call Ben Hur a novel when it’s really such a religious book?” Anne protested. “Of course, it’s a bit too exciting for Sunday reading, so I only read it on weekdays. Besides, I never read any book now unless Miss Stacy or Mrs. Allan agrees it’s proper for a girl who is thirteen and three-quarters. Miss Stacy made me promise that. One day, she found me reading a book called The Lurid Mystery of the Haunted Hall. Ruby Gillis had lent it to me, and oh, Marilla, it was so thrilling and creepy! It made my blood run cold. Still, Miss Stacy said it was a very silly, unhealthy book, and she asked me to stop reading it or anything like it. I didn’t mind promising not to read similar books, but it was heartbreaking to return that book without knowing the ending. Even so, my love for Miss Stacy passed the test, and I gave it back. It’s truly amazing, Marilla, what you can do when you really want to make someone happy.”",
+      "ko": "“어머, <벤허>는 정말 신앙심이 깊은 책인데 어떻게 그냥 소설이라고 하실 수 있어요?” 앤이 억울하다는 듯 따졌습니다. “물론 일요일에 읽기에는 조금 너무 흥미진진해서 평일에만 읽긴 하지만요. 게다가 요즘 저는 스테이시 선생님이나 앨런 사모님이 열세 살 하고도 9개월 된 여자아이가 읽기에 적절하다고 허락해 주신 책만 읽어요. 스테이시 선생님과 그렇게 약속했거든요. 어느 날 제가 <유령 저택의 섬뜩한 미스터리>라는 책을 읽는 걸 선생님이 보셨어요. 루비 길리스가 빌려준 책인데, 마릴라, 정말 눈을 뗄 수 없을 만큼 짜릿하고 오싹했거든요. 온몸의 피가 차갑게 식는 것 같았다니까요. 그런데 선생님이 그건 아주 유치하고 건전하지 못한 책이라며, 그 책도 비슷한 책도 더 이상 읽지 말아 달라고 부탁하셨어요. 앞으로 비슷한 책을 안 읽겠다고 약속하는 건 괜찮았는데, 결말도 모른 채 그 책을 돌려주는 건 정말 가슴이 찢어지는 줄 알았어요. 하지만 스테이시 선생님을 향한 제 마음이 그 시험을 이겨냈고, 결국 돌려주었죠. 마릴라, 누군가를 정말 기쁘게 해 주고 싶을 때 사람이 해낼 수 있는 일은 참 놀랍지 않아요?”",
+      "vocab": [
+        {
+          "lemma": "protest",
+          "level": "고1핵심",
+          "meaning": "항의하다, 반박하다",
+          "pos": "동사",
+          "tip": "명사로 쓰면 '시위, 항의'라는 뜻도 되며 강세 위치가 달라져요.",
+          "word": "protested"
+        },
+        {
+          "lemma": "proper",
+          "level": "고1핵심",
+          "meaning": "적절한, 알맞은",
+          "pos": "형용사",
+          "tip": "상황이나 예의에 '딱 맞는'이라는 뜻으로 appropriate와 비슷한 의미예요.",
+          "word": "proper"
+        },
+        {
+          "lemma": "creepy",
+          "level": "고1핵심",
+          "meaning": "오싹한, 소름 끼치는",
+          "pos": "형용사",
+          "tip": "creep(살금살금 기다)에서 나온 단어로, 등골이 서늘할 때 딱 맞는 표현이에요.",
+          "word": "creepy"
+        },
+        {
+          "lemma": "heartbreaking",
+          "level": "고1핵심",
+          "meaning": "가슴 아픈, 안타까운",
+          "pos": "형용사",
+          "tip": "heart(마음)가 break(부서지는) 듯이 슬프다는 직관적인 합성어예요.",
+          "word": "heartbreaking"
+        }
+      ]
+    },
+    {
+      "en": "“Well, I guess I’ll light the lamp and get to work,” said Marilla. “It is obvious that you don’t want to hear what Miss Stacy had to say. You are more interested in the sound of your own voice than in anything else.”",
+      "ko": "\"글쎄, 난 이제 램프에 불 켜고 일이나 해야겠다.\" 마릴라가 말했다. \"넌 스테이시 선생님이 무슨 말씀을 하셨는지 별로 듣고 싶지 않은 게 분명해. 넌 다른 것보다 네 목소리 듣는 데만 관심이 더 많으니까.\"",
+      "vocab": [
+        {
+          "lemma": "obvious",
+          "level": "고1핵심",
+          "meaning": "분명한, 명백한",
+          "pos": "형용사",
+          "tip": "It is obvious that ~ (…라는 것은 분명하다) 구문으로 독해에 자주 나와요.",
+          "word": "obvious"
+        },
+        {
+          "lemma": "be interested in",
+          "level": "중학필수",
+          "meaning": "~에 관심이 있는",
+          "pos": "숙어",
+          "tip": "more ~ than ... 비교급과 함께 '~보다 …에 더 관심이 있다'로 쓰였어요.",
+          "word": "interested in"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, really, Marilla, I do want to hear it!” cried Anne apologetically. “I won’t say another word—not even one. I know I talk too much, and I am truly trying to overcome this habit. Even though I still say far too much, I hold back so many things I want to say. If you only knew how hard I try, you would give me some credit. Please tell me, Marilla.”",
+      "ko": "\"아, 아니에요, 마릴라! 저 정말로 듣고 싶어요!\" 앤이 미안한 듯 외쳤다. \"이제 한마디도 안 할게요, 딱 한 글자도요. 제가 말을 너무 많이 한다는 건 저도 알아요. 그래서 이 버릇을 고치려고 진짜 노력하고 있거든요. 여전히 말을 너무 많이 하긴 하지만, 하고 싶은 말을 얼마나 꾹 참고 있는지 아시면 저를 조금은 칭찬해 주실 텐데요. 제발 말씀해 주세요, 마릴라.\"",
+      "vocab": [
+        {
+          "lemma": "apologetically",
+          "level": "고1핵심",
+          "meaning": "미안한 듯이, 사과하듯이",
+          "pos": "부사",
+          "tip": "apology(사과) → apologize(사과하다) → apologetic(미안해하는) 패밀리로 함께 외우세요.",
+          "word": "apologetically"
+        },
+        {
+          "lemma": "overcome",
+          "level": "수능빈출",
+          "meaning": "극복하다, 이겨 내다",
+          "pos": "동사",
+          "tip": "overcome a habit(버릇을 고치다), overcome difficulties(어려움을 극복하다)처럼 자주 쓰여요.",
+          "word": "overcome"
+        },
+        {
+          "lemma": "credit",
+          "level": "수능빈출",
+          "meaning": "칭찬, 인정, 공로",
+          "pos": "명사",
+          "tip": "give someone credit은 '누군가의 노력을 인정하고 칭찬하다'라는 뜻의 빈출 표현이에요.",
+          "word": "credit"
+        }
+      ]
+    },
+    {
+      "en": "“Well, Miss Stacy wants to organize a special class for her advanced students who plan to take the Queen’s Academy entrance exam. She intends to give them extra lessons for an hour after school. She came to ask Matthew and me if we would let you join. What do you think about it yourself, Anne? Would you like to go to Queen’s and study to become a teacher?”",
+      "ko": "\"음, 스테이시 선생님이 퀸즈 학원 입학시험을 준비하려는 우수 학생들을 모아서 특별반을 만들려고 하신대. 방과 후에 한 시간씩 보충 수업을 해 주실 계획이란다. 그래서 너를 그 반에 넣어도 좋을지 매슈와 나에게 물어보러 오셨어. 네 생각은 어때, 앤? 퀸즈에 가서 교사 자격 시험을 준비해 보고 싶니?\"",
+      "vocab": [
+        {
+          "lemma": "organize",
+          "level": "고1핵심",
+          "meaning": "조직하다, 구성하다",
+          "pos": "동사",
+          "tip": "계획이나 모임을 '체계적으로 꾸리다'라는 뜻으로, 명사형은 organization이에요.",
+          "word": "organize"
+        },
+        {
+          "lemma": "advanced",
+          "level": "고1핵심",
+          "meaning": "상급의, 수준이 높은",
+          "pos": "형용사",
+          "tip": "advance(나아가다, 발전하다)에서 온 형용사로, 여기서는 '심화 과정의, 우수한'이란 뜻이에요.",
+          "word": "advanced"
+        },
+        {
+          "lemma": "intend",
+          "level": "수능빈출",
+          "meaning": "~할 작정이다, 의도하다",
+          "pos": "동사",
+          "tip": "intend to + 동사원형은 '~할 계획이다/의도이다'라는 뜻으로 수능에 아주 자주 나와요.",
+          "word": "intends"
+        },
+        {
+          "lemma": "entrance exam",
+          "level": "중학필수",
+          "meaning": "입학시험",
+          "pos": "명사",
+          "tip": "enter(들어가다)의 명사형 entrance(입학/입구)와 exam(시험)이 합쳐진 표현이에요.",
+          "word": "entrance exam"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Marilla!” Anne sat up straight on her knees and clasped her hands together. “It has been the dream of my life—at least for the past six months, ever since Ruby and Jane started talking about the Entrance. I didn’t say anything about it because I assumed it would be completely hopeless. I would love to become a teacher! Still, won’t it be terribly expensive? Mr. Andrews said it cost him one hundred and fifty dollars to send Prissy there, and Prissy wasn’t even bad at geometry.”",
+      "ko": "\"오, 마릴라!\" 앤은 무릎을 꿇은 채 허리를 꼿꼿이 세우고 두 손을 꼭 모았다. \"그건 제 인생의 꿈이에요! 아니, 적어도 루비랑 제인이 입학시험 이야기를 꺼낸 지난 6개월 동안은요. 하지만 아예 가망이 없을 거라고 생각해서 아무 말도 안 했어요. 저도 정말 선생님이 되고 싶어요! 그런데 비용이 엄청나게 비싸지 않을까요? 앤드루스 아저씨가 프리시를 보내는 데 150달러나 들었다고 하셨거든요. 게다가 프리시는 기하학도 못 하지 않았잖아요.\"",
+      "vocab": [
+        {
+          "lemma": "assume",
+          "level": "수능빈출",
+          "meaning": "(사실일 거라고) 짐작하다, 추정하다",
+          "pos": "동사",
+          "tip": "명확한 근거 없이 당연하게 여기다, 추측하다라는 뜻의 독해 핵심 동사예요.",
+          "word": "assumed"
+        },
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "형용사 complete(완전한)에 -ly가 붙어 동사나 형용사를 강하게 꾸며 줘요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "terribly",
+          "level": "중학필수",
+          "meaning": "몹시, 엄청나게",
+          "pos": "부사",
+          "tip": "'무섭게'뿐만 아니라 강조 부사로 '대단히, 엄청나게'라는 뜻으로도 많이 쓰여요.",
+          "word": "terribly"
+        }
+      ]
+    },
+    {
+      "en": "“You don’t need to worry about that,” said Marilla. “When Matthew and I decided to raise you, we promised to do our very best and give you a good education. I believe every girl should be prepared to support herself, whether she ever has to or not. You will always have a home at Green Gables as long as Matthew and I are here. However, nobody knows what might happen in this uncertain world, so it is wise to be ready. You may join the Queen’s class if you want, Anne.”",
+      "ko": "\"그 부분은 걱정할 필요 없다.\" 마릴라가 말했다. \"매슈와 내가 너를 데려다 키우기로 결심했을 때, 너한테 해 줄 수 있는 최선을 다하고 좋은 교육을 시켜 주겠다고 다짐했어. 나는 여자애라도 나중에 실제로 돈을 벌어야 할 일이 생기든 안 생기든, 자기 힘으로 살아갈 준비가 되어 있어야 한다고 믿어. 매슈와 내가 살아 있는 한 초록 지붕 집은 언제나 네 집이겠지만, 이 알 수 없는 세상에서 무슨 일이 생길지 아무도 모르니 대비해 두는 게 좋지. 그러니 네가 원한다면 퀸즈반에 들어가도 된단다, 앤.\"",
+      "vocab": [
+        {
+          "lemma": "education",
+          "level": "중학필수",
+          "meaning": "교육",
+          "pos": "명사",
+          "tip": "동사 educate(교육하다)의 명사형으로, good education은 '좋은 교육'을 뜻해요.",
+          "word": "education"
+        },
+        {
+          "lemma": "support",
+          "level": "고1핵심",
+          "meaning": "부양하다, 생계를 책임지다",
+          "pos": "동사",
+          "tip": "'지지하다, 돕다' 외에도 support oneself라고 쓰면 '스스로 생계를 꾸리다'라는 뜻이 돼요.",
+          "word": "support"
+        },
+        {
+          "lemma": "uncertain",
+          "level": "고1핵심",
+          "meaning": "불확실한, 알 수 없는",
+          "pos": "형용사",
+          "tip": "certain(확실한) 앞에 반대 접두사 un-이 붙어 '예측할 수 없는'이라는 뜻이 돼요.",
+          "word": "uncertain"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Marilla, thank you!” Anne threw her arms around Marilla’s waist and looked up seriously into her face. “I am deeply grateful to you and Matthew. I will study as hard as I can and do my best to make you proud. I should warn you not to expect too much in geometry, though. Still, I think I can keep up in every other subject if I work hard.”",
+      "ko": "\"아, 마릴라, 정말 감사해요!\" 앤은 두 팔로 마릴라의 허리를 꼭 끌어안고 진지한 눈빛으로 마릴라의 얼굴을 올려다보았다. \"마릴라와 매슈 아저씨께 진심으로 감사드려요. 할 수 있는 한 최대한 열심히 공부해서 두 분이 자랑스러워하실 만한 사람이 될게요. 다만 기하학에서는 너무 큰 기대를 하지 마시라고 미리 말씀드려야겠어요. 그래도 다른 과목들은 열심히 노력하면 충분히 따라갈 수 있을 거예요!\"",
+      "vocab": [
+        {
+          "lemma": "grateful",
+          "level": "수능빈출",
+          "meaning": "감사하는, 고마워하는",
+          "pos": "형용사",
+          "tip": "be grateful to + 사람(…에게 감사하다) 형태로 쓰이며, thankful과 비슷한 뜻이에요.",
+          "word": "grateful"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "기대하다, 예상하다",
+          "pos": "동사",
+          "tip": "expect + 목적어 + to부정사 구문으로도 자주 쓰이는 핵심 동사예요.",
+          "word": "expect"
+        },
+        {
+          "lemma": "keep up",
+          "level": "고1핵심",
+          "meaning": "뒤처지지 않고 따라가다",
+          "pos": "숙어",
+          "tip": "수업이나 남의 속도에 맞춰 '계속 따라가다'라는 뜻의 아주 유용한 구동사예요.",
+          "word": "keep up"
+        }
+      ]
+    },
+    {
+      "en": "“I suppose you will do well enough. Miss Stacy says you are bright and hardworking.” Marilla would never have repeated Miss Stacy’s exact praise to Anne, because she did not want to make her overly proud. “There is no need to push yourself to extremes and wear yourself out over your books. There is no rush. You won’t take the Entrance for another year and a half. Still, Miss Stacy says it is good to start early and build a strong foundation.”",
+      "ko": "\"충분히 잘해 낼 거라고 본다. 스테이시 선생님도 네가 똑똑하고 성실하다고 하셨어.\" 마릴라는 스테이시 선생님이 정확히 앤을 어떻게 칭찬했는지는 죽어도 말해 주지 않으려 했다. 그랬다간 앤이 자만에 빠질지도 모르니까. \"책을 붙잡고 몸이 상할 정도로 무리할 필요는 없어. 서두를 일도 아니고. 입학시험을 보려면 아직 1년 반이나 남았잖니. 그래도 선생님이 그러시는데, 일찍 시작해서 기초를 탄탄히 다져 두는 게 좋다고 하더라.\"",
+      "vocab": [
+        {
+          "lemma": "hardworking",
+          "level": "중학필수",
+          "meaning": "성실한, 부지런한",
+          "pos": "형용사",
+          "tip": "열심히 일하고 공부하는 태도를 묘사할 때 자주 쓰이는 단어예요.",
+          "word": "hardworking"
+        },
+        {
+          "lemma": "praise",
+          "level": "고1핵심",
+          "meaning": "칭찬",
+          "pos": "명사",
+          "tip": "동사로 '칭찬하다', 명사로 '칭찬' 둘 다 쓰이는 필수 어휘예요.",
+          "word": "praise"
+        },
+        {
+          "lemma": "foundation",
+          "level": "수능빈출",
+          "meaning": "기초, 토대",
+          "pos": "명사",
+          "tip": "build a strong foundation은 '탄탄한 기초를 다지다'라는 아주 좋은 연어예요.",
+          "word": "foundation"
+        }
+      ]
+    },
+    {
+      "en": "“I will take more interest in my studies than ever now,” said Anne happily, “because I finally have a purpose in life. Mr. Allan says everyone should have a goal in life and pursue it faithfully. He also says we must first make sure it is a worthy goal. Wanting to be a teacher like Miss Stacy is definitely a worthy purpose, wouldn’t you say, Marilla? I think teaching is a very noble profession.”",
+      "ko": "\"이제 전보다 공부에 훨씬 더 흥미가 생길 것 같아요.\" 앤이 행복에 겨운 목소리로 말했다. \"드디어 제 인생에 목표가 생겼으니까요! 앨런 목사님께서 누구나 인생의 목표를 가지고 성실하게 추구해야 한다고 하셨거든요. 대신 먼저 그 목표가 가치 있는 것인지 확인해야 한대요. 스테이시 선생님 같은 교사가 되고 싶은 건 분명히 가치 있는 목표 맞죠, 마릴라? 저는 교사가 정말 숭고한 직업이라고 생각해요.\"",
+      "vocab": [
+        {
+          "lemma": "purpose",
+          "level": "고1핵심",
+          "meaning": "목적, 목표",
+          "pos": "명사",
+          "tip": "have a purpose in life(인생의 목표가 있다)처럼 쓰이고, on purpose는 '일부러'라는 뜻이에요.",
+          "word": "purpose"
+        },
+        {
+          "lemma": "pursue",
+          "level": "수능빈출",
+          "meaning": "추구하다, 쫓다",
+          "pos": "동사",
+          "tip": "꿈이나 목표를 '끝까지 추구하다'라는 뜻으로 수능 독해에 단골로 등장해요.",
+          "word": "pursue"
+        },
+        {
+          "lemma": "profession",
+          "level": "고1핵심",
+          "meaning": "전문 직업, 직종",
+          "pos": "명사",
+          "tip": "특히 교사나 의사처럼 전문 지식과 훈련이 필요한 직업을 가리킬 때 써요.",
+          "word": "profession"
+        }
+      ]
+    },
+    {
+      "en": "The Queen’s class was organized soon after. Gilbert Blythe, Anne Shirley, Ruby Gillis, Jane Andrews, Josie Pye, Charlie Sloane, and Moody Spurgeon MacPherson all joined. Diana Barry did not, because her parents had no plans to send her to Queen’s. To Anne, this felt like a complete disaster. Ever since the night Minnie May had been dangerously sick, Anne and Diana had never been separated in anything. On the first evening the Queen’s class stayed after school for extra lessons, Anne watched Diana walk slowly out with the others to go home alone through the Birch Path and Violet Vale. It took all of Anne’s self-control to stay in her seat and not run blindly after her close friend. A lump formed in her throat, and she quickly hid behind her raised Latin textbook to cover the tears in her eyes. She would never let Gilbert Blythe or Josie Pye see her cry.",
+      "ko": "퀸즈반은 얼마 지나지 않아 정식으로 꾸려졌다. 길버트 블라이스, 앤 셜리, 루비 길리스, 제인 앤드루스, 조시 파이, 찰리 슬론, 그리고 무디 스퍼전 맥퍼슨이 모두 들어갔다. 하지만 다이애나 배리는 빠졌다. 부모님이 다이애나를 퀸즈에 보낼 생각이 없으셨기 때문이다. 앤에게 이건 말 그대로 엄청난 재앙 같았다. 미니 메이가 심하게 아팠던 그날 밤 이후로, 앤과 다이애나는 단 한 번도 무언가를 따로 해 본 적이 없었다. 퀸즈반 아이들이 보충 수업을 받으려고 학교에 처음 남던 날 저녁, 앤은 다이애나가 다른 아이들과 함께 천천히 교실을 나가 자작나무 오솔길과 제비꽃 골짜기를 지나 혼자 집으로 걸어가는 모습을 바라보았다. 그 절친한 친구 뒤를 따라 무작정 뛰쳐나가지 않고 자리에 앉아 있으려면 온갖 자제력을 다 짜내야 했다. 목이 메어 오르자 앤은 눈에 고인 눈물을 감추려고 얼른 라틴어 문법책을 높이 들어 그 뒤로 얼굴을 숨겼다. 길버트 블라이스나 조시 파이에게만은 절대로 우는 모습을 들키고 싶지 않았다.",
+      "vocab": [
+        {
+          "lemma": "disaster",
+          "level": "고1핵심",
+          "meaning": "재앙, 큰 불행",
+          "pos": "명사",
+          "tip": "자연재해뿐 아니라 감정적으로 '완전한 재난/큰일'처럼 느껴질 때도 비유적으로 써요.",
+          "word": "disaster"
+        },
+        {
+          "lemma": "separate",
+          "level": "고1핵심",
+          "meaning": "떨어뜨리다, 갈라놓다",
+          "pos": "동사",
+          "tip": "be separated는 '(서로) 떨어져 있게 되다'라는 수동태 표현이에요.",
+          "word": "separated"
+        },
+        {
+          "lemma": "self-control",
+          "level": "고1핵심",
+          "meaning": "자제력, 자기 통제",
+          "pos": "명사",
+          "tip": "self(자기 자신) + control(통제)로, 감정을 참는 힘을 뜻해요.",
+          "word": "self-control"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Marilla, when I saw Diana leave alone, I felt the true bitterness of death, just like Mr. Allan said in Sunday’s sermon,” Anne said sadly that night. “I kept thinking how wonderful it would be if Diana were studying for the Entrance, too. Still, we can’t have everything perfect in this imperfect world, as Mrs. Lynde always says. Mrs. Lynde isn’t always the most comforting person, yet she certainly speaks a lot of truth. Besides, I think the Queen’s class is going to be very interesting. Jane and Ruby only want to be teachers—that is their biggest dream. Ruby says she will teach for just two years after graduating, and then she plans to get married. Jane says she will devote her entire life to teaching and never get married. She points out that teaching pays a salary, while a husband pays nothing and grumbles if you ask for a share of the egg and butter money. I guess Jane speaks from sad experience, since Mrs. Lynde says her father is terribly grumpy and extremely stingy. Josie Pye says she is only going to college for an education, because she won’t need to earn a living. She added that, of course, orphans living on charity are different—they have to hustle and work hard. Moody Spurgeon is going to be a minister. Mrs. Lynde says he couldn’t possibly choose another job with a name like that to live up to. I hope it isn’t unkind of me, Marilla, but the idea of Moody Spurgeon as a minister really makes me laugh. He looks so funny with his big round face, tiny blue eyes, and ears sticking out like flaps. Maybe he will look more intellectual when he grows up, though. Charlie Sloane says he plans to enter politics and become a member of Parliament. However, Mrs. Lynde says he will never succeed there, because the Sloanes are honest people, and only dishonest people get ahead in politics these days.”",
+      "ko": "\"아, 마릴라. 다이애나가 혼자 나가는 걸 보는데, 지난 일요일 설교에서 앨런 목사님이 말씀하신 '죽음의 쓴맛'을 진짜로 느꼈다니까요.\" 그날 밤 앤이 슬픈 목소리로 말했다. \"다이애나도 같이 입학시험 공부를 했으면 얼마나 멋졌을까 계속 생각했어요. 그래도 린드 아주머니 말씀대로 이 불완전한 세상에서는 모든 게 완벽할 수 없나 봐요. 린드 아주머니가 늘 다정한 위로를 해 주시는 분은 아니지만, 맞는 말씀을 참 많이 하시는 건 분명해요. 그래도 퀸즈반은 엄청 재미있을 것 같아요. 제인이랑 루비는 그냥 선생님이 되려고 공부한대요. 그게 두 사람의 최고 목표래요. 루비는 졸업하고 딱 2년만 가르친 다음에 결혼할 거라고 하더라고요. 반대로 제인은 평생 가르치는 일에 바치고 절대 결혼은 안 할 거래요. 선생님을 하면 월급을 받지만, 남편은 아무것도 안 주면서 달걀이랑 버터 판 생활비 좀 나눠 달라고 하면 투덜거리기만 한다는 거예요. 아무래도 제인이 집안에서 서러운 경험을 해 보고 하는 말 같아요. 린드 아주머니가 제인 아버지는 지독한 고집쟁이에 구두쇠라고 하셨거든요. 조시 파이는 자기는 돈 벌 필요가 없으니까 그냥 교양 삼아 대학에 가는 거라고 했어요. 그러면서 남의 도움으로 살아가는 고아들은 처지가 다르니까 악착같이 일해야 한다고 덧붙이더라고요. 무디 스퍼전은 목사가 될 거래요. 린드 아주머니 말씀으론 그런 이름값을 하려면 목사 말고는 될 수 있는 게 없다던데요. 마릴라, 제가 못된 생각을 하는 건 아니었으면 좋겠지만, 무디 스퍼전이 목사가 된다고 생각하면 정말 웃음이 나와요. 크고 통통한 얼굴에 조그만 파란 눈, 펄럭이는 귀가 딱 붙어 있어서 얼마나 웃기게 생겼는지 몰라요. 뭐, 크면 좀 더 지적인 인상이 될지도 모르죠. 찰리 슬론은 정계에 진출해서 국회의원이 될 거래요. 하지만 린드 아주머니가 그러시는데, 찰리는 절대 성공 못 할 거래요. 슬론 집안 사람들은 다 정직한데, 요즘 정치판에서는 약삭빠르고 불성실한 사람들만 잘나간다면서요.\"",
+      "vocab": [
+        {
+          "lemma": "devote",
+          "level": "수능빈출",
+          "meaning": "바치다, 전념하다",
+          "pos": "동사",
+          "tip": "devote A to B(A를 B에 바치다)에서 to는 전치사이므로 뒤에 동명사(-ing)나 명사가 와요!",
+          "word": "devote"
+        },
+        {
+          "lemma": "salary",
+          "level": "고1핵심",
+          "meaning": "월급, 급여",
+          "pos": "명사",
+          "tip": "직장에서 정기적으로 받는 '월급/봉급'을 뜻하는 필수 명사예요.",
+          "word": "salary"
+        },
+        {
+          "lemma": "charity",
+          "level": "수능빈출",
+          "meaning": "자선, 남의 도움",
+          "pos": "명사",
+          "tip": "남을 돕는 자선 단체나 자선 행위를 뜻하며, live on charity는 '남의 도움에 기대어 살다'라는 뜻이에요.",
+          "word": "charity"
+        },
+        {
+          "lemma": "intellectual",
+          "level": "수능빈출",
+          "meaning": "지적인, 지능의",
+          "pos": "형용사",
+          "tip": "지식과 사고력에 관련된 형용사로, 명사로는 '지식인'이라는 뜻도 있어요.",
+          "word": "intellectual"
+        }
+      ]
+    },
+    {
+      "en": "“What is Gilbert Blythe planning to become?” asked Marilla, noticing that Anne was opening her Latin book.",
+      "ko": "\"길버트 블라이스는 뭐가 될 거래?\" 앤이 라틴어 책을 펼치는 것을 보며 마릴라가 물었다.",
+      "vocab": [
+        {
+          "lemma": "plan",
+          "level": "중학필수",
+          "meaning": "계획하다",
+          "pos": "동사",
+          "tip": "be planning to + 동사원형은 '~할 계획이다'라는 뜻으로 미래 의도를 나타내요.",
+          "word": "planning"
+        },
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 눈치채다",
+          "pos": "동사",
+          "tip": "문장 뒤에서 ', noticing that ~' 형태로 '...라는 것을 알아차리며'라는 동시 동작을 나타내요.",
+          "word": "noticing"
+        }
+      ]
+    },
+    {
+      "en": "“I happen to have no idea what Gilbert Blythe’s ambition in life is—if he even has one,” said Anne coldly.",
+      "ko": "\"길버트 블라이스의 인생 목표가 뭔지 저는 도통 모르겠네요. 아예 있기나 한 건지.\" 앤이 차갑게 내뱉었다.",
+      "vocab": [
+        {
+          "lemma": "happen to",
+          "level": "고1핵심",
+          "meaning": "우연히 ~하다, 마침 ~이다",
+          "pos": "숙어",
+          "tip": "happen to + 동사원형은 '우연히 ~하다'라는 뜻이고, 여기선 관심 없다는 뉘앙스를 강조해 줘요.",
+          "word": "happen to"
+        },
+        {
+          "lemma": "ambition",
+          "level": "고1핵심",
+          "meaning": "야망, 포부, 큰 목표",
+          "pos": "명사",
+          "tip": "형용사는 ambitious(야망 있는)예요. 두 단어를 세트로 외워 두면 좋아요.",
+          "word": "ambition"
+        }
+      ]
+    },
+    {
+      "en": "There was open rivalry between Gilbert and Anne now. Before, the competition had seemed somewhat one-sided. Now, however, there was no doubt that Gilbert was just as determined to be first in class as Anne was. He was truly a worthy rival. The other students silently admitted that Anne and Gilbert were far ahead, and never even dreamed of competing with them.",
+      "ko": "이제 길버트와 앤 사이에는 공공연한 라이벌 구도가 형성되어 있었다. 예전에는 그 경쟁이 다소 일방적인 것처럼 보였다. 하지만 이제는 길버트 역시 앤만큼이나 반에서 일등을 하겠다는 각오가 단단하다는 사실에 의심의 여지가 없었다. 길버트는 정말 만만치 않은 맞수였다. 반의 다른 아이들도 두 사람이 한 수 위라는 걸 말없이 인정했고, 아예 그들과 경쟁할 엄두조차 내지 못했다.",
+      "vocab": [
+        {
+          "lemma": "rivalry",
+          "level": "고1핵심",
+          "meaning": "경쟁, 라이벌 관계",
+          "pos": "명사",
+          "tip": "rival(경쟁자)에서 나온 명사로, 서로 이기려고 겨루는 관계를 뜻해요.",
+          "word": "rivalry"
+        },
+        {
+          "lemma": "determined",
+          "level": "수능빈출",
+          "meaning": "단호한, 굳게 결심한",
+          "pos": "형용사",
+          "tip": "be determined to + 동사원형은 '~하겠다고 굳게 결심하다'라는 빈출 표현이에요.",
+          "word": "determined"
+        },
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "사실이나 실수, 남의 실력을 '인정하다'라는 뜻으로, 단모음+단자음이라 과거형이 admitted가 돼요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "compete",
+          "level": "고1핵심",
+          "meaning": "경쟁하다",
+          "pos": "동사",
+          "tip": "compete with ~ (~와 경쟁하다) 형태로 잘 쓰이고, 명사형은 competition이에요.",
+          "word": "competing"
+        }
+      ]
+    },
+    {
+      "en": "Ever since Anne refused to forgive him by the pond, Gilbert had acted as if she did not exist—except for their fierce competition. He talked and joked with the other girls, traded books and puzzles with them, and discussed lessons and plans. Sometimes he even walked home with one of them after prayer meeting or Debating Club. Anne Shirley, however, he simply ignored, and Anne discovered that being ignored is not pleasant at all. She tossed her head and told herself she did not care, yet it was useless. Deep down in her stubborn little heart, she knew she truly cared. If she had that chance at the Lake of Shining Waters again, she would answer very differently. Suddenly, to her secret shock, she found that the old anger she had held onto was gone. It had disappeared right when she needed its strength the most. She recalled every detail of that unforgettable day and tried to feel her old anger again, but nothing worked. That afternoon by the pond had been its very last spark. Without even realizing it, Anne had forgiven and forgotten. But it was too late.",
+      "ko": "연못가에서 앤이 길버트의 사과를 거절했던 그날 이후, 길버트는 치열한 성적 경쟁을 빼면 마치 앤 셜리라는 사람이 세상에 존재하지 않는 것처럼 굴었다. 다른 여자아이들과는 수다도 떨고 농담도 주고받으며 책과 퍼즐도 바꿔 보고, 수업이나 앞으로의 계획도 이야기했다. 때로는 기도회나 토론 클럽이 끝나면 다른 여자아이와 함께 집까지 걸어가기도 했다. 하지만 앤 셜리만큼은 철저히 무시했고, 앤은 누군가에게 무시당하는 게 결코 유쾌한 기분이 아니라는 걸 깨달았다. 고개를 휙 젖히며 신경 안 쓴다고 스스로에게 말해 봐도 소용이 없었다. 고집 센 작은 마음속 깊은 곳에서는 자기도 사실은 신경 쓰고 있다는 걸 알고 있었다. 반짝이는 호수에서 마주쳤던 그 순간으로 다시 돌아갈 수만 있다면, 이번에는 아주 다르게 대답할 텐데. 어느 날 갑자기 앤은 남몰래 깜짝 놀라고 말았다. 그동안 마음속에 꼭 붙들고 있던 해묵은 원망이 감쪽같이 사라져 버린 것이다. 하필이면 그 분노의 힘이 가장 절실한 순간에 말이다! 그 잊을 수 없는 날의 모든 기억과 감정을 떠올리며 예전의 통쾌한 화를 다시 느껴 보려 했지만 아무 소용이 없었다. 연못가에서의 그날 오후가 그 분노의 마지막 불꽃이었던 셈이다. 앤은 자기도 모르는 사이에 이미 다 용서하고 잊어버렸다는 것을 깨달았다. 하지만 이제는 너무 늦어 버렸다.",
+      "vocab": [
+        {
+          "lemma": "refuse",
+          "level": "중학필수",
+          "meaning": "거절하다, 거부하다",
+          "pos": "동사",
+          "tip": "refuse to + 동사원형은 '~하기를 거절하다'라는 뜻으로 아주 자주 쓰여요.",
+          "word": "refused"
+        },
+        {
+          "lemma": "ignore",
+          "level": "고1핵심",
+          "meaning": "무시하다, 모른 척하다",
+          "pos": "동사",
+          "tip": "중요한 사실이나 사람을 '일부러 무시하다'라는 뜻의 수능 필수 어휘예요.",
+          "word": "ignored"
+        },
+        {
+          "lemma": "stubborn",
+          "level": "수능빈출",
+          "meaning": "고집 센, 완고한",
+          "pos": "형용사",
+          "tip": "고집이 세서 쉽게 생각을 바꾸지 않는 태도를 묘사할 때 자주 나와요.",
+          "word": "stubborn"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 알아차리다",
+          "pos": "동사",
+          "tip": "Without + -ing는 '~하지 않은 채로'라는 뜻이고, realize는 '문득 깨닫다'라는 의미예요.",
+          "word": "realizing"
+        }
+      ]
+    },
+    {
+      "en": "At least neither Gilbert nor anyone else, not even Diana, would ever suspect how sorry Anne was. She deeply regretted acting so proud and terrible. She was determined to hide her feelings completely, and she succeeded. Gilbert might not have been as indifferent as he seemed, yet he could not comfort himself by thinking Anne cared about his coldness. His only small comfort was that she constantly ignored poor Charlie Sloane without mercy, even though Charlie did nothing to deserve it.",
+      "ko": "적어도 길버트도, 다이애나를 비롯한 다른 그 누구도 앤이 얼마나 미안해하고 있는지 눈치채선 안 됐다. 앤은 그렇게 자존심을 세우며 심술궂게 굴었던 걸 뼈저리게 후회했다. 감정을 꽁꽁 숨겨 버리겠다고 단단히 마음먹었고, 실제로 완벽하게 해냈다. 길버트 역시 겉으로 보이는 것만큼 아주 무관심하지는 않았을지 모르지만, '앤이 내 쌀쌀맞은 태도에 상처받았겠지' 하며 스스로를 위로할 수조차 없었다. 길버트가 얻을 수 있던 유일한 작은 위안이라곤, 죄 없는 불쌍한 찰리 슬론만 앤에게 아무 이유 없이 끊임없이 냉대를 당한다는 사실뿐이었다.",
+      "vocab": [
+        {
+          "lemma": "suspect",
+          "level": "고1핵심",
+          "meaning": "의심하다, 짐작하다",
+          "pos": "동사",
+          "tip": "suspect + 의문사절(how sorry...) 형태로 '~라고 짐작하다'라는 뜻이 돼요.",
+          "word": "suspect"
+        },
+        {
+          "lemma": "determined",
+          "level": "고1핵심",
+          "meaning": "단단히 결심한",
+          "pos": "형용사",
+          "tip": "be determined to + 동사원형: '~하기로 굳게 결심하다'",
+          "word": "determined"
+        },
+        {
+          "lemma": "indifferent",
+          "level": "수능빈출",
+          "meaning": "무관심한, 냉담한",
+          "pos": "형용사",
+          "tip": "in-(아닌) + different(다른) → '다를 게 없는, 무관심한'이라는 수능 단골 단어예요.",
+          "word": "indifferent"
+        },
+        {
+          "lemma": "deserve",
+          "level": "고1핵심",
+          "meaning": "~을 받을 만하다, 마땅하다",
+          "pos": "동사",
+          "tip": "좋은 일과 나쁜 일 모두에 '~을 당할/받을 만하다'로 써요.",
+          "word": "deserve"
+        }
+      ]
+    },
+    {
+      "en": "Aside from that, the winter passed in a pleasant routine of chores and studies. For Anne, the days slipped by like golden beads on a year-long necklace. She felt happy, eager, and curious about everything. There were lessons to master, honors to win, and wonderful books to read. She also practiced new songs for the Sunday-school choir and enjoyed warm Saturday afternoons at the minister’s house with Mrs. Allan. Almost before Anne realized it, spring returned to Green Gables, and the whole world burst into bloom once more.",
+      "ko": "그 일만 빼면 겨울은 기분 좋은 할 일과 공부들로 알차게 흘러갔다. 앤에게 하루하루는 1년이라는 목걸이에 꿴 황금 구슬처럼 매끄럽게 지나갔다. 앤은 행복했고, 의욕이 넘쳤으며, 모든 것에 호기심이 가득했다. 정복해야 할 수업과 거머쥘 상이 있었고, 신나는 책들이 기다리고 있었다. 주일학교 성가대 연습으로 새 노래를 부르고, 토요일 오후면 목사관에 가서 앨런 사모님과 포근한 시간을 보내기도 했다. 그러는 사이 앤이 미처 눈치채기도 전에 초록 지붕 집에 다시 봄이 찾아왔고, 온 세상은 또 한 번 꽃망울을 터뜨렸다.",
+      "vocab": [
+        {
+          "lemma": "routine",
+          "level": "고1핵심",
+          "meaning": "일상, 규칙적인 일과",
+          "pos": "명사",
+          "tip": "매일 반복해서 해 나가는 생활 리듬이나 일과를 가리켜요.",
+          "word": "routine"
+        },
+        {
+          "lemma": "eager",
+          "level": "수능빈출",
+          "meaning": "열심인, 간절히 바라는",
+          "pos": "형용사",
+          "tip": "무언가를 하고 싶어 눈을 반짝이며 들뜬 느낌을 줘요.",
+          "word": "eager"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 알아차리다",
+          "pos": "동사",
+          "tip": "before + 주어 + realized it: '미처 깨닫기도 전에'라는 자연스러운 시간 표현이에요.",
+          "word": "realized"
+        }
+      ]
+    },
+    {
+      "en": "Schoolwork began to feel a little boring then. While the younger students ran off to green lanes, leafy woods, and meadow paths, the Queen’s class had to stay inside. They stared wistfully out the windows. Suddenly, Latin verbs and French exercises lost all the excitement they once had during the crisp winter months. Even Anne and Gilbert slowed down and lost focus. Both the teacher and the students felt relieved when the term finally ended and bright vacation days stretched out ahead of them.",
+      "ko": "그 무렵부터는 공부가 슬슬 지루해지기 시작했다. 다른 아이들이 푸른 오솔길과 나뭇잎 우거진 숲길, 들판 옆길로 흩어져 뛰어노는 동안 퀸스 학원 진학반만 교실에 남아 있어야 했다. 아이들은 아련한 눈빛으로 창밖을 내다보았다. 상쾌한 겨울에는 그렇게 짜릿하고 재미있던 라틴어 동사 변화와 프랑스어 연습 문제도 왠지 갑자기 시시해져 버렸다. 심지어 앤과 길버트마저 속도가 느려지고 의욕을 잃었다. 마침내 학기가 끝나고 장밋빛 방학이 눈앞에 활짝 펼쳐지자, 선생님도 학생들도 똑같이 후련해하며 기뻐했다.",
+      "vocab": [
+        {
+          "lemma": "stare",
+          "level": "중학필수",
+          "meaning": "응시하다, 멍하니 바라보다",
+          "pos": "동사",
+          "tip": "stare out the window: 창밖을 멍하니(또는 뚫어지게) 내다보다.",
+          "word": "stared"
+        },
+        {
+          "lemma": "excitement",
+          "level": "중학필수",
+          "meaning": "흥미, 설렘, 신남",
+          "pos": "명사",
+          "tip": "동사 excite(흥분시키다)에 명사형 어미 -ment가 붙었어요.",
+          "word": "excitement"
+        },
+        {
+          "lemma": "relieved",
+          "level": "고1핵심",
+          "meaning": "안도한, 후련한",
+          "pos": "형용사",
+          "tip": "사람이 느끼는 감정을 표현할 때는 -ed 형태인 relieved를 써요.",
+          "word": "relieved"
+        },
+        {
+          "lemma": "stretch",
+          "level": "고1핵심",
+          "meaning": "뻗어 있다, 펼쳐지다",
+          "pos": "동사",
+          "tip": "stretch out ahead of ~: '~의 눈앞에 쭉 펼쳐지다'",
+          "word": "stretched"
+        }
+      ]
+    },
+    {
+      "en": "“Still, you’ve done great work this past year,” Miss Stacy told them on the last afternoon. “You truly deserve a fun, cheerful vacation. Enjoy the outdoors as much as you can. Build up plenty of health, energy, and ambition to carry you through next year. It will be the real test, you know—our final year before the Entrance exam.”",
+      "ko": "“그래도 지난 일 년 동안 정말 잘해 냈어요.” 마지막 날 오후, 스테이시 선생님이 아이들에게 말씀하셨다. “여러분은 신나고 즐거운 방학을 누릴 자격이 충분해요. 바깥 세상에서 마음껏 뛰어놀며 다음 일 년을 버텨 낼 건강과 활력, 그리고 큰 포부를 두둑이 채워 오세요. 다음 해는 그야말로 진검승부가 될 테니까요. 입학시험을 앞둔 마지막 해잖아요.”",
+      "vocab": [
+        {
+          "lemma": "deserve",
+          "level": "고1핵심",
+          "meaning": "~을 누릴 자격이 있다",
+          "pos": "동사",
+          "tip": "You deserve it!은 '넌 그럴 자격이 충분해!'라는 칭찬으로 자주 써요.",
+          "word": "deserve"
+        },
+        {
+          "lemma": "ambition",
+          "level": "고1핵심",
+          "meaning": "야망, 포부",
+          "pos": "명사",
+          "tip": "큰 목표를 이루고자 하는 강한 의지나 포부를 뜻해요.",
+          "word": "ambition"
+        },
+        {
+          "lemma": "carry through",
+          "level": "수능빈출",
+          "meaning": "(어려운 시기를) 버티게 해 주다",
+          "pos": "숙어",
+          "tip": "carry + 사람 + through + 시간: '~가 그 시기를 무사히 이겨 내게 하다'",
+          "word": "carry you through"
+        }
+      ]
+    },
+    {
+      "en": "“Are you going to come back next year, Miss Stacy?” asked Josie Pye.",
+      "ko": "“선생님, 내년에 다시 돌아오실 건가요?” 조시 파이가 물었다.",
+      "vocab": [
+        {
+          "lemma": "come back",
+          "level": "중학필수",
+          "meaning": "돌아오다",
+          "pos": "숙어",
+          "tip": "be going to + 동사원형: 이미 정해진 예정이나 의도를 물어볼 때 써요.",
+          "word": "come back"
+        },
+        {
+          "lemma": "ask",
+          "level": "중학필수",
+          "meaning": "묻다, 질문하다",
+          "pos": "동사",
+          "tip": "직접 인용문 뒤에서는 'asked + 주어'처럼 동사가 주어 앞에 나오기도 해요.",
+          "word": "asked"
+        }
+      ]
+    },
+    {
+      "en": "Josie Pye never hesitated to ask bold questions. For once, the rest of the class felt grateful to her. Nobody else had the courage to ask Miss Stacy, though everyone wanted to know. For weeks, worrying rumors had spread through the school. People said Miss Stacy would not return next year because she had been offered a teaching job in her hometown and planned to accept it. The Queen’s class waited in breathless silence for her reply.",
+      "ko": "조시 파이는 어떤 질문이든 거리낌 없이 내뱉는 아이였다. 하지만 이번만큼은 반 아이들 모두가 조시에게 고마움을 느꼈다. 다른 아이들은 아무도 감히 선생님께 여쭤보지 못했지만, 속으로는 모두가 궁금해하고 있었기 때문이다. 한동안 학교 안에는 선생님이 고향 마을 초등학교에서 일자리를 제안받아 수락할 예정이라 내년에 돌아오지 않을 거라는 무시무시한 소문이 떠돌고 있었다. 퀸스 반 아이들은 숨을 죽이고 선생님의 대답을 기다렸다.",
+      "vocab": [
+        {
+          "lemma": "hesitate",
+          "level": "고1핵심",
+          "meaning": "망설이다, 주저하다",
+          "pos": "동사",
+          "tip": "hesitate to + 동사원형: '~하기를 망설이다'",
+          "word": "hesitated"
+        },
+        {
+          "lemma": "grateful",
+          "level": "수능빈출",
+          "meaning": "감사하는, 고마워하는",
+          "pos": "형용사",
+          "tip": "be grateful to + 사람: '~에게 고마워하다'. great와 철자를 헷갈리지 마세요!",
+          "word": "grateful"
+        },
+        {
+          "lemma": "courage",
+          "level": "중학필수",
+          "meaning": "용기",
+          "pos": "명사",
+          "tip": "have the courage to V: '~할 용기가 있다'",
+          "word": "courage"
+        },
+        {
+          "lemma": "breathless",
+          "level": "고1핵심",
+          "meaning": "숨을 죽인, 숨 막히는",
+          "pos": "형용사",
+          "tip": "breath(숨) + -less(없는) → '숨조차 쉴 수 없을 만큼 긴장된'",
+          "word": "breathless"
+        }
+      ]
+    },
+    {
+      "en": "“Yes, I think I will,” said Miss Stacy. “I considered taking a job at another school, but I have decided to return to Avonlea. To tell the truth, I care so much about my students here that I realized I couldn’t leave you. So I’ll stay and see you through to the end.”",
+      "ko": "“네, 돌아올 생각이에요.” 스테이시 선생님이 말했다. “다른 학교로 옮길까 고민도 했지만, 에이번리로 다시 오기로 결정했어요. 솔직히 말하면 여기 제자들이 너무나 사랑스럽고 마음이 쓰여서 차마 떠나지 못하겠더라고요. 그러니 남아서 여러분이 끝까지 잘 해내도록 지켜봐 줄게요.”",
+      "vocab": [
+        {
+          "lemma": "consider",
+          "level": "고1핵심",
+          "meaning": "고려하다, 깊이 생각하다",
+          "pos": "동사",
+          "tip": "consider 뒤에는 to부정사가 아니라 동명사(-ing)가 목적어로 와요!",
+          "word": "considered"
+        },
+        {
+          "lemma": "decide",
+          "level": "중학필수",
+          "meaning": "결심하다, 결정하다",
+          "pos": "동사",
+          "tip": "decide 뒤에는 반대로 to부정사(to return)를 써요.",
+          "word": "decided"
+        },
+        {
+          "lemma": "to tell the truth",
+          "level": "중학필수",
+          "meaning": "솔직히 말하면",
+          "pos": "숙어",
+          "tip": "대화에서 속마음을 털어놓을 때 문장 맨 앞에 자주 쓰는 표현이에요.",
+          "word": "To tell the truth"
+        }
+      ]
+    },
+    {
+      "en": "“Hurrah!” shouted Moody Spurgeon. Moody Spurgeon had never gotten so carried away by his emotions before. For an entire week afterward, his face turned bright red in embarrassment every time he remembered it.",
+      "ko": "“만세!” 무디 스퍼전이 외쳤다. 무디 스퍼전은 살면서 한 번도 이렇게 감정에 휩쓸려 본 적이 없던 터라, 그 후 일주일 내내 그때 생각만 나면 민망해서 얼굴이 새빨개지곤 했다.",
+      "vocab": [
+        {
+          "lemma": "carry away",
+          "level": "수능빈출",
+          "meaning": "넋을 잃다, 감정에 휩쓸리다",
+          "pos": "숙어",
+          "tip": "get carried away: 감정이 격해져서 자제력을 잃고 휩쓸리다.",
+          "word": "carried away"
+        },
+        {
+          "lemma": "emotion",
+          "level": "고1핵심",
+          "meaning": "감정",
+          "pos": "명사",
+          "tip": "feeling보다 조금 더 또렷하고 심리적인 '감정'을 뜻해요.",
+          "word": "emotions"
+        },
+        {
+          "lemma": "embarrassment",
+          "level": "수능빈출",
+          "meaning": "당황, 민망함, 창피함",
+          "pos": "명사",
+          "tip": "동사 embarrass의 명사형이에요. r 두 개, s 두 개 철자에 주의!",
+          "word": "embarrassment"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, I’m so glad!” said Anne, her eyes shining brightly. “Dear Stacy, it would be absolutely awful if you didn’t come back. Honestly, if another teacher took your place, I don’t think I would have the energy to keep studying at all.”",
+      "ko": "“아, 정말 다행이에요!” 앤이 눈을 반짝이며 말했다. “사랑하는 스테이시 선생님, 선생님이 안 돌아오셨으면 정말 끔찍했을 거예요. 만약 다른 선생님이 오셨다면, 솔직히 도저히 공부를 계속할 의욕이 안 났을 것 같아요.”",
+      "vocab": [
+        {
+          "lemma": "absolutely",
+          "level": "고1핵심",
+          "meaning": "전적으로, 완전히, 정말로",
+          "pos": "부사",
+          "tip": "형용사(awful) 앞에서 의미를 아주 강하게 강조해 줘요.",
+          "word": "absolutely"
+        },
+        {
+          "lemma": "awful",
+          "level": "중학필수",
+          "meaning": "끔찍한, 지독한",
+          "pos": "형용사",
+          "tip": "dreadful, terrible과 비슷한 뜻으로 일상 대화에 자주 쓰여요.",
+          "word": "awful"
+        },
+        {
+          "lemma": "take one's place",
+          "level": "고1핵심",
+          "meaning": "~의 자리를 대신하다",
+          "pos": "숙어",
+          "tip": "가정법 과거 문장(if + 주어 + 과거동사) 속에서 '만약 대신한다면'이란 뜻으로 쓰였어요.",
+          "word": "took your place"
+        }
+      ]
+    },
+    {
+      "en": "When Anne got home that evening, she piled all her textbooks into an old trunk in the attic. Then she locked it tight and tossed the key into the blanket box.",
+      "ko": "그날 저녁 집에 돌아온 앤은 교과서를 전부 다락방의 낡은 트렁크 안에 차곡차곡 쌓아 넣은 뒤, 자물쇠를 찰칵 잠그고 열쇠를 이불장 안에 휙 던져 넣어 버렸다.",
+      "vocab": [
+        {
+          "lemma": "pile",
+          "level": "고1핵심",
+          "meaning": "쌓아 올리다, 차곡차곡 넣다",
+          "pos": "동사",
+          "tip": "pile A into B: 'A를 B 안에 쌓아 넣다'",
+          "word": "piled"
+        },
+        {
+          "lemma": "attic",
+          "level": "중학필수",
+          "meaning": "다락방",
+          "pos": "명사",
+          "tip": "지붕 바로 아래층에 있는 다락 공간을 말해요.",
+          "word": "attic"
+        },
+        {
+          "lemma": "toss",
+          "level": "고1핵심",
+          "meaning": "가볍게 휙 던지다",
+          "pos": "동사",
+          "tip": "throw보다 힘들이지 않고 가볍게 툭 던지는 느낌이에요.",
+          "word": "tossed"
+        }
+      ]
+    },
+    {
+      "en": "“I’m not even going to open a schoolbook during vacation,” Anne told Marilla. “I studied as hard as I possibly could all term. I stared at geometry until I memorized every single rule in the first book—even when the letters are changed! Now I’m tired of everything practical, so I’m going to let my imagination run wild all summer. Oh, don’t worry, Marilla. I’ll only let it run wild within reasonable limits. I just want to have a wonderful, carefree time because this might be my last summer as a little girl. Mrs. Lynde says that if I keep growing taller like I did this year, I’ll have to wear longer skirts. She says I’m all legs and big eyes! Once I wear long skirts, I’ll feel like I have to act very mature and proper. I’m afraid I won’t even be allowed to believe in fairies then, so I’m going to believe in them with all my heart this summer. I think we’re going to have such a joyful vacation. Ruby Gillis is having a birthday party soon, and there’s the Sunday-school picnic and the missionary concert next month. Plus, Mr. Barry promised to take Diana and me to the White Sands Hotel for dinner one evening. Fancy people actually eat dinner in the evening there, you know! Jane Andrews visited once last summer and said the electric lights, the flowers, and the ladies in gorgeous dresses were a dazzling sight. Jane called it her first glimpse into high society, and she’ll never forget it as long as she lives.”",
+      "ko": "“방학 동안에는 교과서 쪽은 쳐다보지도 않을 거예요.” 앤이 마릴라에게 선언했다. “이번 학기 내내 제가 할 수 있는 한 정말 죽어라 공부했거든요. 기하학 책을 얼마나 뚫어져라 봤는지, 이제 1권에 나오는 정리는 기호를 싹 바꿔 놔도 토씨 하나 안 틀리고 줄줄 외울 정도라고요! 이제 이성적이고 현실적인 건 다 지긋지긋해서, 올여름엔 제 상상력을 마음껏 풀어 놓을 작정이에요. 아, 걱정 마세요, 마릴라. 아주 적당한 선 안에서만 날뛰게 할 테니까요. 올여름이 제가 어린 소녀로 보내는 마지막 여름일지도 모르니, 그저 실컷 신나고 자유롭게 놀고 싶어요. 린드 아주머니 말씀이, 제가 올해처럼 내년에도 키가 쑥쑥 크면 이제 긴 치마를 입어야 한대요. 온통 다리랑 두 눈만 큼직하게 자라고 있다면서요! 긴 치마를 입게 되면 옷차림에 맞게 점잖고 어른스럽게 굴어야 할 것 같단 말이에요. 그때가 되면 요정을 믿는 것조차 안 어울릴 테니, 올여름엔 온 마음을 다해 요정을 믿어 보려고요. 정말 신나는 방학이 될 것 같아요. 곧 루비 길리스 생일 파티도 있고, 다음 달엔 주일학교 소풍이랑 선교 음악회도 열리잖아요. 게다가 배리 아저씨가 어느 날 저녁에 저랑 다이애나를 화이트 샌즈 호텔에 데려가서 저녁 식사를 사 주신다고 했어요. 거기는 저녁에 정찬을 먹는대요, 아시죠? 지난여름에 제인 앤드루스가 한 번 가 봤는데, 반짝이는 전등 불빛이랑 꽃들, 그리고 멋진 드레스를 입은 숙녀분들 모습이 눈이 부실 정도였대요. 제인 말로는 그게 상류층 세상을 난생처음 엿본 순간이라 죽을 때까지 못 잊을 거라고 하더라고요.”",
+      "vocab": [
+        {
+          "lemma": "memorize",
+          "level": "고1핵심",
+          "meaning": "암기하다, 외우다",
+          "pos": "동사",
+          "tip": "memory(기억)에서 나온 동사로, 머릿속에 완벽히 외우는 걸 뜻해요.",
+          "word": "memorized"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)의 명사형으로, 앤의 가장 큰 매력이죠!",
+          "word": "imagination"
+        },
+        {
+          "lemma": "reasonable",
+          "level": "수능빈출",
+          "meaning": "합리적인, 적당한",
+          "pos": "형용사",
+          "tip": "within reasonable limits: '합리적인(적당한) 범위 안에서'",
+          "word": "reasonable"
+        },
+        {
+          "lemma": "glimpse",
+          "level": "수능빈출",
+          "meaning": "언뜻 봄, 잠깐의 엿봄",
+          "pos": "명사",
+          "tip": "a glimpse into ~: '~의 세계를 살짝 엿봄'",
+          "word": "glimpse"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Lynde came over the next afternoon to find out why Marilla had missed the Aid Society meeting on Thursday. Whenever Marilla missed a meeting, everyone knew something was wrong at Green Gables.",
+      "ko": "다음 날 오후, 목요일 부인회 모임에 마릴라가 왜 안 나왔는지 캐물으려고 린드 아주머니가 찾아왔다. 마릴라가 모임에 빠졌다는 건 곧 초록 지붕 집에 무슨 일이 생겼다는 신호였기 때문이다.",
+      "vocab": [
+        {
+          "lemma": "come over",
+          "level": "중학필수",
+          "meaning": "(남의 집에) 들르다, 찾아오다",
+          "pos": "숙어",
+          "tip": "가까운 이웃이나 친구 집에 놀러 오거나 찾아올 때 자주 써요.",
+          "word": "came over"
+        },
+        {
+          "lemma": "find out",
+          "level": "중학필수",
+          "meaning": "알아내다, 확인하다",
+          "pos": "숙어",
+          "tip": "몰랐던 이유나 사실을 캐묻거나 조사해 알아낼 때 써요.",
+          "word": "find out"
+        },
+        {
+          "lemma": "miss",
+          "level": "중학필수",
+          "meaning": "빠지다, 놓치다",
+          "pos": "동사",
+          "tip": "그리워하다는 뜻 외에 모임이나 수업에 '빠지다/결석하다'라는 뜻도 있어요.",
+          "word": "missed"
+        }
+      ]
+    },
+    {
+      "en": "“Matthew had serious trouble with his heart on Thursday,” Marilla explained, “and I didn’t want to leave him alone. Oh, yes, he’s fine again now, but these episodes happen more often than they used to, and I’m worried about him. The doctor says he must avoid excitement. That part is easy enough, because Matthew never goes looking for thrills anyway. Still, he isn’t supposed to do any heavy farm work either—and telling Matthew not to work is like telling him not to breathe. Come in and take off your coat, Rachel. Will you stay for tea?”",
+      "ko": "“목요일에 매슈 심장이 또 심하게 안 좋았어.” 마릴라가 설명했다. “그래서 혼자 두고 나올 수가 없었네. 아, 지금은 물론 괜찮아졌지. 하지만 요즘 들어 예전보다 이런 증세가 자꾸 잦아져서 걱정이 이만저만이 아니야. 의사 선생님이 흥분하거나 놀라는 일을 무조건 피하래. 매슈야 원래부터 흥분할 거리를 찾아다니는 성격이 아니니 그건 어렵지 않지. 하지만 힘든 농사일도 하지 말라는데, 매슈한테 일하지 말라는 건 숨 쉬지 말라는 거나 매한가지잖아. 자, 들어와서 겉옷 좀 벗어, 레이철. 차 마시고 갈 거지?”",
+      "vocab": [
+        {
+          "lemma": "episode",
+          "level": "고1핵심",
+          "meaning": "(질병 등의) 한 차례 증세, 사건",
+          "pos": "명사",
+          "tip": "여기서는 몸의 이상 증세가 한 번 나타나는 발작/사건을 뜻해요.",
+          "word": "episodes"
+        },
+        {
+          "lemma": "used to",
+          "level": "중학필수",
+          "meaning": "(과거에) ~하곤 했다",
+          "pos": "숙어",
+          "tip": "예전에는 그랬지만 지금은 달라졌다는 뉘앙스를 담고 있어요.",
+          "word": "used to"
+        },
+        {
+          "lemma": "avoid",
+          "level": "중학필수",
+          "meaning": "피하다",
+          "pos": "동사",
+          "tip": "뒤에 명사(excitement)나 동명사(-ing)를 목적어로 취해요.",
+          "word": "avoid"
+        },
+        {
+          "lemma": "thrill",
+          "level": "고1핵심",
+          "meaning": "스릴, 짜릿한 자극",
+          "pos": "명사",
+          "tip": "마음을 세게 두근거리게 만드는 흥분이나 자극을 말해요.",
+          "word": "thrills"
+        }
+      ]
+    },
+    {
+      "en": "“Well, since you’re insisting so kindly, I suppose I might as well stay,” said Mrs. Rachel, who had planned to stay from the very beginning.",
+      "ko": "“글쎄, 자네가 그렇게까지 붙잡으니 차라리 남는 게 낫겠구먼.” 레이철 아주머니가 말했다. 사실 아주머니는 처음부터 당당히 차를 얻어 마시고 갈 작정이었다.",
+      "vocab": [
+        {
+          "lemma": "insist",
+          "level": "고1핵심",
+          "meaning": "강하게 권하다, 우기다",
+          "pos": "동사",
+          "tip": "거절하기 어려울 정도로 자꾸 권하거나 주장할 때 써요.",
+          "word": "insisting"
+        },
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "I suppose ~: '(내 생각엔) 아마 ~인 것 같아'라는 부드러운 말투예요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "might as well",
+          "level": "수능빈출",
+          "meaning": "~하는 편이 낫겠다",
+          "pos": "숙어",
+          "tip": "기왕 이렇게 된 거 차라리 ~하겠다는 뜻의 아주 유용한 구문이에요.",
+          "word": "might as well"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Rachel and Marilla chatted comfortably in the living room while Anne prepared tea and baked warm biscuits. They were so light and fluffy that even sharp-eyed Mrs. Rachel couldn’t find anything to criticize.",
+      "ko": "레이철 아주머니와 마릴라가 거실에 편히 앉아 수다를 떠는 동안, 앤은 차를 우려내고 따뜻한 비스킷을 구워 왔다. 그 비스킷은 너무나 가볍고 폭신폭신해서 그 까다로운 레이철 아주머니조차 도저히 트집을 잡을 수 없을 정도였다.",
+      "vocab": [
+        {
+          "lemma": "comfortably",
+          "level": "중학필수",
+          "meaning": "편안하게",
+          "pos": "부사",
+          "tip": "형용사 comfortable(편안한)에 -ly를 붙여 부사로 만들었어요.",
+          "word": "comfortably"
+        },
+        {
+          "lemma": "prepare",
+          "level": "중학필수",
+          "meaning": "준비하다, 차리다",
+          "pos": "동사",
+          "tip": "음식이나 차를 정성스레 만들어 차릴 때도 자주 쓰여요.",
+          "word": "prepared"
+        },
+        {
+          "lemma": "criticize",
+          "level": "고1핵심",
+          "meaning": "비판하다, 흠을 잡다",
+          "pos": "동사",
+          "tip": "명사형은 criticism(비판, 비평)이에요.",
+          "word": "criticize"
+        }
+      ]
+    },
+    {
+      "en": "“I have to admit, Anne has grown into a very capable girl,” said Mrs. Rachel as Marilla walked her to the end of the lane at sunset. “She must be a huge help to you.”",
+      "ko": "“인정할 건 인정해야지, 앤이 정말 야무지고 똑똑한 아이로 컸구먼.” 해 질 녘, 마릴라가 골목 끝까지 배웅해 주자 레이철 아주머니가 말했다. “자네한테 아주 큰 도움이 되겠어.”",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "솔직히 인정하기 멋쩍거나 놀라운 사실을 결국 받아들일 때 써요.",
+          "word": "admit"
+        },
+        {
+          "lemma": "capable",
+          "level": "수능빈출",
+          "meaning": "유능한, 해낼 수 있는",
+          "pos": "형용사",
+          "tip": "일을 야무지고 똑똑하게 잘 처리하는 능력을 뜻해요.",
+          "word": "capable"
+        },
+        {
+          "lemma": "sunset",
+          "level": "중학필수",
+          "meaning": "일몰, 해 질 녘",
+          "pos": "명사",
+          "tip": "sun(해) + set(지다) → 해가 지는 저녁 무렵! 반대는 sunrise(일출)예요.",
+          "word": "sunset"
+        }
+      ]
+    },
+    {
+      "en": "“She certainly is,” replied Marilla, “and she’s truly steady and reliable now. I used to worry she’d never grow out of her silly, careless habits, but she has. Today, I wouldn’t hesitate to trust her with anything.”",
+      "ko": "“그렇고말고.” 마릴라가 대답했다. “이제는 정말 차분하고 믿음직스러워. 예전엔 그 덤벙대고 엉뚱한 버릇을 영영 못 고칠까 봐 걱정했는데, 이젠 싹 고쳤어. 요즘은 무슨 일이든 안심하고 맡길 수 있을 정도라니까.”",
+      "vocab": [
+        {
+          "lemma": "reliable",
+          "level": "수능빈출",
+          "meaning": "믿을 수 있는, 신뢰할 만한",
+          "pos": "형용사",
+          "tip": "rely(의지하다) + -able(할 수 있는) → '믿고 기댈 수 있는'",
+          "word": "reliable"
+        },
+        {
+          "lemma": "careless",
+          "level": "중학필수",
+          "meaning": "부주의한, 덜렁대는",
+          "pos": "형용사",
+          "tip": "care(주의) + -less(없는) → 반의어는 careful(조심성 있는)이에요.",
+          "word": "careless"
+        },
+        {
+          "lemma": "trust",
+          "level": "중학필수",
+          "meaning": "신뢰하다, 믿고 맡기다",
+          "pos": "동사",
+          "tip": "trust A with B: 'A에게 B를 믿고 맡기다'",
+          "word": "trust"
+        }
+      ]
+    },
+    {
+      "en": "“Three years ago, on the very first day I met her, I never would have guessed she’d turn out this well,” said Mrs. Rachel. “Goodness, I’ll never forget that wild temper tantrum of hers! When I went home that night, I told Thomas, ‘Mark my words, Thomas, Marilla Cuthbert will live to regret this decision.’ Well, I was wrong, and I’m truly glad about it. I’m not the kind of person who refuses to admit a mistake, Marilla—thank goodness that’s never been my style. I did misjudge Anne, though it was no surprise. There was never a stranger, more unpredictable child in this world. You couldn’t figure her out using the rules that worked for other kids. It’s truly amazing how much she has improved over these three years, especially in her appearance. She’s become quite a pretty girl, even though I’m not usually fond of that pale, big-eyed look myself. I prefer brighter, livelier beauty like Diana Barry or Ruby Gillis. Ruby Gillis has such a flashy kind of beauty. Yet somehow—I can’t quite explain it—when Anne stands next to them, even though she isn’t half as striking, she makes them look plain and a bit too much. It’s just like those white June lilies she calls narcissus sitting beside big red peonies!”",
+      "ko": "“삼 년 전 처음 봤을 때만 해도 앤이 이렇게 반듯하게 자랄 줄은 꿈에도 몰랐네.” 레이철 아주머니가 말을 이었다. “세상에, 그때 앤이 부리던 그 서슬 퍼런 화풀이를 내가 어찌 잊겠나! 그날 밤 집에 가자마자 토마스한테 그랬다니까. ‘내 말 똑똑히 들어 둬요, 토마스. 마릴라 커스버트는 오늘 내린 결정을 평생 후회하게 될 거요.’ 하고 말이야. 하지만 내가 틀렸고, 틀려서 정말 다행이지 뭐야. 나도 내가 잘못한 걸 끝까지 인정 안 하는 그런 고집불통은 아니야, 마릴라. 천만다행히 그건 내 성격이 아니거든. 내가 앤을 잘못 본 건 맞지만, 솔직히 그럴 만도 했지. 세상에 그토록 유별나고 어디로 튈지 모르는 도깨비 같은 애가 또 어디 있었겠나. 다른 애들한테 통하는 상식으로는 도무지 속을 알 수가 없었으니까. 지난 삼 년 동안 앤이 달라진 건 정말 기적 같아. 특히 외모가 말이야. 나야 원래 창백하고 눈만 큰 스타일을 그리 좋아하는 편은 아니지만, 앤이 정말 예쁜 아가씨가 되었더군. 난 다이애나 배리나 루비 길리스처럼 생기발랄하고 화사한 얼굴이 좋거든. 루비 길리스는 정말 눈부시게 화려한 미인이잖아. 그런데 희한하게도—왜 그런지는 나도 잘 모르겠는데—앤이 그 애들 옆에 나란히 서면, 앤이 반만큼도 덜 화려한데 오히려 다른 애들이 왠지 평범하고 과해 보인단 말이지. 꼭 커다란 붉은 모란꽃 옆에 놓인, 앤이 ‘수선화’라고 부르는 그 하얀 6월 백합처럼 말이야!”",
+      "vocab": [
+        {
+          "lemma": "regret",
+          "level": "고1핵심",
+          "meaning": "후회하다",
+          "pos": "동사",
+          "tip": "이미 지나간 일이나 결정을 돌이켜 후회할 때 쓰는 핵심 동사예요.",
+          "word": "regret"
+        },
+        {
+          "lemma": "misjudge",
+          "level": "고1핵심",
+          "meaning": "잘못 판단하다, 오해하다",
+          "pos": "동사",
+          "tip": "mis-(잘못) + judge(판단하다) → '사람이나 상황을 잘못 판단하다'",
+          "word": "misjudge"
+        },
+        {
+          "lemma": "unpredictable",
+          "level": "수능빈출",
+          "meaning": "예측할 수 없는",
+          "pos": "형용사",
+          "tip": "un-(아닌) + predict(예측하다) + -able(할 수 있는) → '어디로 튈지 모르는'",
+          "word": "unpredictable"
+        },
+        {
+          "lemma": "appearance",
+          "level": "고1핵심",
+          "meaning": "외모, 겉모습",
+          "pos": "명사",
+          "tip": "appear(보이다, 나타나다)의 명사형으로 '외모'와 '출현' 두 뜻을 꼭 알아두세요.",
+          "word": "appearance"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "레이철 아주머니가 3년 전 앤을 처음 만났을 때와 달라진 지금의 앤을 보며 마지막에 비유한 꽃은 무엇인가요?",
+      "options": [
+        "커다란 붉은 모란 옆에 놓인 하얀 6월 백합(수선화)",
+        "에이번리 들판에 피어난 노란 민들레와 데이지",
+        "화이트 샌즈 호텔 연회장을 장식한 붉은 장미",
+        "길버트가 창가 책상 위에 몰래 올려둔 보라색 제비꽃"
+      ],
+      "answer": 0,
+      "explanation": "레이철 아주머니는 화려한 미인인 다이애나와 루비 옆에 서면 앤이 오히려 그들을 평범하고 과해 보이게 만든다며, 커다란 붉은 모란 옆의 하얀 6월 백합(수선화)에 비유했어요."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 알맞은 단어는 무엇인가요? \"I’m not the kind of person who refuses to admit a mistake. I did ______ Anne three years ago.\" (나는 3년 전 앤을 잘못 판단했어.)",
+      "options": [
+        "memorize",
+        "misjudge",
+        "hesitate",
+        "deserve"
+      ],
+      "answer": 1,
+      "explanation": "mis-(잘못)와 judge(판단하다)가 합쳐진 misjudge가 '잘못 판단하다, 오해하다'라는 뜻이에요."
+    },
+    {
+      "question": "다음 중 '감정에 휩쓸려 자제력을 잃다'라는 뜻으로, 무디 스퍼전이 '만세!'라고 외쳤을 때 쓰인 숙어는 무엇인가요?",
+      "options": [
+        "find out",
+        "come over",
+        "get carried away",
+        "might as well"
+      ],
+      "answer": 2,
+      "explanation": "carry away(데려가다, 휩쓸다)의 수동 표현인 get carried away는 '감정에 휩쓸려 자제력을 잃다'라는 뜻으로 자주 쓰여요."
+    }
+  ]
+}

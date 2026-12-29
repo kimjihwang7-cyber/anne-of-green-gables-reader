@@ -1,0 +1,1989 @@
+{
+  "chapter": 14,
+  "title_en": "Anne’s Confession",
+  "title_ko": "앤의 고백",
+  "summary_ko": "마릴라의 자수정 브로치가 감쪽같이 사라진 날 밤, 결백을 주장하던 앤이 소풍을 가기 위해 결국 충격적인 자백을 내놓는다.",
+  "paragraphs": [
+    {
+      "en": "On the Monday evening before the picnic, Marilla came downstairs from her bedroom with a worried expression.",
+      "ko": "소풍을 앞둔 월요일 저녁, 마릴라가 걱정스러운 표정을 지으며 방에서 내려왔다.",
+      "vocab": [
+        {
+          "lemma": "worried",
+          "level": "중학필수",
+          "meaning": "걱정스러운",
+          "pos": "형용사",
+          "tip": "사람이나 표정이 걱정스러워 보일 때 써요.",
+          "word": "worried"
+        },
+        {
+          "lemma": "expression",
+          "level": "고1핵심",
+          "meaning": "표정, 표현",
+          "pos": "명사",
+          "tip": "동사 express(표현하다)에서 나온 명사예요.",
+          "word": "expression"
+        }
+      ]
+    },
+    {
+      "en": "Anne was shelling peas at the spotless table and singing \"Nelly of the Hazel Dell\" with great energy, showing off everything Diana had taught her. \"Anne,\" Marilla said, \"have you seen my amethyst brooch? I thought I stuck it in my pincushion after church last night, but I can't find it anywhere.\"",
+      "ko": "앤은 티 하나 없이 깨끗한 식탁에 앉아 완두콩을 까며 다이애나에게 배운 실력을 뽐내듯 힘차게 〈헤이즐 델의 넬리〉를 부르고 있었다. \"앤,\" 마릴라가 말을 꺼냈다. \"혹시 내 자수정 브로치 못 봤니? 어젯밤 교회에 다녀와서 분명 바늘꽂이에 꽂아 둔 것 같은데, 아무리 찾아도 안 보이네.\"",
+      "vocab": [
+        {
+          "lemma": "spotless",
+          "level": "고1핵심",
+          "meaning": "티 하나 없이 깨끗한",
+          "pos": "형용사",
+          "tip": "spot(얼룩) + -less(없는) = 얼룩 하나 없는",
+          "word": "spotless"
+        },
+        {
+          "lemma": "energy",
+          "level": "중학필수",
+          "meaning": "활기, 힘",
+          "pos": "명사",
+          "tip": "with great energy는 '아주 힘차게'라는 뜻이에요.",
+          "word": "energy"
+        },
+        {
+          "lemma": "anywhere",
+          "level": "중학필수",
+          "meaning": "어디에서도",
+          "pos": "부사",
+          "tip": "부정문(can't)에서는 '어디에도 ~않다'로 해석해요.",
+          "word": "anywhere"
+        }
+      ]
+    },
+    {
+      "en": "\"I—I saw it this afternoon while you were out at the Aid Society meeting,\" Anne replied slowly. \"I was walking past your room when I noticed it on the cushion, so I stepped inside to take a closer look.\"",
+      "ko": "\"저… 오늘 오후에 아주머니가 부녀회 모임에 가셨을 때 봤어요.\" 앤이 조금 머뭇거리며 대답했다. \"방 앞을 지나가다가 바늘꽂이 위에 있는 게 보여서, 좀 더 자세히 보려고 잠깐 들어갔거든요.\"",
+      "vocab": [
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "자음+y로 끝나서 과거형이 replied로 바뀌어요.",
+          "word": "replied"
+        },
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 발견하다",
+          "pos": "동사",
+          "tip": "무언가가 눈에 띄어 '알아차리다'라는 뜻으로 독해에 자주 나와요.",
+          "word": "noticed"
+        },
+        {
+          "lemma": "take a closer look",
+          "level": "고1핵심",
+          "meaning": "자세히 살펴보다",
+          "pos": "숙어",
+          "tip": "take a look(보다)에 closer(더 가까운)가 붙은 표현이에요.",
+          "word": "take a closer look"
+        }
+      ]
+    },
+    {
+      "en": "\"Did you touch it?\" Marilla asked strictly.",
+      "ko": "\"만졌니?\" 마릴라가 엄격한 목소리로 물었다.",
+      "vocab": [
+        {
+          "lemma": "touch",
+          "level": "중학필수",
+          "meaning": "만지다",
+          "pos": "동사",
+          "tip": "",
+          "word": "touch"
+        },
+        {
+          "lemma": "strictly",
+          "level": "고1핵심",
+          "meaning": "엄격하게, 단호하게",
+          "pos": "부사",
+          "tip": "형용사 strict(엄격한)에 -ly가 붙은 부사예요.",
+          "word": "strictly"
+        }
+      ]
+    },
+    {
+      "en": "\"Y-e-s,\" Anne admitted. \"I picked it up and pinned it onto my dress just to see how it would look.\"",
+      "ko": "\"네…\" 앤이 시인했다. \"어떤 느낌일지 궁금해서 살짝 집어 들어 옷에 꽂아 봤어요.\"",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "단모음+단자음으로 끝나 과거형에서 t를 하나 더 써요(admitted).",
+          "word": "admitted"
+        },
+        {
+          "lemma": "pick up",
+          "level": "중학필수",
+          "meaning": "집어 들다",
+          "pos": "숙어",
+          "tip": "대명사 it은 반드시 pick과 up 사이에 넣어야 해요.",
+          "word": "picked it up"
+        }
+      ]
+    },
+    {
+      "en": "\"You had no right to do anything like that! It is very wrong for a young girl to interfere with other people's things. First, you shouldn't have gone into my room. Second, you shouldn't have touched a brooch that didn't belong to you. Where did you put it?\"",
+      "ko": "\"네가 그럴 권리는 전혀 없단다! 어린아이가 남의 물건에 함부로 손대는 건 아주 나쁜 버릇이야. 애초에 내 방에 들어가지 말았어야 했고, 둘째로 네 것도 아닌 브로치를 만지지도 말았어야지. 그래, 그걸 어디다 두었니?\"",
+      "vocab": [
+        {
+          "lemma": "right",
+          "level": "중학필수",
+          "meaning": "권리",
+          "pos": "명사",
+          "tip": "have no right to V는 '~할 권리가 전혀 없다'라는 뜻이에요.",
+          "word": "right"
+        },
+        {
+          "lemma": "interfere with",
+          "level": "수능빈출",
+          "meaning": "~을 함부로 건드리다, 간섭하다",
+          "pos": "숙어",
+          "tip": "interfere는 주로 전치사 with나 in과 짝을 이뤄요.",
+          "word": "interfere with"
+        },
+        {
+          "lemma": "belong to",
+          "level": "중학필수",
+          "meaning": "~의 소유이다, ~에 속하다",
+          "pos": "숙어",
+          "tip": "수동태로 쓰지 않는 대표적인 표현이에요.",
+          "word": "belong to"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, I put it right back on the dresser. I didn't wear it for even a minute. Honestly, I didn't mean to cause any trouble, Marilla. I didn't realize it was wrong to go in and try it on, but I understand now. I'll never do it again. That's one good thing about me—I never make the same mistake twice.\"",
+      "ko": "\"아, 화장대 위에 바로 도로 올려뒀어요. 1분도 안 차고 있었는걸요. 정말이지 일부러 말썽을 부리려던 게 아니에요, 마릴라. 들어가서 잠깐 해 보는 게 잘못인지 미처 몰랐는데, 이제는 알겠어요. 다신 안 그럴게요. 그래도 저한테 좋은 점이 하나 있다면, 같은 실수는 두 번 다시 안 한다는 거예요.\"",
+      "vocab": [
+        {
+          "lemma": "dresser",
+          "level": "중학필수",
+          "meaning": "서랍장, 화장대",
+          "pos": "명사",
+          "tip": "옷이나 소품을 넣어 두는 서랍장을 말해요.",
+          "word": "dresser"
+        },
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다",
+          "pos": "동사",
+          "tip": "어떤 사실이나 잘못을 뒤늦게 알아차릴 때 써요.",
+          "word": "realize"
+        },
+        {
+          "lemma": "try on",
+          "level": "중학필수",
+          "meaning": "(옷·장신구 등을) 착용해 보다",
+          "pos": "숙어",
+          "tip": "대명사 it은 try와 on 사이에 와야 자연스러워요.",
+          "word": "try it on"
+        },
+        {
+          "lemma": "mistake",
+          "level": "중학필수",
+          "meaning": "실수, 잘못",
+          "pos": "명사",
+          "tip": "make a mistake는 '실수하다'라는 자주 쓰는 짝꿍 표현이에요.",
+          "word": "mistake"
+        }
+      ]
+    },
+    {
+      "en": "\"You didn't put it back,\" Marilla said firmly. \"The brooch isn't anywhere on the dresser. You must have taken it out of the room or moved it somewhere, Anne.\"",
+      "ko": "\"제자리에 안 갖다 놨더구나.\" 마릴라가 단호하게 말했다. \"화장대 어디에도 브로치가 없어. 네가 방 밖으로 들고 나갔거나 어딘가로 치워 버린 게 틀림없어, 앤.\"",
+      "vocab": [
+        {
+          "lemma": "put back",
+          "level": "중학필수",
+          "meaning": "제자리에 돌려놓다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "put it back"
+        },
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 단단히",
+          "pos": "부사",
+          "tip": "firm(단단한, 단호한)에서 나온 부사예요.",
+          "word": "firmly"
+        },
+        {
+          "lemma": "somewhere",
+          "level": "중학필수",
+          "meaning": "어딘가에",
+          "pos": "부사",
+          "tip": "긍정문에서는 주로 some- 계열(somewhere)을 써요.",
+          "word": "somewhere"
+        }
+      ]
+    },
+    {
+      "en": "\"I really did put it back,\" Anne said quickly—a little too boldly, Marilla thought. \"I can't quite remember whether I stuck it in the pincushion or placed it in the porcelain tray. Still, I am completely certain that I put it back.\"",
+      "ko": "\"정말 제자리에 놓았다니까요!\" 앤이 재빠르게 대답했다. 마릴라가 보기엔 조금 당돌하게 들릴 정도였다. \"바늘꽂이에 꽂았는지 도자기 접시에 올려뒀는지 정확히 기억나진 않아요. 하지만 도로 갖다 놓은 건 백 퍼센트 확실해요.\"",
+      "vocab": [
+        {
+          "lemma": "boldly",
+          "level": "고1핵심",
+          "meaning": "대담하게, 당돌하게",
+          "pos": "부사",
+          "tip": "bold(대담한, 뻔뻔한)에 -ly가 붙은 부사예요.",
+          "word": "boldly"
+        },
+        {
+          "lemma": "place",
+          "level": "중학필수",
+          "meaning": "놓다, 두다",
+          "pos": "동사",
+          "tip": "명사로는 '장소', 동사로는 '놓다'라는 뜻으로 아주 자주 쓰여요.",
+          "word": "placed"
+        },
+        {
+          "lemma": "certain",
+          "level": "중학필수",
+          "meaning": "확신하는, 틀림없는",
+          "pos": "형용사",
+          "tip": "be certain that ~은 '~을 확신하다'라는 뜻이에요.",
+          "word": "certain"
+        }
+      ]
+    },
+    {
+      "en": "\"I'll go and look again,\" said Marilla, trying to be fair. \"If you really put the brooch back, it will still be there. If it isn't, I'll know you didn't—and that's final.\"",
+      "ko": "\"다시 가서 찾아보마.\" 마릴라는 최대한 공정하게 판단하려 애쓰며 말했다. \"네가 정말 브로치를 갖다 놨다면 거기 그대로 있겠지. 만약 없다면 네가 안 갖다 놓은 거고, 그걸로 끝이야!\"",
+      "vocab": [
+        {
+          "lemma": "fair",
+          "level": "중학필수",
+          "meaning": "공정한, 공평한",
+          "pos": "형용사",
+          "tip": "unfair(불공정한)의 반대말로, '공정한'과 '맑은' 뜻이 다 있어요.",
+          "word": "fair"
+        },
+        {
+          "lemma": "final",
+          "level": "중학필수",
+          "meaning": "최종의, 더 이상 바꿀 수 없는",
+          "pos": "형용사",
+          "tip": "That's final은 '그걸로 끝이야, 더 말하지 마'라는 단호한 표현이에요.",
+          "word": "final"
+        }
+      ]
+    },
+    {
+      "en": "Marilla went upstairs and searched her room carefully, checking not only the dresser but every other spot where the brooch could possibly be. However, it was nowhere to be found, so she came back down to the kitchen.",
+      "ko": "마릴라는 위층 방으로 올라가 화장대 위는 물론이고 브로치가 있을 법한 곳을 구석구석 샅샅이 뒤졌다. 하지만 코빼기도 보이지 않았고, 결국 마릴라는 다시 부엌으로 내려왔다.",
+      "vocab": [
+        {
+          "lemma": "search",
+          "level": "중학필수",
+          "meaning": "뒤지다, 찾다",
+          "pos": "동사",
+          "tip": "search + 장소는 '그 장소를 샅샅이 뒤지다'라는 뜻이에요.",
+          "word": "searched"
+        },
+        {
+          "lemma": "possibly",
+          "level": "고1핵심",
+          "meaning": "아마, 혹시라도",
+          "pos": "부사",
+          "tip": "could possibly는 '~일 가능성이 있는'이라는 뉘앙스를 강조해요.",
+          "word": "possibly"
+        },
+        {
+          "lemma": "nowhere",
+          "level": "고1핵심",
+          "meaning": "어디에도 ~없다",
+          "pos": "부사",
+          "tip": "nowhere to be found는 '어디에서도 찾을 수 없다'라는 관용 표현이에요.",
+          "word": "nowhere"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne, the brooch is gone. You admitted yourself that you were the last person to touch it. Now tell me immediately—what did you do with it? Did you take it outside and lose it?\"",
+      "ko": "\"앤, 브로치가 감쪽같이 사라졌어. 마지막으로 만진 사람이 너라는 건 너 스스로도 인정했잖니. 당장 사실대로 말해 봐. 대체 브로치를 어떻게 한 거니? 밖에 들고 나갔다가 잃어버린 거야?\"",
+      "vocab": [
+        {
+          "lemma": "gone",
+          "level": "중학필수",
+          "meaning": "사라진, 없어진",
+          "pos": "형용사",
+          "tip": "be gone은 '가 버리고 없다, 사라졌다'라는 상태를 나타내요.",
+          "word": "gone"
+        },
+        {
+          "lemma": "immediately",
+          "level": "고1핵심",
+          "meaning": "즉시, 당장",
+          "pos": "부사",
+          "tip": "right away, at once와 같은 뜻의 수능 필수 부사예요.",
+          "word": "immediately"
+        },
+        {
+          "lemma": "lose",
+          "level": "중학필수",
+          "meaning": "잃어버리다",
+          "pos": "동사",
+          "tip": "과거형 lost, 명사형 loss와 함께 외워 두세요.",
+          "word": "lose"
+        }
+      ]
+    },
+    {
+      "en": "\"No, I didn't,\" Anne said seriously, looking straight into Marilla's angry eyes. \"I never took the brooch out of your room. That is the absolute truth, even if they took me to the execution block for it—though I'm not quite sure what that is. So there, Marilla.\"",
+      "ko": "\"아니에요, 안 그랬어요!\" 앤이 마릴라의 화난 눈을 똑바로 마주 보며 진지하게 말했다. \"아주머니 방 밖으로 브로치를 들고 나간 적이 절대 없어요. 설령 단두대에 끌려간다고 해도 이건 100퍼센트 진실이에요. 뭐, 단두대가 정확히 뭔지는 잘 모르겠지만요. 암튼 정말이에요, 마릴라.\"",
+      "vocab": [
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "",
+          "word": "seriously"
+        },
+        {
+          "lemma": "straight",
+          "level": "중학필수",
+          "meaning": "똑바로, 곧장",
+          "pos": "부사",
+          "tip": "look straight into는 '눈을 피하지 않고 똑바로 쳐다보다'라는 뜻이에요.",
+          "word": "straight"
+        },
+        {
+          "lemma": "absolute",
+          "level": "고1핵심",
+          "meaning": "절대적인, 완전한",
+          "pos": "형용사",
+          "tip": "부사형 absolutely(절대적으로, 완전히)도 시험에 자주 나와요.",
+          "word": "absolute"
+        }
+      ]
+    },
+    {
+      "en": "Anne only said \"so there\" to emphasize that she was telling the truth, but Marilla misunderstood it as a sign of disrespect.",
+      "ko": "앤이 '암튼 정말이에요'라고 덧붙인 건 그저 자기 말이 진짜임을 강조하려는 뜻이었지만, 마릴라는 그 말을 어른에게 대드는 태도로 오해하고 말았다.",
+      "vocab": [
+        {
+          "lemma": "emphasize",
+          "level": "수능빈출",
+          "meaning": "강조하다",
+          "pos": "동사",
+          "tip": "명사형은 emphasis(강조)이고, 빈칸 추론 지문에 단골로 나와요.",
+          "word": "emphasize"
+        },
+        {
+          "lemma": "misunderstand",
+          "level": "고1핵심",
+          "meaning": "오해하다",
+          "pos": "동사",
+          "tip": "mis-(잘못) + understand(이해하다) = 오해하다.",
+          "word": "misunderstood"
+        },
+        {
+          "lemma": "disrespect",
+          "level": "고1핵심",
+          "meaning": "무례함, 반항",
+          "pos": "명사",
+          "tip": "dis-(반대) + respect(존경) = 무례함.",
+          "word": "disrespect"
+        }
+      ]
+    },
+    {
+      "en": "\"I think you are lying to me, Anne,\" Marilla said sharply. \"In fact, I know you are. Don't say another word unless you are ready to tell the whole truth. Go to your room and stay there until you are ready to confess.\"",
+      "ko": "\"넌 지금 내게 거짓말을 하고 있어, 앤.\" 마릴라가 날카롭게 쏘아붙였다. \"거짓말인 거 다 안다고. 전부 사실대로 말할 준비가 되기 전엔 한 마디도 하지 마. 네 방으로 올라가서 잘못을 자백할 때까지 나오지 말고 거기 있어.\"",
+      "vocab": [
+        {
+          "lemma": "sharply",
+          "level": "고1핵심",
+          "meaning": "날카롭게, 쏘아붙이듯",
+          "pos": "부사",
+          "tip": "sharp(날카로운)에서 나온 부사예요.",
+          "word": "sharply"
+        },
+        {
+          "lemma": "in fact",
+          "level": "중학필수",
+          "meaning": "사실은, 실제로",
+          "pos": "숙어",
+          "tip": "앞 내용을 더 강하게 뒷받침할 때도 쓰여요.",
+          "word": "In fact"
+        },
+        {
+          "lemma": "confess",
+          "level": "고1핵심",
+          "meaning": "고백하다, 자백하다",
+          "pos": "동사",
+          "tip": "명사형은 confession(고백, 자백)이에요.",
+          "word": "confess"
+        }
+      ]
+    },
+    {
+      "en": "\"Should I take the peas with me?\" Anne asked quietly.",
+      "ko": "\"완두콩도 가지고 올라갈까요?\" 앤이 풀이 죽어 조용히 물었다.",
+      "vocab": [
+        {
+          "lemma": "pea",
+          "level": "중학필수",
+          "meaning": "완두콩",
+          "pos": "명사",
+          "tip": "보통 여러 개를 뜻해 복수형 peas로 많이 써요.",
+          "word": "peas"
+        },
+        {
+          "lemma": "quietly",
+          "level": "중학필수",
+          "meaning": "조용히, 얌전하게",
+          "pos": "부사",
+          "tip": "",
+          "word": "quietly"
+        }
+      ]
+    },
+    {
+      "en": "\"No, I'll finish shelling them myself. Just do as I told you.\"",
+      "ko": "\"아니, 나머지는 내가 마저 깔게. 시키는 대로 어서 올라가기나 해.\"",
+      "vocab": [
+        {
+          "lemma": "finish",
+          "level": "중학필수",
+          "meaning": "끝내다, 마치다",
+          "pos": "동사",
+          "tip": "finish 뒤에는 목적어로 동명사(-ing)만 와요(finish shelling).",
+          "word": "finish"
+        },
+        {
+          "lemma": "shell",
+          "level": "고1핵심",
+          "meaning": "(콩·견과류 등의) 껍질을 까다",
+          "pos": "동사",
+          "tip": "명사로는 '껍질, 조개껍데기'지만 동사로 '껍질을 까다'라는 뜻이 있어요.",
+          "word": "shelling"
+        }
+      ]
+    },
+    {
+      "en": "After Anne left, Marilla continued her evening chores with a deeply upset mind. She was worried about her valuable brooch. What if Anne had actually lost it? Even worse, how awful it was for the girl to deny taking it when it seemed so obvious! And she had looked so innocent while doing it!",
+      "ko": "앤이 올라간 뒤에도 마릴라는 잔뜩 심란한 마음으로 저녁 집안일을 이어 갔다. 귀중한 브로치 걱정이 떠나질 않았다. 만약 앤이 진짜로 잃어버렸으면 어쩌지? 게다가 누가 봐도 가져간 게 뻔한데 저렇게 뻔뻔하게 부인하다니, 애가 어쩜 저렇게 못됐을까! 심지어 그 천사 같은 얼굴을 하고서 말이다!",
+      "vocab": [
+        {
+          "lemma": "chore",
+          "level": "고1핵심",
+          "meaning": "집안일, 허드렛일",
+          "pos": "명사",
+          "tip": "설거지나 청소 같은 자잘한 집안일을 말할 때 주로 복수형 chores를 써요.",
+          "word": "chores"
+        },
+        {
+          "lemma": "valuable",
+          "level": "중학필수",
+          "meaning": "값비싼, 귀중한",
+          "pos": "형용사",
+          "tip": "value(가치) + -able = 가치 있는. 반대로 priceless는 '값을 매길 수 없을 만큼 귀중한'이에요!",
+          "word": "valuable"
+        },
+        {
+          "lemma": "deny",
+          "level": "수능빈출",
+          "meaning": "부인하다, 부정하다",
+          "pos": "동사",
+          "tip": "deny 뒤에는 동명사(-ing)가 잘 와요(deny taking).",
+          "word": "deny"
+        },
+        {
+          "lemma": "obvious",
+          "level": "수능빈출",
+          "meaning": "명백한, 뻔한",
+          "pos": "형용사",
+          "tip": "부사형 obviously(분명히)와 함께 독해 필수 어휘예요.",
+          "word": "obvious"
+        }
+      ]
+    },
+    {
+      "en": "\"I wish almost anything else had happened instead,\" Marilla thought as she nervously shelled the peas. \"Of course, I don't think she meant to steal it. She probably just took it to play with or to fuel that wild imagination of hers. Still, it's clear she took it, because nobody else entered my room until I went up tonight. And the brooch is definitely gone. She must have lost it and is now too scared to admit it because she fears being punished. Knowing she tells lies is terrible—even worse than her bad temper. Raising a child you cannot trust is a heavy responsibility. Dishonesty and slyness—that's what she has shown today. Honestly, that upsets me even more than losing the brooch. If she had just told the truth, I wouldn't be nearly as angry.\"",
+      "ko": "'차라리 다른 어떤 일이 일어났더라면 나았을 텐데.' 마릴라는 초조하게 완두콩을 까면서 속으로 생각했다. '물론 애가 그걸 훔칠 생각은 아니었겠지. 그냥 갖고 놀거나 그 엉뚱한 상상력에 맞춰 소품으로 쓰려고 가져갔을 거야. 하지만 애가 가져간 건 분명해. 오늘 밤 내가 올라가기 전까지 내 방에 들어간 사람이 아무도 없었으니까. 그리고 브로치는 틀림없이 없어졌어. 아마 잃어버려 놓고는 혼날까 봐 겁이 나서 솔직히 말 못 하는 거겠지. 거짓말을 하다니 끔찍한 일이야. 화를 버럭 내는 것보다 훨씬 더 나빠. 믿을 수 없는 아이를 집에서 키운다는 건 정말 무거운 책임이구나. 교활함에 거짓말이라니, 오늘 걔가 보여 준 게 바로 그거야. 정말이지 브로치를 잃어버린 것보다 그 사실이 더 속상해. 사실대로만 말했어도 이렇게까지 화가 나진 않았을 텐데.'",
+      "vocab": [
+        {
+          "lemma": "nervously",
+          "level": "중학필수",
+          "meaning": "초조하게, 불안하게",
+          "pos": "부사",
+          "tip": "nervous(긴장한, 불안한)의 부사형이에요.",
+          "word": "nervously"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)의 명사형이에요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "punish",
+          "level": "고1핵심",
+          "meaning": "벌하다, 혼내다",
+          "pos": "동사",
+          "tip": "being punished는 '벌 받는 것(동명사의 수동태)'을 뜻해요.",
+          "word": "punished"
+        },
+        {
+          "lemma": "responsibility",
+          "level": "수능빈출",
+          "meaning": "책임, 책임감",
+          "pos": "명사",
+          "tip": "responsible(책임 있는)의 명사형으로 수능 단골 어휘예요.",
+          "word": "responsibility"
+        }
+      ]
+    },
+    {
+      "en": "Marilla went back to her room several times throughout the evening to search for the brooch, but she found nothing. When she checked on Anne in the east gable at bedtime, nothing changed. Anne insisted she knew nothing about the brooch, which only made Marilla more convinced that she was lying.",
+      "ko": "마릴라는 저녁 내내 몇 번이나 방에 다시 올라가 브로치를 찾아봤지만 허사였다. 잠자리에 들기 전 동쪽 박공방에 들렀을 때도 달라진 건 없었다. 앤은 브로치에 대해 아무것도 모른다고 계속 우겼고, 그럴수록 마릴라는 앤이 거짓말을 하고 있다는 확신만 더 굳어졌다.",
+      "vocab": [
+        {
+          "lemma": "several",
+          "level": "중학필수",
+          "meaning": "몇 번의, 여러 개의",
+          "pos": "형용사",
+          "tip": "",
+          "word": "several"
+        },
+        {
+          "lemma": "insist",
+          "level": "수능빈출",
+          "meaning": "주장하다, 우기다",
+          "pos": "동사",
+          "tip": "자신의 의견을 굽히지 않고 강하게 말할 때 써요.",
+          "word": "insisted"
+        },
+        {
+          "lemma": "convinced",
+          "level": "고1핵심",
+          "meaning": "확신하는",
+          "pos": "형용사",
+          "tip": "be convinced that ~은 '~을 굳게 확신하다'라는 뜻이에요.",
+          "word": "convinced"
+        }
+      ]
+    },
+    {
+      "en": "The next morning, Marilla told Matthew what had happened. Matthew felt deeply confused and troubled. He could not lose trust in Anne so easily, yet he had to admit that the situation looked bad for her.",
+      "ko": "다음 날 아침, 마릴라는 매슈에게 그동안 있었던 일을 털어놓았다. 매슈는 몹시 혼란스럽고 난감했다. 앤에 대한 믿음을 그렇게 쉽게 저버릴 수는 없었지만, 정황이 앤에게 불리하게 돌아가고 있다는 점만은 인정할 수밖에 없었다.",
+      "vocab": [
+        {
+          "lemma": "confused",
+          "level": "중학필수",
+          "meaning": "혼란스러운, 어리둥절한",
+          "pos": "형용사",
+          "tip": "사람이 혼란을 느낄 때는 -ed(confused), 상황이 헷갈릴 때는 -ing(confusing)를 써요.",
+          "word": "confused"
+        },
+        {
+          "lemma": "trust",
+          "level": "중학필수",
+          "meaning": "신뢰, 믿음",
+          "pos": "명사",
+          "tip": "동사로 '믿다, 신뢰하다'로도 자주 쓰여요.",
+          "word": "trust"
+        },
+        {
+          "lemma": "situation",
+          "level": "중학필수",
+          "meaning": "상황, 처지",
+          "pos": "명사",
+          "tip": "",
+          "word": "situation"
+        }
+      ]
+    },
+    {
+      "en": "\"Are you sure it didn't fall down behind the dresser?\" was the only suggestion Matthew could offer.",
+      "ko": "\"서랍장 뒤로 떨어진 게 확실히 아니야?\" 매슈가 내놓을 수 있는 의견이라곤 그뿐이었다.",
+      "vocab": [
+        {
+          "lemma": "suggestion",
+          "level": "고1핵심",
+          "meaning": "제안, 의견",
+          "pos": "명사",
+          "tip": "동사 suggest(제안하다)의 명사형이에요.",
+          "word": "suggestion"
+        },
+        {
+          "lemma": "offer",
+          "level": "중학필수",
+          "meaning": "제시하다, 내놓다",
+          "pos": "동사",
+          "tip": "offer a suggestion은 '의견을 내다'라는 자연스러운 짝꿍 표현이에요.",
+          "word": "offer"
+        }
+      ]
+    },
+    {
+      "en": "\"I moved the dresser, pulled out every drawer, and checked every tiny corner,\" Marilla replied firmly. \"The brooch is gone, and that child took it and lied about it. That is the plain, ugly truth, Matthew Cuthbert, and we just have to face it.\"",
+      "ko": "\"서랍장을 밀어 내고 서랍을 죄다 빼서 구석진 틈새까지 샅샅이 다 뒤져 봤어.\" 마릴라가 딱 잘라 대답했다. \"브로치는 없어졌고, 저 아이가 그걸 가져가서 거짓말을 한 거야. 그게 꾸밈없는 추한 진실이라고, 매슈 커스버트. 이제 우리도 현실을 똑바로 직시해야 해.\"",
+      "vocab": [
+        {
+          "lemma": "drawer",
+          "level": "중학필수",
+          "meaning": "서랍",
+          "pos": "명사",
+          "tip": "draw(당기다) + -er = 당겨서 여는 서랍!",
+          "word": "drawer"
+        },
+        {
+          "lemma": "plain",
+          "level": "고1핵심",
+          "meaning": "분명한, 있는 그대로의",
+          "pos": "형용사",
+          "tip": "'평범한, 무늬 없는' 뜻 외에도 '명백한, 꾸밈없는'이라는 뜻이 있어요.",
+          "word": "plain"
+        },
+        {
+          "lemma": "face",
+          "level": "중학필수",
+          "meaning": "직면하다, 마주하다",
+          "pos": "동사",
+          "tip": "동사로 쓰이면 힘든 현실이나 문제를 '정면으로 마주하다'라는 뜻이 돼요.",
+          "word": "face"
+        }
+      ]
+    },
+    {
+      "en": "\"Well then, what are you going to do about it?\" Matthew asked sadly. Secretly, he felt relieved that Marilla had to handle this problem instead of him. This time, he had no desire to get involved.",
+      "ko": "\"그럼 이제 어쩔 작정이야?\" 매슈가 침울한 목소리로 물었다. 그러면서도 속으로는 이 골치 아픈 일을 자기가 아니라 마릴라가 맡게 되어 내심 안도했다. 이번만큼은 절대 끼어들고 싶지 않았던 것이다.",
+      "vocab": [
+        {
+          "lemma": "relieved",
+          "level": "고1핵심",
+          "meaning": "안도한, 다행으로 여기는",
+          "pos": "형용사",
+          "tip": "동사 relieve(덜어주다)와 명사 relief(안도)도 함께 외워 두세요.",
+          "word": "relieved"
+        },
+        {
+          "lemma": "handle",
+          "level": "고1핵심",
+          "meaning": "다루다, 처리하다",
+          "pos": "동사",
+          "tip": "명사로는 '손잡이', 동사로는 문제나 상황을 '처리하다'예요.",
+          "word": "handle"
+        },
+        {
+          "lemma": "get involved",
+          "level": "수능빈출",
+          "meaning": "끼어들다, 연루되다",
+          "pos": "숙어",
+          "tip": "involve(포함하다, 관련시키다)에서 나온 핵심 숙어예요.",
+          "word": "get involved"
+        }
+      ]
+    },
+    {
+      "en": "\"She'll stay in her room until she confesses,\" Marilla said grimly, remembering how well this method had worked the last time. \"After that, we'll see. Maybe we can still find the brooch if she tells us where she took it. Either way, she'll have to be severely punished, Matthew.\"",
+      "ko": "\"자백할 때까지 방에 가둬 둘 거야.\" 지난번에도 이 방법이 톡톡히 효과를 봤던 걸 떠올리며 마릴라가 냉정하게 말했다. \"그다음 일은 그때 가서 봐야지. 어디로 가져갔는지만 불어 주면 브로치를 찾을 수도 있겠지만, 어쨌든 이번엔 엄하게 혼내야 해, 매슈.\"",
+      "vocab": [
+        {
+          "lemma": "method",
+          "level": "수능빈출",
+          "meaning": "방법, 방식",
+          "pos": "명사",
+          "tip": "way나 approach와 비슷한 뜻으로 글에서 자주 쓰여요.",
+          "word": "method"
+        },
+        {
+          "lemma": "either way",
+          "level": "고1핵심",
+          "meaning": "어느 쪽이든, 어쨌든",
+          "pos": "숙어",
+          "tip": "앞에서 말한 두 가지 경우 중 어느 쪽이더라도 마찬가지라는 뜻이에요.",
+          "word": "Either way"
+        },
+        {
+          "lemma": "severely",
+          "level": "수능빈출",
+          "meaning": "심하게, 엄하게",
+          "pos": "부사",
+          "tip": "형용사 severe(심한, 가혹한)에 -ly가 붙은 부사예요.",
+          "word": "severely"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, you'll have to be the one to punish her,\" Matthew said, reaching for his hat. \"Remember, I have nothing to do with this. You told me to stay out of it yourself.\"",
+      "ko": "\"음, 벌을 주는 건 네가 알아서 해.\" 매슈가 모자를 집어 들며 말했다. \"알다시피 난 이 일에 아무 상관도 없어. 네가 나더러 신경 쓰지 말라고 직접 말했잖니.\"",
+      "vocab": [
+        {
+          "lemma": "reach for",
+          "level": "고1핵심",
+          "meaning": "~을 잡으려고 손을 뻗다",
+          "pos": "숙어",
+          "tip": "reach 뒤에 for가 오면 '~에 손이 닿으려 뻗다'라는 뜻이 돼요.",
+          "word": "reaching for"
+        },
+        {
+          "lemma": "have nothing to do with",
+          "level": "고1핵심",
+          "meaning": "~와 아무 상관이 없다",
+          "pos": "숙어",
+          "tip": "nothing 대신 much, something 등을 넣어 다양하게 응용할 수 있어요.",
+          "word": "have nothing to do with"
+        },
+        {
+          "lemma": "stay out of",
+          "level": "고1핵심",
+          "meaning": "~에 끼어들지 않다, ~에서 빠져 있다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "stay out of"
+        }
+      ]
+    },
+    {
+      "en": "Marilla felt completely abandoned by everyone. She couldn't even ask Mrs. Lynde for advice. She went up to the east gable with a very serious expression, and she came back down looking even grimmer. Anne stubbornly refused to confess and kept insisting that she hadn't taken the brooch. The child had clearly been crying, and Marilla felt a sudden wave of sympathy—though she quickly pushed it aside. By nighttime, Marilla was completely exhausted.",
+      "ko": "마릴라는 세상 모든 사람에게 버림받은 기분이었다. 린드 아주머니한테 조언을 구할 수도 없는 노릇이었다. 아주 심각한 얼굴로 동쪽 박공방에 올라갔던 마릴라는 아까보다 훨씬 더 어두운 표정으로 내려왔다. 앤은 고집스럽게 자백을 거부하며 브로치를 가져가지 않았다는 말만 되풀이했다. 아이가 펑펑 운 흔적이 역력해서 마릴라도 순간 안쓰러운 마음이 들었지만, 애써 그 감정을 눌러 버렸다. 밤이 되자 마릴라는 완전히 기진맥진하고 말았다.",
+      "vocab": [
+        {
+          "lemma": "abandoned",
+          "level": "수능빈출",
+          "meaning": "버림받은, 외면당한",
+          "pos": "형용사",
+          "tip": "동사 abandon(버리다, 포기하다)에서 온 형용사예요.",
+          "word": "abandoned"
+        },
+        {
+          "lemma": "stubbornly",
+          "level": "고1핵심",
+          "meaning": "완고하게, 고집스럽게",
+          "pos": "부사",
+          "tip": "형용사 stubborn(고집 센)에 -ly가 붙은 말이에요.",
+          "word": "stubbornly"
+        },
+        {
+          "lemma": "sympathy",
+          "level": "수능빈출",
+          "meaning": "연민, 동정심",
+          "pos": "명사",
+          "tip": "sym-(함께) + pathy(느낌) = 남의 아픔을 함께 느끼는 마음!",
+          "word": "sympathy"
+        },
+        {
+          "lemma": "exhausted",
+          "level": "수능빈출",
+          "meaning": "기진맥진한, 완전히 지친",
+          "pos": "형용사",
+          "tip": "tired보다 훨씬 강한 '완전히 녹초가 된' 상태를 나타내요.",
+          "word": "exhausted"
+        }
+      ]
+    },
+    {
+      "en": "\"You will stay in this room until you confess, Anne. You had better accept that,\" Marilla said firmly.",
+      "ko": "\"자백할 때까지 이 방에서 한 발짝도 못 나와, 앤. 단단히 각오하는 게 좋을 거야.\" 마릴라가 못을 박듯 말했다.",
+      "vocab": [
+        {
+          "lemma": "had better",
+          "level": "중학필수",
+          "meaning": "~하는 게 좋을 것이다",
+          "pos": "숙어",
+          "tip": "상대에게 강하게 충고하거나 경고할 때 쓰는 표현이에요.",
+          "word": "had better"
+        },
+        {
+          "lemma": "accept",
+          "level": "중학필수",
+          "meaning": "받아들이다",
+          "pos": "동사",
+          "tip": "refuse(거절하다)의 반대말로 자주 비교되어 나와요.",
+          "word": "accept"
+        }
+      ]
+    },
+    {
+      "en": "\"But the picnic is tomorrow, Marilla!\" Anne cried out. \"You won't stop me from going, will you? Could you just let me out for the afternoon? After that, I'll gladly stay in my room for as long as you want. But I really must go to the picnic!\"",
+      "ko": "\"하지만 내일이 소풍날이잖아요, 마릴라!\" 앤이 울먹이며 외쳤다. \"소풍까지 못 가게 막진 않으실 거죠, 네? 오후 동안만 잠깐 내보내 주시면 안 될까요? 다녀와서는 아주머니가 원하시는 만큼 기꺼이 방에 갇혀 있을게요. 하지만 소풍만큼은 꼭 가야 한단 말이에요!\"",
+      "vocab": [
+        {
+          "lemma": "cry out",
+          "level": "중학필수",
+          "meaning": "소리치다, 외치다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "cried out"
+        },
+        {
+          "lemma": "let out",
+          "level": "중학필수",
+          "meaning": "내보내 주다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "let me out"
+        },
+        {
+          "lemma": "gladly",
+          "level": "중학필수",
+          "meaning": "기꺼이, 반갑게",
+          "pos": "부사",
+          "tip": "",
+          "word": "gladly"
+        }
+      ]
+    },
+    {
+      "en": "\"You are not going to any picnic—or anywhere else—until you confess, Anne.\"",
+      "ko": "\"네가 잘못을 실토하기 전엔 소풍이고 뭐고 아무 데도 못 가, 앤.\"",
+      "vocab": [
+        {
+          "lemma": "picnic",
+          "level": "중학필수",
+          "meaning": "소풍, 피크닉",
+          "pos": "명사",
+          "tip": "",
+          "word": "picnic"
+        },
+        {
+          "lemma": "confess",
+          "level": "고1핵심",
+          "meaning": "자백하다, 실토하다",
+          "pos": "동사",
+          "tip": "until + 현재시제가 미래를 대신하고 있어요(시간 부사절).",
+          "word": "confess"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Marilla,\" Anne gasped in shock.",
+      "ko": "\"아, 마릴라…\" 앤이 충격을 받아 숨을 헉 들이쉬었다.",
+      "vocab": [
+        {
+          "lemma": "gasp",
+          "level": "고1핵심",
+          "meaning": "숨을 헐떡이다, 헉 하고 숨을 들이쉬다",
+          "pos": "동사",
+          "tip": "놀라거나 충격을 받아 숨이 턱 막힐 때 쓰는 동사예요.",
+          "word": "gasped"
+        },
+        {
+          "lemma": "in shock",
+          "level": "중학필수",
+          "meaning": "충격에 빠져, 깜짝 놀라서",
+          "pos": "전치사구",
+          "tip": "in + 감정/상태 명사 = '~한 상태로'라는 뜻의 전치사구예요.",
+          "word": "in shock"
+        }
+      ]
+    },
+    {
+      "en": "However, Marilla had already walked out and closed the door behind her.",
+      "ko": "하지만 마릴라는 이미 방을 나가 문을 닫아 버린 뒤였다.",
+      "vocab": [
+        {
+          "lemma": "already",
+          "level": "중학필수",
+          "meaning": "이미, 벌써",
+          "pos": "부사",
+          "tip": "had already walked out은 과거완료(더 먼저 일어난 일)를 강조해요.",
+          "word": "already"
+        },
+        {
+          "lemma": "close",
+          "level": "중학필수",
+          "meaning": "닫다",
+          "pos": "동사",
+          "tip": "",
+          "word": "closed"
+        }
+      ]
+    },
+    {
+      "en": "Wednesday morning dawned bright and clear, as if it had been made specifically for the picnic. Birds sang around Green Gables. The white lilies in the garden sent sweet scents drifting on the gentle breeze through every open door and window, filling the house like a peaceful blessing. Down in the valley, the birch trees waved their branches joyfully, as if waiting for Anne's usual morning greeting from the east gable. However, Anne was not at her window. When Marilla brought up breakfast, she found the girl sitting neatly on her bed—pale and determined, with tightly closed lips and shining eyes.",
+      "ko": "수요일 아침은 마치 소풍날을 위해 일부러 주문해 둔 것처럼 눈부시게 맑고 화창했다. 초록 지붕 집 주변에서는 새들이 지저귀었고, 정원의 하얀 백합들은 산들바람을 타고 문과 창문 틈마다 달콤한 향기를 실어 날라 마치 평화로운 축복처럼 집 안 구석구석을 채웠다. 골짜기 아래 자작나무들은 동쪽 박공방 창가에서 건네는 앤의 아침 인사를 기다리기라도 하듯 즐겁게 가지를 흔들었다. 하지만 앤은 창가에 없었다. 마릴라가 아침 밥상을 들고 올라가 보니, 앤은 새하얗게 질린 얼굴에 단호한 눈빛을 빛내며 입술을 꾹 다문 채 침대 위에 반듯하게 앉아 있었다.",
+      "vocab": [
+        {
+          "lemma": "specifically",
+          "level": "수능빈출",
+          "meaning": "특별히, 딱 맞춰",
+          "pos": "부사",
+          "tip": "specific(특정한, 구체적인)에서 나온 부사예요.",
+          "word": "specifically"
+        },
+        {
+          "lemma": "scent",
+          "level": "고1핵심",
+          "meaning": "향기, 냄새",
+          "pos": "명사",
+          "tip": "꽃이나 바람 등에서 나는 기분 좋은 향기를 뜻해요.",
+          "word": "scents"
+        },
+        {
+          "lemma": "blessing",
+          "level": "고1핵심",
+          "meaning": "축복",
+          "pos": "명사",
+          "tip": "동사 bless(축복하다)의 명사형이에요.",
+          "word": "blessing"
+        },
+        {
+          "lemma": "determined",
+          "level": "수능빈출",
+          "meaning": "단호한, 굳게 결심한",
+          "pos": "형용사",
+          "tip": "be determined to V는 '~하기로 굳게 결심하다'라는 수능 필수 표현이에요.",
+          "word": "determined"
+        }
+      ]
+    },
+    {
+      "en": "\"Marilla, I'm ready to confess.\"",
+      "ko": "\"마릴라, 이제 다 자백할게요.\"",
+      "vocab": [
+        {
+          "lemma": "ready",
+          "level": "중학필수",
+          "meaning": "준비된",
+          "pos": "형용사",
+          "tip": "be ready to V는 '~할 준비가 되어 있다'라는 뜻이에요.",
+          "word": "ready"
+        },
+        {
+          "lemma": "confess",
+          "level": "고1핵심",
+          "meaning": "자백하다, 고백하다",
+          "pos": "동사",
+          "tip": "",
+          "word": "confess"
+        }
+      ]
+    },
+    {
+      "en": "\"Ah!\" Marilla set down her tray. Her plan had worked once again, though this victory felt deeply bitter to her. \"Alright, Anne. Let me hear what you have to say.\"",
+      "ko": "\"그래!\" 마릴라가 쟁반을 내려놓았다. 이번에도 자신의 방법이 통했지만, 이상하게도 이 승리가 몹시 씁쓸하게만 느껴졌다. \"좋아, 앤. 어디 한번 말해 보렴.\"",
+      "vocab": [
+        {
+          "lemma": "set down",
+          "level": "중학필수",
+          "meaning": "내려놓다",
+          "pos": "숙어",
+          "tip": "",
+          "word": "set down"
+        },
+        {
+          "lemma": "victory",
+          "level": "중학필수",
+          "meaning": "승리, 성공",
+          "pos": "명사",
+          "tip": "",
+          "word": "victory"
+        },
+        {
+          "lemma": "bitter",
+          "level": "고1핵심",
+          "meaning": "씁쓸한, (맛이) 쓴",
+          "pos": "형용사",
+          "tip": "음식 맛이 쓸 때뿐 아니라 마음이 아프고 씁쓸할 때도 써요.",
+          "word": "bitter"
+        }
+      ]
+    },
+    {
+      "en": "\"I took the amethyst brooch,\" Anne began, sounding as if she were reciting a memorized speech. \"I took it, just like you said. I didn't plan to steal it when I walked in. However, it looked so gorgeous pinned on my dress that I couldn't resist the temptation. I imagined how thrilling it would be to wear it to Idlewild and pretend I was Lady Cordelia Fitzgerald. It's so much easier to imagine being Lady Cordelia with a real amethyst brooch! Diana and I make necklaces out of wild roseberries, but what are berries compared to real gems? So I took the brooch, thinking I could return it before you got home. I took the long way along the road just to enjoy it a little longer. While crossing the bridge over the Lake of Shining Waters, I unpinned the brooch to admire it again. Oh, how brightly it sparkled in the sunlight! Then, as I leaned over the edge of the bridge, it slipped right through my fingers—like this—and fell down, down, down, sparkling purple in the air, until it sank forever beneath the Lake of Shining Waters. And that's the best confession I can give you, Marilla.\"",
+      "ko": "\"자수정 브로치는 제가 가져갔어요.\" 앤이 마치 달달 외운 대사를 읊조리듯 입을 열었다. \"아주머니 말씀대로 제가 가져간 게 맞아요. 처음 방에 들어갈 땐 훔칠 생각이 아니었어요. 그런데 옷에 꽂아 보니 너무나 눈부시게 아름다워서, 그만 유혹을 이겨 낼 수가 없었단 말이에요. 그걸 달고 아이들와일드에 가서 제가 '코델리아 피츠제럴드 부인'인 척 놀면 얼마나 가슴이 벅찰까 상상해 봤어요. 진짜 자수정 브로치가 있으면 코델리아 부인이 된 상상을 하기가 훨씬 쉬울 것 같았거든요! 다이애나랑 제가 들장미 열매로 목걸이를 만들곤 하지만, 들장미 열매가 진짜 보석에 비할 수 있겠어요? 그래서 아주머니가 오시기 전에 도로 가져다 놓을 생각으로 브로치를 들고 나갔어요. 조금이라도 더 오래 차고 싶어서 일부러 큰길로 빙 돌아서 갔죠. 그리고 반짝이는 호수의 다리를 건널 때, 한 번 더 감상하려고 브로치를 풀었어요. 오, 햇빛 아래에서 브로치가 얼마나 찬란하게 반짝였는지 몰라요! 그런데 다리 난간 너머로 몸을 숙이는 순간, 브로치가 제 손가락 사이로 스르르 미끄러지더니—이렇게요—아래로, 아래로, 보랏빛으로 반짝이며 떨어져서 반짝이는 호수 물속으로 영원히 가라앉아 버렸어요. 제가 할 수 있는 자백은 이게 전부예요, 마릴라.\"",
+      "vocab": [
+        {
+          "lemma": "temptation",
+          "level": "수능빈출",
+          "meaning": "유혹",
+          "pos": "명사",
+          "tip": "동사 tempt(유혹하다)의 명사형이고, resist a temptation은 '유혹을 뿌리치다'예요.",
+          "word": "temptation"
+        },
+        {
+          "lemma": "thrilling",
+          "level": "고1핵심",
+          "meaning": "짜릿한, 가슴 설레는",
+          "pos": "형용사",
+          "tip": "thrill(전율, 설렘)에서 온 형용사예요.",
+          "word": "thrilling"
+        },
+        {
+          "lemma": "admire",
+          "level": "수능빈출",
+          "meaning": "감탄하며 바라보다, 존경하다",
+          "pos": "동사",
+          "tip": "물건이나 풍경에는 '감탄하다', 사람에게는 '존경하다'로 쓰여요.",
+          "word": "admire"
+        },
+        {
+          "lemma": "confession",
+          "level": "고1핵심",
+          "meaning": "고백, 자백",
+          "pos": "명사",
+          "tip": "동사 confess(자백하다)의 명사형이에요.",
+          "word": "confession"
+        }
+      ]
+    },
+    {
+      "en": "Marilla felt hot anger rise up in her heart again. This child had taken and lost her treasured amethyst brooch. Now Anne was sitting there, calmly telling the whole story without showing any guilt or regret at all.",
+      "ko": "마릴라의 가슴속에 다시 뜨거운 화가 치밀어 올랐다. 이 아이가 아끼던 자수정 브로치를 가져가 잃어버려 놓고도, 지금 눈앞에 앉아 죄책감이나 후회하는 기색 하나 없이 태연하게 이야기를 줄줄 읊고 있으니 말이다.",
+      "vocab": [
+        {
+          "lemma": "treasured",
+          "level": "고1핵심",
+          "meaning": "소중히 여기는, 보물 같은",
+          "pos": "형용사",
+          "tip": "treasure(보물, 소중히 여기다)에서 나온 분사형 형용사예요.",
+          "word": "treasured"
+        },
+        {
+          "lemma": "calmly",
+          "level": "중학필수",
+          "meaning": "차분하게, 태연하게",
+          "pos": "부사",
+          "tip": "calm(차분한) + -ly로 만든 부사예요.",
+          "word": "calmly"
+        },
+        {
+          "lemma": "guilt",
+          "level": "수능빈출",
+          "meaning": "죄책감, 유죄",
+          "pos": "명사",
+          "tip": "형용사 guilty(죄책감을 느끼는, 유죄의)와 짝지어 외우세요.",
+          "word": "guilt"
+        },
+        {
+          "lemma": "regret",
+          "level": "고1핵심",
+          "meaning": "후회, 유감",
+          "pos": "명사",
+          "tip": "동사로도 쓰이며 '후회하다'라는 뜻이 있어요.",
+          "word": "regret"
+        }
+      ]
+    },
+    {
+      "en": "“Anne, this is terrible,” Marilla said, trying hard to stay calm. “You are the most wicked girl I have ever heard of.”",
+      "ko": "“앤, 이건 정말 끔찍하구나.” 마릴라는 애써 차분하게 말하려고 하며 입을 열었다. “내가 지금껏 들어본 애 중에 네가 제일 고약하구나.”",
+      "vocab": [
+        {
+          "lemma": "terrible",
+          "level": "중학필수",
+          "meaning": "끔찍한, 심한",
+          "pos": "형용사",
+          "tip": "기분이나 상황이 아주 나쁠 때 자주 쓰는 기본 형용사예요.",
+          "word": "terrible"
+        },
+        {
+          "lemma": "stay calm",
+          "level": "중학필수",
+          "meaning": "침착함을 유지하다",
+          "pos": "숙어",
+          "tip": "stay + 형용사는 '~한 상태를 유지하다'로 해석해요.",
+          "word": "stay calm"
+        },
+        {
+          "lemma": "wicked",
+          "level": "수능빈출",
+          "meaning": "사악한, 고약한",
+          "pos": "형용사",
+          "tip": "동화나 문학에서 심술궂거나 나쁜 성격을 묘사할 때 자주 나와요.",
+          "word": "wicked"
+        }
+      ]
+    },
+    {
+      "en": "“Yes, I suppose I am,” Anne agreed peacefully. “And I know I will have to be punished. It is your duty to punish me, Marilla. Could you please get it over with right away? I would like to go to the picnic with a clear mind.”",
+      "ko": "“네, 그런 것 같아요.” 앤이 태평하게 맞장구를 쳤다. “그리고 제가 벌을 받아야 한다는 것도 알아요. 저한테 벌을 주시는 게 마릴라 아주머니의 의무잖아요. 그러니 지금 당장 벌을 끝내 주시면 안 될까요? 마음 편하게 소풍에 가고 싶거든요.”",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "I suppose...는 '내 생각에는 ~인 것 같다'라는 부드러운 표현이에요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "punish",
+          "level": "고1핵심",
+          "meaning": "벌주다, 처벌하다",
+          "pos": "동사",
+          "tip": "수동태 be punished(벌을 받다) 형태로도 자주 출제돼요.",
+          "word": "punish"
+        },
+        {
+          "lemma": "duty",
+          "level": "고1핵심",
+          "meaning": "의무, 본분",
+          "pos": "명사",
+          "tip": "do one's duty는 '의무를 다하다'라는 뜻이에요.",
+          "word": "duty"
+        },
+        {
+          "lemma": "right away",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "숙어",
+          "tip": "immediately와 같은 뜻의 실용적인 숙어예요.",
+          "word": "right away"
+        }
+      ]
+    },
+    {
+      "en": "“Picnic, indeed! You are not going to any picnic today, Anne Shirley. That will be your punishment. Honestly, it is not even harsh enough for what you have done!”",
+      "ko": "“소풍은 무슨 소풍! 앤 셜리, 넌 오늘 소풍 같은 건 절대 못 간다. 그게 바로 네 벌이야. 솔직히 네가 저지른 일에 비하면 그마저도 한참 가벼운 벌이지!”",
+      "vocab": [
+        {
+          "lemma": "indeed",
+          "level": "고1핵심",
+          "meaning": "정말로, 과연",
+          "pos": "부사",
+          "tip": "상대의 말을 되받아치며 비꼬거나 강조할 때도 쓰여요.",
+          "word": "indeed"
+        },
+        {
+          "lemma": "punishment",
+          "level": "고1핵심",
+          "meaning": "처벌, 벌",
+          "pos": "명사",
+          "tip": "동사 punish에 명사형 접미사 -ment가 붙은 단어예요.",
+          "word": "punishment"
+        },
+        {
+          "lemma": "harsh",
+          "level": "수능빈출",
+          "meaning": "가혹한, 엄한",
+          "pos": "형용사",
+          "tip": "말이나 벌, 기후 등이 매섭고 가혹할 때 자주 쓰이는 수능 필수 어휘예요.",
+          "word": "harsh"
+        }
+      ]
+    },
+    {
+      "en": "“Not go to the picnic!” Anne jumped to her feet and grabbed Marilla’s hand. “But you promised I could go! Oh, Marilla, I have to go to the picnic. That is the only reason I confessed. Punish me any other way you want, just not that! Please, Marilla, let me go. Think about the ice cream! For all I know, I may never get another chance to taste ice cream again.”",
+      "ko": "“소풍에 못 가다니요!” 앤이 벌떡 일어나 마릴라의 손을 꽉 붙잡았다. “하지만 가도 된다고 약속하셨잖아요! 아, 마릴라 아주머니, 저 꼭 소풍에 가야 해요. 그래서 자백한 거란 말이에요. 그거 빼고는 원하시는 대로 아무 벌이나 다 주세요. 제발, 마릴라 아주머니, 소풍 가게 해 주세요. 아이스크림을 생각해 보세요! 제가 평생 아이스크림을 다시 맛볼 기회가 영영 없을지도 모르잖아요!”",
+      "vocab": [
+        {
+          "lemma": "grab",
+          "level": "고1핵심",
+          "meaning": "움켜쥐다, 붙잡다",
+          "pos": "동사",
+          "tip": "단모음+단자음 동사라서 과거형이 grabbed(b 두 번)가 돼요.",
+          "word": "grabbed"
+        },
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속하다",
+          "pos": "동사",
+          "tip": "promise + 사람 + (that)절 구조로 '~에게 ...라고 약속하다'를 나타내요.",
+          "word": "promised"
+        },
+        {
+          "lemma": "confess",
+          "level": "수능빈출",
+          "meaning": "고백하다, 자백하다",
+          "pos": "동사",
+          "tip": "명사형은 confession(고백, 자백)이에요.",
+          "word": "confessed"
+        },
+        {
+          "lemma": "chance",
+          "level": "중학필수",
+          "meaning": "기회, 가능성",
+          "pos": "명사",
+          "tip": "get a chance to + 동사원형 = '~할 기회를 얻다'로 자주 쓰여요.",
+          "word": "chance"
+        }
+      ]
+    },
+    {
+      "en": "Marilla coldly pulled away from Anne’s tight grip. “There is no point in begging, Anne. You are not going to the picnic, and that is final. No, not another word.”",
+      "ko": "마릴라는 매달리는 앤의 손을 냉정하게 떼어 냈다. “애원해 봐야 소용없어, 앤. 넌 소풍에 못 가. 그게 내 마지막 결정이야. 그만, 한마디도 더 하지 마.”",
+      "vocab": [
+        {
+          "lemma": "grip",
+          "level": "고1핵심",
+          "meaning": "꽉 잡음, 손아귀",
+          "pos": "명사",
+          "tip": "동사로 '꽉 잡다'라는 뜻도 있고, 명사로 '잡는 힘, 파악'이라는 뜻도 있어요.",
+          "word": "grip"
+        },
+        {
+          "lemma": "beg",
+          "level": "고1핵심",
+          "meaning": "애원하다, 구걸하다",
+          "pos": "동사",
+          "tip": "there is no point in -ing는 '~해 봐야 소용없다'라는 핵심 구문이에요.",
+          "word": "begging"
+        },
+        {
+          "lemma": "final",
+          "level": "중학필수",
+          "meaning": "최종적인, 마지막의",
+          "pos": "형용사",
+          "tip": "that is final은 '그걸로 끝이야, 번복은 없어'라는 단호한 표현이에요.",
+          "word": "final"
+        }
+      ]
+    },
+    {
+      "en": "Anne realized that Marilla would not change her mind. She pressed her hands together, let out a sharp scream, and threw herself face down on the bed. There she cried and tossed around, completely lost in disappointment and despair.",
+      "ko": "앤은 마릴라의 마음이 절대 움직이지 않으리라는 걸 깨달았다. 앤은 두 손을 꽉 모으고 날카로운 비명을 지르더니, 침대 위로 얼굴을 파묻고 풀썩 쓰러졌다. 그러고는 실망과 절망에 온몸을 내던진 채 엉엉 울며 몸부림쳤다.",
+      "vocab": [
+        {
+          "lemma": "realize",
+          "level": "중학필수",
+          "meaning": "깨닫다, 실현하다",
+          "pos": "동사",
+          "tip": "문맥에 따라 '깨닫다'와 '꿈을 실현하다' 두 가지 뜻이 모두 중요해요.",
+          "word": "realized"
+        },
+        {
+          "lemma": "completely",
+          "level": "고1핵심",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "complete(완전한) + -ly로 강조할 때 자주 쓰여요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망, 낙담",
+          "pos": "명사",
+          "tip": "disappoint(실망시키다)의 명사형이에요.",
+          "word": "disappointment"
+        },
+        {
+          "lemma": "despair",
+          "level": "수능빈출",
+          "meaning": "절망",
+          "pos": "명사",
+          "tip": "『빨간 머리 앤』의 대표 표현인 depths of despair(절망의 구렁텅이)에서도 쓰여요.",
+          "word": "despair"
+        }
+      ]
+    },
+    {
+      "en": "“Goodness gracious!” Marilla gasped, hurrying out of the room. “I truly believe the child is out of her mind. No sensible kid would act like that. Either she is crazy, or she is just plain bad. Oh dear, I am afraid Rachel was right from the start. Still, I have started this job, and I will not turn back now.”",
+      "ko": "“세상에 맙소사!” 마릴라는 숨이 턱 막혀 허둥지둥 방을 빠져나왔다. “저 애가 제정신이 아닌 게 틀림없어. 멀쩡한 애라면 저렇게 행동할 리가 없지. 미친 게 아니라면 그야말로 못돼먹은 거라고. 아이고, 아무래도 레이철 말이 처음부터 맞았던 것 같네. 하지만 이미 시작한 일, 이제 와서 뒤돌아보지는 않겠어.”",
+      "vocab": [
+        {
+          "lemma": "gasp",
+          "level": "고1핵심",
+          "meaning": "숨이 턱 막히다, 헐떡이다",
+          "pos": "동사",
+          "tip": "놀라거나 충격을 받아 숨을 급히 들이쉴 때 쓰는 동사예요.",
+          "word": "gasped"
+        },
+        {
+          "lemma": "sensible",
+          "level": "수능빈출",
+          "meaning": "분별 있는, 현명한",
+          "pos": "형용사",
+          "tip": "sensitive(민감한)와 철자가 비슷하니 수능 어휘 문제에서 꼭 구분하세요!",
+          "word": "sensible"
+        },
+        {
+          "lemma": "from the start",
+          "level": "중학필수",
+          "meaning": "처음부터",
+          "pos": "숙어",
+          "tip": "from the beginning과 바꿔 쓸 수 있어요.",
+          "word": "from the start"
+        }
+      ]
+    },
+    {
+      "en": "That was a gloomy morning. Marilla worked fiercely all morning. When she ran out of chores, she scrubbed the porch floor and the pantry shelves. Neither the shelves nor the porch actually needed cleaning—but Marilla needed the distraction. Then she went outside and raked the yard.",
+      "ko": "참으로 우울한 아침이었다. 마릴라는 온종일 무서운 기세로 일했다. 할 일이 떨어지자 현관 바닥과 식료품 선반까지 박박 문질러 닦았다. 선반도 현관도 딱히 닦을 필요가 없었지만, 마릴라에게는 머리를 식힐 일거리가 필요했던 것이다. 그 뒤에는 밖으로 나가 마당의 낙엽까지 갈퀴로 쓸어 모았다.",
+      "vocab": [
+        {
+          "lemma": "gloomy",
+          "level": "고1핵심",
+          "meaning": "우울한, 침울한",
+          "pos": "형용사",
+          "tip": "날씨나 분위기가 어둡고 우울할 때 모두 쓰여요.",
+          "word": "gloomy"
+        },
+        {
+          "lemma": "fiercely",
+          "level": "수능빈출",
+          "meaning": "사납게, 맹렬하게",
+          "pos": "부사",
+          "tip": "형용사 fierce(사나운, 격렬한)의 부사형이에요.",
+          "word": "fiercely"
+        },
+        {
+          "lemma": "chore",
+          "level": "고1핵심",
+          "meaning": "집안일, 허드렛일",
+          "pos": "명사",
+          "tip": "보통 복수형 chores로 '일상적인 집안일'을 뜻해요.",
+          "word": "chores"
+        },
+        {
+          "lemma": "distraction",
+          "level": "수능빈출",
+          "meaning": "기분 전환, 주의 산만",
+          "pos": "명사",
+          "tip": "동사 distract(주의를 딴 데로 돌리다)의 명사형이에요.",
+          "word": "distraction"
+        }
+      ]
+    },
+    {
+      "en": "When lunch was ready, Marilla walked to the stairs and called Anne. A tear-stained face appeared, looking down sadly over the railing. “Come down for lunch, Anne,” she called.",
+      "ko": "점심이 다 되자 마릴라는 계단 아래로 가서 앤을 불렀다. 그러자 눈물 자국이 가득한 얼굴이 계단 난간 너머로 처량하게 내려다보았다. “앤, 내려와서 점심 먹어라.”",
+      "vocab": [
+        {
+          "lemma": "appear",
+          "level": "중학필수",
+          "meaning": "나타나다, ~처럼 보이다",
+          "pos": "동사",
+          "tip": "반대말은 disappear(사라지다)예요.",
+          "word": "appeared"
+        },
+        {
+          "lemma": "sadly",
+          "level": "중학필수",
+          "meaning": "슬프게, 유감스럽게도",
+          "pos": "부사",
+          "tip": "sad의 부사형이에요.",
+          "word": "sadly"
+        },
+        {
+          "lemma": "railing",
+          "level": "고1핵심",
+          "meaning": "난간",
+          "pos": "명사",
+          "tip": "계단이나 발코니의 손잡이 난간을 가리켜요.",
+          "word": "railing"
+        }
+      ]
+    },
+    {
+      "en": "“I don’t want any lunch, Marilla,” Anne said between sobs. “I could not swallow a single bite. My heart is broken. Someday, you will feel guilty for breaking it, I suppose, but I forgive you. When that day comes, please remember that I forgave you. Just don’t ask me to eat anything—especially boiled pork and vegetables. Boiled pork and vegetables are so unromantic when someone is in deep sorrow.”",
+      "ko": "“점심 안 먹을래요, 마릴라 아주머니.” 앤이 흐느끼며 말했다. “도저히 아무것도 못 삼키겠어요. 제 마음이 산산조각 났단 말이에요. 언젠가 아주머니도 제 마음을 꺾은 걸 죄책감 느끼실 날이 올 거예요. 하지만 전 아주머니를 용서해요. 그날이 오면 제가 이미 용서했다는 걸 꼭 기억해 주세요. 다만 저한테 뭘 먹으라고만 하지 마세요. 특히 삶은 돼지고기랑 채소 요리는요. 이렇게 깊은 슬픔에 빠졌을 때 삶은 돼지고기와 채소는 너무나 낭만이 없잖아요.”",
+      "vocab": [
+        {
+          "lemma": "swallow",
+          "level": "고1핵심",
+          "meaning": "삼키다",
+          "pos": "동사",
+          "tip": "명사로는 '제비'라는 뜻도 있는 다의어예요.",
+          "word": "swallow"
+        },
+        {
+          "lemma": "forgive",
+          "level": "중학필수",
+          "meaning": "용서하다",
+          "pos": "동사",
+          "tip": "불규칙 변화 forgive - forgave - forgiven을 함께 익혀 두세요.",
+          "word": "forgive"
+        },
+        {
+          "lemma": "especially",
+          "level": "중학필수",
+          "meaning": "특히, 각별히",
+          "pos": "부사",
+          "tip": "특정 대상을 콕 집어 강조할 때 자주 쓰여요.",
+          "word": "especially"
+        },
+        {
+          "lemma": "sorrow",
+          "level": "고1핵심",
+          "meaning": "슬픔, 비애",
+          "pos": "명사",
+          "tip": "형용사는 sorrowful(슬픔에 잠긴)이에요.",
+          "word": "sorrow"
+        }
+      ]
+    },
+    {
+      "en": "Frustrated, Marilla went back to the kitchen and complained all about it to Matthew. Poor Matthew was caught between his sense of fairness and his secret sympathy for Anne, so he felt miserable.",
+      "ko": "화가 머리끝까지 난 마릴라는 부엌으로 돌아와 매슈에게 속상한 일을 한바탕 쏟아 놓았다. 매슈는 옳고 그름을 따지는 마음과 앤을 향한 몰래 품은 동정심 사이에서 이러지도 저러지도 못한 채 좌불안석이었다.",
+      "vocab": [
+        {
+          "lemma": "frustrated",
+          "level": "고1핵심",
+          "meaning": "좌절감을 느끼는, 답답해하는",
+          "pos": "형용사",
+          "tip": "사람의 감정을 나타낼 때는 -ed 형태(frustrated)를 써요.",
+          "word": "Frustrated"
+        },
+        {
+          "lemma": "complain",
+          "level": "고1핵심",
+          "meaning": "불평하다, 하소연하다",
+          "pos": "동사",
+          "tip": "명사형은 complaint(불평, 항의)예요.",
+          "word": "complained"
+        },
+        {
+          "lemma": "sympathy",
+          "level": "수능빈출",
+          "meaning": "동정, 공감",
+          "pos": "명사",
+          "tip": "have sympathy for ~는 '~에 대해 동정심을 느끼다'라는 뜻이에요.",
+          "word": "sympathy"
+        },
+        {
+          "lemma": "miserable",
+          "level": "고1핵심",
+          "meaning": "비참한, 몹시 우울한",
+          "pos": "형용사",
+          "tip": "소설이나 독해 지문에서 극심한 괴로움을 묘사할 때 자주 나와요.",
+          "word": "miserable"
+        }
+      ]
+    },
+    {
+      "en": "“Well now, she should not have taken the brooch or lied about it, Marilla,” Matthew admitted. He stared sadly at his plate of unromantic pork and vegetables, as if he agreed with Anne that it was not food for an emotional crisis. “Still, she is such a little thing—and such an interesting little thing. Isn’t it a bit harsh not to let her go to the picnic when she wanted it so badly?”",
+      "ko": "“음, 물론 앤이 브로치를 가져가거나 거짓말을 하면 안 됐지, 마릴라.” 매슈가 수긍하며 말했다. 그는 마치 앤처럼, 이 음식이 감정적 위기 상황에 영 어울리지 않는다고 생각하기라도 하는 듯 낭만 없는 돼지고기와 채소 접시를 슬프게 내려다보았다. “하지만 저렇게 작은 아인데—참 재밌고 사랑스러운 아이잖소. 저렇게까지 간절히 가고 싶어 하는 소풍을 못 가게 하는 건 좀 너무 모진 거 아니오?”",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "틀린 일이나 사실을 마지못해 인정할 때 자주 쓰여요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "stare",
+          "level": "중학필수",
+          "meaning": "응시하다, 뚫어지게 보다",
+          "pos": "동사",
+          "tip": "stare at ~은 '~을 빤히 쳐다보다'라는 표현이에요.",
+          "word": "stared"
+        },
+        {
+          "lemma": "emotional",
+          "level": "고1핵심",
+          "meaning": "감정적인, 감정의",
+          "pos": "형용사",
+          "tip": "명사 emotion(감정)에 -al이 붙은 형용사예요.",
+          "word": "emotional"
+        },
+        {
+          "lemma": "crisis",
+          "level": "수능빈출",
+          "meaning": "위기, 중대한 고비",
+          "pos": "명사",
+          "tip": "복수형은 crises(위기들)로 불규칙하게 변해요.",
+          "word": "crisis"
+        }
+      ]
+    },
+    {
+      "en": "“Matthew Cuthbert, I am shocked at you! I think I let her off way too easily. And she does not seem to realize how wrong her behavior was—that is what worries me most. If she actually felt sorry, it would not be so bad. You do not seem to realize it either. You keep making excuses for her in your own head—I can tell!”",
+      "ko": "“매슈 커스버트, 오빠한테 정말 실망이네요! 난 오히려 걔를 너무 가볍게 봐줬다고 생각하는데. 앤은 자기가 얼마나 잘못했는지 전혀 깨닫지 못하는 것 같아요. 그게 제일 걱정이라고요. 진심으로 미안해하기라도 했으면 이렇게까지 화나진 않았을 거예요. 오빠도 그걸 모르는 것 같네요. 속으로 계속 걔 편을 들면서 변명거리를 찾고 있잖아요. 내 눈엔 다 보여요!”",
+      "vocab": [
+        {
+          "lemma": "shocked",
+          "level": "중학필수",
+          "meaning": "충격을 받은, 깜짝 놀란",
+          "pos": "형용사",
+          "tip": "be shocked at ~은 '~에 충격을 받다'라는 뜻이에요.",
+          "word": "shocked"
+        },
+        {
+          "lemma": "behavior",
+          "level": "고1핵심",
+          "meaning": "행동, 태도",
+          "pos": "명사",
+          "tip": "동사 behave(행동하다)의 명사형이에요.",
+          "word": "behavior"
+        },
+        {
+          "lemma": "make an excuse",
+          "level": "고1핵심",
+          "meaning": "변명하다",
+          "pos": "숙어",
+          "tip": "excuse는 명사로 '변명', 동사로 '용서하다'라는 뜻이 있어요.",
+          "word": "making excuses"
+        }
+      ]
+    },
+    {
+      "en": "“Well now, she is still so young,” Matthew repeated weakly. “We should be a little patient with her, Marilla. You know nobody ever raised her properly.” “Well, I am raising her right now,” Marilla snapped back. That sharp reply silenced Matthew, even though it did not convince him. Lunch was a very gloomy meal. The only cheerful person at the table was Jerry Buote, the farm boy, and Marilla felt offended by his bright mood.",
+      "ko": "“음, 그래도 아직 너무 어린아이지 않소.” 매슈가 힘없이 되풀이했다. “좀 너그럽게 봐줄 필요도 있어, 마릴라. 쟤가 제대로 된 보살핌을 받고 자란 적이 없잖소.” “그럼 지금 제대로 가르치고 있는 거잖아요.” 마릴라가 톡 쏘아붙였다. 그 따끔한 대꾸에 매슈는 납득하진 못했어도 일단 입을 다물 수밖에 없었다. 그날 점심은 정말이지 침울한 식사였다. 식탁에서 유일하게 밝은 건 일꾼 소년 제리 뷰트뿐이었는데, 마릴라는 그 명랑함마저 자기를 비웃는 것 같아 기분이 상했다.",
+      "vocab": [
+        {
+          "lemma": "patient",
+          "level": "고1핵심",
+          "meaning": "참을성 있는, 인내심 있는",
+          "pos": "형용사",
+          "tip": "명사로는 '환자'라는 뜻도 있으니 문맥으로 구분하세요.",
+          "word": "patient"
+        },
+        {
+          "lemma": "properly",
+          "level": "수능빈출",
+          "meaning": "제대로, 적절하게",
+          "pos": "부사",
+          "tip": "형용사 proper(적절한, 올바른)에서 파생된 부사예요.",
+          "word": "properly"
+        },
+        {
+          "lemma": "convince",
+          "level": "수능빈출",
+          "meaning": "납득시키다, 설득하다",
+          "pos": "동사",
+          "tip": "persuade는 행동하도록 설득, convince는 믿게 납득시키는 뉘앙스예요.",
+          "word": "convince"
+        },
+        {
+          "lemma": "offended",
+          "level": "고1핵심",
+          "meaning": "기분이 상한, 불쾌한",
+          "pos": "형용사",
+          "tip": "동사 offend(기분을 상하게 하다)에서 나온 형용사예요.",
+          "word": "offended"
+        }
+      ]
+    },
+    {
+      "en": "Later, Marilla washed the dishes, prepared the bread dough, and fed the hens. Then she remembered something about her best black lace shawl. When she took it off on Monday afternoon after returning from her women’s club meeting, she had noticed a small tear in the fabric.",
+      "ko": "설거지를 마치고 빵 반죽을 해 둔 뒤 닭들에게 모이까지 주고 나자, 마릴라는 문득 가장 아끼는 검은색 레이스 숄이 생각났다. 월요일 오후 부인회 모임에서 돌아와 숄을 벗을 때, 천에 작은 찢어진 구멍이 나 있던 게 떠올랐던 것이다.",
+      "vocab": [
+        {
+          "lemma": "prepare",
+          "level": "중학필수",
+          "meaning": "준비하다",
+          "pos": "동사",
+          "tip": "명사형은 preparation(준비)이에요.",
+          "word": "prepared"
+        },
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 주목하다",
+          "pos": "동사",
+          "tip": "명사로 '공지, 주목'이라는 뜻도 자주 쓰여요.",
+          "word": "noticed"
+        },
+        {
+          "lemma": "fabric",
+          "level": "고1핵심",
+          "meaning": "천, 직물",
+          "pos": "명사",
+          "tip": "옷감이나 직물 소재를 가리키는 기본 단어예요.",
+          "word": "fabric"
+        }
+      ]
+    },
+    {
+      "en": "She decided to go and fix it. The shawl was packed inside a box in her trunk. As Marilla lifted it out, sunlight shone through the thick vines around the window and hit something stuck in the shawl. It sparkled brightly with flashes of purple light. Marilla grabbed it with a gasp. It was her amethyst brooch, hanging from a thread of lace by its tiny pin!",
+      "ko": "마릴라는 방으로 가서 숄을 꿰매기로 했다. 숄은 트렁크 안 상자에 곱게 들어가 있었다. 마릴라가 숄을 들어 올리는 순간, 창가를 무성하게 감싼 덩굴 사이로 들어온 햇빛이 숄에 걸린 무언가를 환하게 비추었다. 그것은 보랏빛으로 영롱하게 반짝이고 있었다. 마릴라는 숨을 헉 들이쉬며 그것을 움켜쥐었다. 바로 자수정 브로치였다! 브로치 잠금장치가 레이스 실 한 올에 대롱대롱 걸려 있었던 것이다.",
+      "vocab": [
+        {
+          "lemma": "decide",
+          "level": "중학필수",
+          "meaning": "결정하다, 결심하다",
+          "pos": "동사",
+          "tip": "decide + to부정사로 '~하기로 결심하다'를 표현해요.",
+          "word": "decided"
+        },
+        {
+          "lemma": "stuck",
+          "level": "고1핵심",
+          "meaning": "꼼짝 못 하는, 끼어 있는",
+          "pos": "형용사",
+          "tip": "stick(붙다, 찌르다)의 과거분사형으로, be stuck in ~은 '~에 끼다/갇히다'예요.",
+          "word": "stuck"
+        },
+        {
+          "lemma": "sparkle",
+          "level": "고1핵심",
+          "meaning": "반짝이다, 빛나다",
+          "pos": "동사",
+          "tip": "명사형으로 '반짝임, 생동감'이라는 뜻도 있어요.",
+          "word": "sparkled"
+        },
+        {
+          "lemma": "tiny",
+          "level": "중학필수",
+          "meaning": "아주 작은, 자그마한",
+          "pos": "형용사",
+          "tip": "small보다 훨씬 더 작은 느낌을 강조하는 단어예요.",
+          "word": "tiny"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, my goodness,” Marilla said in disbelief. “What is going on here? I thought my brooch was at the bottom of Barry’s Pond, yet here it is, safe and sound! Why on earth did that girl say she took it and lost it? I honestly feel like Green Gables is under a spell. Now I remember! When I took off my shawl on Monday afternoon, I placed it on the dresser for a moment. The brooch must have gotten caught in the lace somehow. Well, I never!”",
+      "ko": "“세상에, 이게 대체 무슨 일이지?” 마릴라가 멍하니 중얼거렸다. “배리의 연못 바닥에 가라앉았을 줄만 알았던 브로치가 여기 멀쩡하게 있잖아! 그 애는 대체 왜 자기가 가져가서 잃어버렸다고 한 거지? 초록 지붕 집에 무슨 마법이라도 걸린 게 틀림없어. 아, 이제 기억난다! 월요일 오후에 숄을 벗어서 잠깐 서랍장 위에 올려뒀었지. 그때 브로치가 어떻게 숄에 걸려 들어갔나 봐. 참 기가 막혀서!”",
+      "vocab": [
+        {
+          "lemma": "disbelief",
+          "level": "수능빈출",
+          "meaning": "불신, 믿을 수 없음",
+          "pos": "명사",
+          "tip": "belief(믿음) 앞에 부정 접두사 dis-가 붙은 말이에요.",
+          "word": "disbelief"
+        },
+        {
+          "lemma": "safe and sound",
+          "level": "고1핵심",
+          "meaning": "무사히, 아무 탈 없이",
+          "pos": "숙어",
+          "tip": "사람이나 물건이 다치거나 망가지지 않고 멀쩡할 때 쓰는 관용구예요.",
+          "word": "safe and sound"
+        },
+        {
+          "lemma": "somehow",
+          "level": "고1핵심",
+          "meaning": "어떻게든, 왠지 모르게",
+          "pos": "부사",
+          "tip": "방법을 정확히 모를 때 '어떻게 해서든/어쩐지'라는 뜻으로 써요.",
+          "word": "somehow"
+        }
+      ]
+    },
+    {
+      "en": "Holding the brooch in her hand, Marilla walked up to the east bedroom. Anne had finally stopped crying and was sitting gloomily beside the window.",
+      "ko": "마릴라는 손에 브로치를 쥔 채 동쪽 다락방으로 올라갔다. 앤은 실컷 울고 난 뒤 창가에 축 처져 앉아 있었다.",
+      "vocab": [
+        {
+          "lemma": "finally",
+          "level": "중학필수",
+          "meaning": "마침내, 결국",
+          "pos": "부사",
+          "tip": "긴 시간이나 과정 끝에 드디어 일이 일어날 때 써요.",
+          "word": "finally"
+        },
+        {
+          "lemma": "gloomily",
+          "level": "고1핵심",
+          "meaning": "우울하게, 침울하게",
+          "pos": "부사",
+          "tip": "gloomy(우울한)의 부사형으로 y를 i로 고치고 -ly를 붙여요.",
+          "word": "gloomily"
+        },
+        {
+          "lemma": "beside",
+          "level": "중학필수",
+          "meaning": "~ 옆에",
+          "pos": "전치사구",
+          "tip": "besides(게다가, ~외에도)와 s 유무를 꼭 구분해야 해요!",
+          "word": "beside"
+        }
+      ]
+    },
+    {
+      "en": "“Anne Shirley,” Marilla said seriously, “I just found my brooch hanging on my black lace shawl. Now I want to know what that made-up story you told me this morning was all about.”",
+      "ko": "“앤 셜리.” 마릴라가 진지한 목소리로 입을 열었다. “방금 내 검은 레이스 숄에 걸려 있던 브로치를 찾았다. 이제 네가 오늘 아침에 나한테 늘어놓은 그 지어낸 이야기가 대체 무슨 뜻이었는지 들어 봐야겠구나.”",
+      "vocab": [
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "형용사 serious(진지한, 심각한)의 부사형이에요.",
+          "word": "seriously"
+        },
+        {
+          "lemma": "hang",
+          "level": "중학필수",
+          "meaning": "매달리다, 걸려 있다",
+          "pos": "동사",
+          "tip": "현재분사로 '매달려 있는'이라는 진행과 상태를 나타내요.",
+          "word": "hanging"
+        },
+        {
+          "lemma": "made-up",
+          "level": "고1핵심",
+          "meaning": "지어낸, 꾸며낸",
+          "pos": "형용사",
+          "tip": "동사구 make up(이야기를 지어내다)에서 나온 복합 형용사예요.",
+          "word": "made-up"
+        }
+      ]
+    },
+    {
+      "en": "“Well, you said you would keep me in my room until I confessed,” Anne answered tiredly. “So I decided to confess because I was determined to go to the picnic. I made up a confession in bed last night and tried to make it as interesting as possible. I even practiced it over and over so I would not forget. But you did not let me go after all, so all my hard work was wasted.”",
+      "ko": "“그야 아주머니가 자백할 때까지 방에 가둬 둔다고 하셨잖아요.” 앤이 지친 목소리로 대답했다. “그래서 어떻게든 소풍에 가려고 자백하기로 결심한 거예요. 어젯밤 침대에 누워서 최대한 재미있는 자백 이야기를 짜냈어요. 잊어버리지 않으려고 몇 번이고 소리 내어 연습까지 했다고요. 그런데도 결국 소풍을 안 보내 주셨으니, 제 고생만 헛수고가 됐잖아요.”",
+      "vocab": [
+        {
+          "lemma": "determined",
+          "level": "수능빈출",
+          "meaning": "단단히 결심한, 단호한",
+          "pos": "형용사",
+          "tip": "be determined to + 동사원형 = '~하기로 굳게 결심하다'는 수능 단골 표현이에요.",
+          "word": "determined"
+        },
+        {
+          "lemma": "confession",
+          "level": "수능빈출",
+          "meaning": "고백, 자백",
+          "pos": "명사",
+          "tip": "동사 confess(고백하다)의 명사형이에요.",
+          "word": "confession"
+        },
+        {
+          "lemma": "practice",
+          "level": "중학필수",
+          "meaning": "연습하다",
+          "pos": "동사",
+          "tip": "practice는 뒤에 동명사(-ing)를 목적어로 취하는 동사예요.",
+          "word": "practiced"
+        },
+        {
+          "lemma": "waste",
+          "level": "중학필수",
+          "meaning": "낭비하다, 헛되이 쓰다",
+          "pos": "동사",
+          "tip": "수동태 be wasted는 '허사가 되다, 낭비되다'라는 뜻이에요.",
+          "word": "wasted"
+        }
+      ]
+    },
+    {
+      "en": "Marilla could not help laughing, even though she tried not to. Still, she felt guilty inside. “Anne, you really are amazing! I was wrong—I see that now. I should not have doubted your word when you had never lied to me before. Of course, it was wrong for you to confess to something you did not do. However, I pushed you into it. So if you forgive me, Anne, I will forgive you, and we will call it even. Now hurry up and get ready for the picnic.”",
+      "ko": "마릴라는 참으려 해도 웃음이 터져 나오는 걸 막을 수 없었다. 그러면서도 한편으로는 양심이 찔렸다. “앤, 너 정말 못 말리는 아이구나! 내가 잘못했어—이제야 깨달았단다. 네가 거짓말하는 걸 한 번도 본 적이 없는데 네 말을 의심하지 말았어야 했어. 물론 네가 하지도 않은 일을 했다고 거짓 자백한 것도 옳지 못했지. 하지만 내가 널 그렇게 몰아세웠잖니. 그러니 네가 나를 용서해 준다면, 나도 너를 용서하고 우리 비긴 걸로 하자꾸나. 자, 이제 어서 소풍 갈 준비해!”",
+      "vocab": [
+        {
+          "lemma": "cannot help -ing",
+          "level": "고1핵심",
+          "meaning": "~하지 않을 수 없다",
+          "pos": "숙어",
+          "tip": "cannot help + -ing는 '~할 수밖에 없다'라는 핵심 숙어예요.",
+          "word": "could not help"
+        },
+        {
+          "lemma": "doubt",
+          "level": "고1핵심",
+          "meaning": "의심하다",
+          "pos": "동사",
+          "tip": "철자의 b가 묵음이라 [다우트]로 발음해요.",
+          "word": "doubted"
+        },
+        {
+          "lemma": "get ready",
+          "level": "중학필수",
+          "meaning": "준비하다",
+          "pos": "숙어",
+          "tip": "get ready for ~는 '~을 준비하다'라는 뜻으로 자주 써요.",
+          "word": "get ready"
+        }
+      ]
+    },
+    {
+      "en": "Anne shot up like a rocket. “Oh, Marilla, isn’t it too late?” “No, it is only two o’clock. Everyone has probably just arrived, and they will not eat snacks for another hour. Wash your face, brush your hair, and put on your checkered dress. I will pack a picnic basket for you since we have plenty of baked goods in the house. And I will ask Jerry to hitch up the horse and drive you over to the picnic grounds.”",
+      "ko": "앤이 로켓처럼 벌떡 튀어 올랐다. “어머, 마릴라 아주머니, 벌써 너무 늦지 않았을까요?” “아니, 겨우 두 시란다. 다들 이제 막 모였을 테고, 간식 먹으려면 아직 한 시간이나 남았어. 얼른 세수하고 머리 빗고 체크무늬 원피스 갈아입으렴. 집에 구워 놓은 빵이랑 과자가 많으니 바구니도 꽉 채워 줄게. 제리한테는 마차에 말 매달아서 소풍 장소까지 데려다주라고 할게.”",
+      "vocab": [
+        {
+          "lemma": "probably",
+          "level": "중학필수",
+          "meaning": "아마도",
+          "pos": "부사",
+          "tip": "maybe보다 확신의 정도가 조금 더 높은 편이에요.",
+          "word": "probably"
+        },
+        {
+          "lemma": "arrive",
+          "level": "중학필수",
+          "meaning": "도착하다",
+          "pos": "동사",
+          "tip": "작은 장소에는 arrive at, 큰 도시나 나라에는 arrive in을 써요.",
+          "word": "arrived"
+        },
+        {
+          "lemma": "plenty of",
+          "level": "중학필수",
+          "meaning": "많은, 충분한",
+          "pos": "숙어",
+          "tip": "셀 수 있는 명사와 없는 명사 모두에 쓸 수 있는 편리한 표현이에요.",
+          "word": "plenty of"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Marilla!” Anne exclaimed, rushing over to the washstand. “Five minutes ago, I felt so miserable that I wished I had never been born. And now I would not trade places with an angel!”",
+      "ko": "“아, 마릴라 아주머니!” 앤이 세면대로 날아갈 듯이 달려가며 외쳤다. “5분 전만 해도 너무 비참해서 차라리 태어나지 말았어야 했다고 생각했는데, 지금은 천사하고도 자리를 안 바꿀 거예요!”",
+      "vocab": [
+        {
+          "lemma": "exclaim",
+          "level": "고1핵심",
+          "meaning": "외치다, 감탄하다",
+          "pos": "동사",
+          "tip": "느낌표(!)가 들어간 대사 뒤에서 소설에 아주 자주 등장해요.",
+          "word": "exclaimed"
+        },
+        {
+          "lemma": "rush",
+          "level": "고1핵심",
+          "meaning": "서둘러 가다, 돌진하다",
+          "pos": "동사",
+          "tip": "in a rush는 '서둘러, 급히'라는 숙어예요.",
+          "word": "rushing"
+        },
+        {
+          "lemma": "trade",
+          "level": "중학필수",
+          "meaning": "바꾸다, 교환하다",
+          "pos": "동사",
+          "tip": "trade places with ~는 '~와 처지나 자리를 바꾸다'라는 표현이에요.",
+          "word": "trade"
+        }
+      ]
+    },
+    {
+      "en": "That night, a thoroughly happy and completely exhausted Anne returned to Green Gables. Her pure joy was impossible to put into words.",
+      "ko": "그날 밤, 더할 나위 없이 행복하고 완전히 녹초가 된 앤이 초록 지붕 집으로 돌아왔다. 그 순수한 기쁨은 도저히 말로 다 표현할 수 없을 정도였다.",
+      "vocab": [
+        {
+          "lemma": "thoroughly",
+          "level": "수능빈출",
+          "meaning": "철저하게, 완전히",
+          "pos": "부사",
+          "tip": "though(비록 ~이지만), through(~을 통해), thorough(철저한)의 철자를 헷갈리지 마세요!",
+          "word": "thoroughly"
+        },
+        {
+          "lemma": "exhausted",
+          "level": "수능빈출",
+          "meaning": "기진맥진한, 완전히 지친",
+          "pos": "형용사",
+          "tip": "very tired를 대신해 수능 독해에 정말 자주 나오는 단어예요.",
+          "word": "exhausted"
+        },
+        {
+          "lemma": "impossible",
+          "level": "중학필수",
+          "meaning": "불가능한",
+          "pos": "형용사",
+          "tip": "possible(가능한) 앞에 부정 접두사 im-이 붙어 반대말이 돼요.",
+          "word": "impossible"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Marilla, I had a truly scrumptious time! ‘Scrumptious’ is a new word I learned today from Mary Alice Bell. Isn’t it so expressive? Everything was wonderful. We had a fantastic picnic meal, and then Mr. Harmon Andrews took us rowing on the Lake of Shining Waters—six of us at a time. Oh, and Jane Andrews nearly fell out of the boat! She leaned over to pick water lilies, and if Mr. Andrews had not grabbed her belt just in time, she would have fallen in and probably drowned. I almost wish it had been me! Nearly drowning would have been such a romantic adventure and a thrilling story to tell. And we had ice cream, too! Words cannot describe how good that ice cream was. Marilla, I promise you, it was heavenly.”",
+      "ko": "“아, 마릴라 아주머니, 오늘 정말 ‘기막히게 황홀한(scrumptious)’ 시간을 보냈어요! ‘scrumptious’는 오늘 메리 앨리스 벨한테 들은 새 단어인데, 느낌 진짜 잘 살지 않아요? 모든 게 다 환상적이었어요. 맛있는 간식도 잔뜩 먹고, 그다음엔 하몬 앤드류스 아저씨가 반짝이는 호수에서 여섯 명씩 돌아가며 노 젓는 배도 태워 주셨어요. 아, 그리고 제인 앤드류스가 하마터면 배 밖으로 떨어질 뻔했지 뭐예요! 수련을 따려고 몸을 기울이다가, 아저씨가 아슬아슬하게 허리띠를 딱 낚아채지 않았으면 물에 빠져서 익사할 뻔했어요. 차라리 그게 나였으면 어땠을까 싶기도 해요! 물에 빠질 뻔하다니 얼마나 낭만적인 모험이고, 사람들에게 들려줄 만한 짜릿한 이야기겠어요! 그리고 아이스크림도 먹었어요! 그 아이스크림 맛은 정말 말로 다 설명할 수가 없어요. 마릴라 아주머니, 장담하건대 정말 천국의 맛이었다니까요!”",
+      "vocab": [
+        {
+          "lemma": "expressive",
+          "level": "수능빈출",
+          "meaning": "표현력이 풍부한",
+          "pos": "형용사",
+          "tip": "동사 express(표현하다)에 -ive가 붙은 형용사예요.",
+          "word": "expressive"
+        },
+        {
+          "lemma": "lean",
+          "level": "고1핵심",
+          "meaning": "몸을 기울이다, 기대다",
+          "pos": "동사",
+          "tip": "lean over는 '몸을 앞으로 숙이거나 기울이다'라는 뜻이에요.",
+          "word": "leaned"
+        },
+        {
+          "lemma": "adventure",
+          "level": "중학필수",
+          "meaning": "모험",
+          "pos": "명사",
+          "tip": "형용사 adventurous(모험심이 강한)도 함께 알아두면 좋아요.",
+          "word": "adventure"
+        },
+        {
+          "lemma": "describe",
+          "level": "중학필수",
+          "meaning": "묘사하다, 설명하다",
+          "pos": "동사",
+          "tip": "명사형은 description(묘사, 설명)이에요.",
+          "word": "describe"
+        }
+      ]
+    },
+    {
+      "en": "That evening, Marilla told the whole story to Matthew while mending socks. “I am willing to admit that I made a mistake,” she concluded honestly. “Still, I learned an important lesson. I cannot help laughing when I think about Anne’s ‘confession,’ even though I probably shouldn’t because it was a lie. Somehow, though, it does not seem as bad as the real thing would have been—and anyway, I am responsible for it. That child is hard to understand in some ways. Yet I believe she will turn out fine in the end. And one thing is for sure: no house will ever be boring with her in it.”",
+      "ko": "그날 저녁, 마릴라는 양말을 꿰매며 매슈에게 오늘 있었던 일을 처음부터 끝까지 들려주었다. “내가 실수했다는 걸 기꺼이 인정해요.” 마릴라가 솔직하게 말을 맺었다. “그래도 이번에 중요한 교훈을 하나 배웠어요. 앤의 그 ‘자백’을 생각하면 웃음이 나는 걸 어쩔 수가 없네요. 사실 거짓말이긴 했으니 웃으면 안 되겠지만 말이에요. 그런데도 왠지 진짜 브로치를 잃어버린 것만큼 나쁘게 느껴지진 않고, 어쨌든 내가 자초한 일이기도 하니까요. 저 아이는 어떤 면에선 참 알다가도 모를 애예요. 그래도 결국에는 바르고 괜찮은 아이로 자랄 거라고 믿어요. 그리고 한 가지 확실한 건, 저 애가 있는 집은 절대로 심심할 날이 없을 거라는 거예요.”",
+      "vocab": [
+        {
+          "lemma": "conclude",
+          "level": "수능빈출",
+          "meaning": "결론짓다, 말을 맺다",
+          "pos": "동사",
+          "tip": "명사형은 conclusion(결론)이에요.",
+          "word": "concluded"
+        },
+        {
+          "lemma": "responsible",
+          "level": "고1핵심",
+          "meaning": "책임이 있는",
+          "pos": "형용사",
+          "tip": "be responsible for ~는 '~에 대해 책임이 있다'라는 필수 숙어예요.",
+          "word": "responsible"
+        },
+        {
+          "lemma": "turn out",
+          "level": "수능빈출",
+          "meaning": "(~인 것으로) 드러나다, 결국 ~되다",
+          "pos": "숙어",
+          "tip": "이야기의 결말을 말할 때 수능 독해에서 아주 자주 나와요.",
+          "word": "turn out"
+        },
+        {
+          "lemma": "boring",
+          "level": "중학필수",
+          "meaning": "지루한, 재미없는",
+          "pos": "형용사",
+          "tip": "상황이 지루함을 줄 때는 -ing(boring), 사람이 지루함을 느낄 때는 -ed(bored)를 써요.",
+          "word": "boring"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "마릴라가 잃어버린 줄 알았던 자수정 브로치를 결국 어디에서 찾았나요?",
+      "options": [
+        "배리의 연못 바닥",
+        "검은색 레이스 숄의 실 올",
+        "앤의 다락방 침대 밑",
+        "부엌의 식료품 선반 위"
+      ],
+      "answer": 1,
+      "explanation": "마릴라가 찢어진 곳을 꿰매려고 검은색 레이스 숄을 꺼냈을 때, 숄의 레이스 실에 브로치 잠금장치가 걸려 있는 것을 발견했어요."
+    },
+    {
+      "question": "다음 중 '완전히 지친, 기진맥진한'이라는 뜻으로 very tired 대신 독해에 자주 쓰이는 단어는 무엇일까요?",
+      "options": [
+        "sensible",
+        "exhausted",
+        "expressive",
+        "miserable"
+      ],
+      "answer": 1,
+      "explanation": "exhausted는 '기진맥진한, 녹초가 된'이라는 뜻의 수능 빈출 형용사예요. sensible은 '분별 있는', expressive는 '표현력이 풍부한', miserable은 '비참한'이라는 뜻입니다."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 가장 알맞은 표현은? \"Anne was ______ to go to the picnic, so she made up a confession.\" (앤은 소풍에 가기로 굳게 결심해서 거짓 자백을 지어냈다.)",
+      "options": [
+        "exhausted",
+        "offended",
+        "determined",
+        "doubted"
+      ],
+      "answer": 2,
+      "explanation": "be determined to + 동사원형은 '~하기로 단단히 결심하다'라는 뜻의 핵심 표현이에요."
+    }
+  ]
+}

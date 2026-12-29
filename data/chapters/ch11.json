@@ -1,0 +1,557 @@
+{
+  "chapter": 11,
+  "title_en": "Anne’s Impressions of Sunday-school",
+  "title_ko": "앤의 엉뚱한 첫 주일학교 방문기",
+  "summary_ko": "퍼프 소매 하나 없는 밋밋한 새 옷에 실망한 앤이 들꽃 화관을 쓰고 난생처음 에이번리 주일학교에 출격해 마릴라의 속마음까지 대변해 버립니다!",
+  "paragraphs": [
+    {
+      "en": "“Well, how do you like them?” Marilla asked. Anne stood in the gable room, looking seriously at three new dresses spread out on the bed. One was dull brown cotton that Marilla had bought from a traveling seller last summer because it looked sturdy. Another was black-and-white checkered fabric she had picked up at a discount table in the winter. The third was a stiff, ugly blue print she had purchased that week at a Carmody store. Marilla had sewn them all herself in the exact same plain style, with tight waists and very tight sleeves.",
+      "ko": "“자, 옷은 마음에 드니?” 마릴라가 물었다. 앤은 박공방에 서서 침대 위에 펼쳐진 새 원피스 세 벌을 진지하게 내려다보았다. 한 벌은 마릴라가 작년 여름에 튼튼해 보여서 떠돌이 상인에게 산 칙칙한 갈색 면 원피스였다. 또 한 벌은 겨울에 할인 매대에서 주워 온 흑백 체크무늬 천으로 만든 옷이었다. 나머지 한 벌은 이번 주에 카모디 가게에서 사 온 뻣뻣하고 못생긴 파란색 무늬 원피스였다. 마릴라는 이 세 벌을 죄다 똑같은 스타일로 직접 꿰매 만들었다. 아무 장식 없이 허리는 꽉 조이고 소매까지 꽉 끼는 아주 밋밋한 디자인이었다.",
+      "vocab": [
+        {
+          "lemma": "spread out",
+          "level": "중학필수",
+          "meaning": "펼쳐 놓다, 널려 있다",
+          "pos": "숙어",
+          "tip": "여기서는 과거분사(p.p.)로 쓰여 앞의 dresses를 '펼쳐져 있는'이라고 꾸며 줘요.",
+          "word": "spread out"
+        },
+        {
+          "lemma": "sturdy",
+          "level": "고1핵심",
+          "meaning": "튼튼한, 견고한",
+          "pos": "형용사",
+          "tip": "옷감이나 물건이 쉽게 망가지지 않고 튼튼할 때 자주 써요.",
+          "word": "sturdy"
+        },
+        {
+          "lemma": "discount",
+          "level": "중학필수",
+          "meaning": "할인",
+          "pos": "명사",
+          "tip": "discount table은 '할인 판매대'를 뜻해요.",
+          "word": "discount"
+        },
+        {
+          "lemma": "purchase",
+          "level": "수능빈출",
+          "meaning": "구입하다, 구매하다",
+          "pos": "동사",
+          "tip": "buy보다 조금 더 격식 있는 표현으로 수능 독해에 단골로 나와요.",
+          "word": "purchased"
+        }
+      ]
+    },
+    {
+      "en": "“I’ll imagine that I like them,” Anne said seriously. Marilla looked offended. “I don’t want you to imagine it! Oh, I can tell you don’t like the dresses. What is wrong with them? Aren’t they neat, clean, and new?” “Yes,” Anne replied. “Then why don’t you like them?” Marilla asked. “They’re—they’re not—pretty,” Anne admitted reluctantly.",
+      "ko": "“마음에 든다고 상상해 볼게요.” 앤이 진지하게 대답했다. 마릴라는 기분이 상한 눈치였다. “상상하길 바란 게 아니란다! 딱 보니 옷이 마음에 안 드는구나. 도대체 뭐가 문제니? 단정하고 깨끗하고 새것이지 않니?” “네.” 앤이 대답했다. “그런데 왜 마음에 안 든다는 거냐?” 마릴라가 물었다. “그게… 예, 예쁘지가 않아요.” 앤이 마지못해 털어놓았다.",
+      "vocab": [
+        {
+          "lemma": "offend",
+          "level": "고1핵심",
+          "meaning": "기분이 상한, 불쾌해하는",
+          "pos": "형용사",
+          "tip": "look/feel offended는 '기분 상한 표정을 짓다/불쾌해하다'라는 뜻이에요.",
+          "word": "offended"
+        },
+        {
+          "lemma": "neat",
+          "level": "중학필수",
+          "meaning": "단정한, 깔끔한",
+          "pos": "형용사",
+          "tip": "방이나 옷차림이 반듯하고 깔끔할 때 자주 써요.",
+          "word": "neat"
+        },
+        {
+          "lemma": "reluctantly",
+          "level": "수능빈출",
+          "meaning": "마지못해, 내키지 않는 듯이",
+          "pos": "부사",
+          "tip": "형용사 reluctant(꺼리는)에 -ly가 붙은 형태예요. 반대말은 willingly(기꺼이)!",
+          "word": "reluctantly"
+        }
+      ]
+    },
+    {
+      "en": "“Pretty!” Marilla snorted. “I didn’t waste my energy getting pretty dresses for you. I don’t believe in encouraging vanity, Anne, and I’ll tell you that right away. These are practical, durable dresses without any fancy lace or ribbons, and they are all you’ll get this summer. The brown and blue ones will do for school later, and the black-and-white one is for church and Sunday-school. I expect you to keep them neat and never tear them. You should be grateful to get anything at all after those tight, worn-out rags you used to wear.”",
+      "ko": "“예쁘다니!” 마릴라가 콧방귀를 뀌었다. “네 예쁜 옷이나 구해 주려고 진을 뺀 줄 아니. 난 허영심을 부추기는 건 딱 질색이란다, 앤. 지금 확실히 말해 두지. 이건 레이스나 리본 같은 거추장스러운 장식 하나 없이 실용적이고 오래 입는 옷들이고, 올여름 네가 입을 옷은 이게 전부야. 갈색이랑 파란색 옷은 나중에 학교 갈 때 입고, 흑백 체크 원피스는 교회랑 주일학교 갈 때 입으렴. 찢어먹지 말고 깔끔하게 잘 입고 다니길 바란다. 전에 입고 다니던 그 낡고 꽉 끼는 누더기들에 비하면 뭐든 감사하게 생각해야지.”",
+      "vocab": [
+        {
+          "lemma": "encourage",
+          "level": "고1핵심",
+          "meaning": "부추기다, 장려하다",
+          "pos": "동사",
+          "tip": "보통 '격려하다'로 쓰이지만, 여기서는 나쁜 마음이나 습관을 '부추기다'라는 뜻이에요.",
+          "word": "encouraging"
+        },
+        {
+          "lemma": "practical",
+          "level": "고1핵심",
+          "meaning": "실용적인",
+          "pos": "형용사",
+          "tip": "겉만 화려한 게 아니라 실제로 쓰고 입기에 편하고 쓸모 있다는 뜻이에요.",
+          "word": "practical"
+        },
+        {
+          "lemma": "grateful",
+          "level": "중학필수",
+          "meaning": "감사하는",
+          "pos": "형용사",
+          "tip": "thankful과 비슷한 뜻으로, be grateful to + 동사원형/사람 형태로 자주 나와요.",
+          "word": "grateful"
+        },
+        {
+          "lemma": "worn-out",
+          "level": "고1핵심",
+          "meaning": "다 닳아 빠진, 낡은",
+          "pos": "형용사",
+          "tip": "wear(입다/닳다)의 과거분사 worn에서 온 형용사예요. '지친'이라는 뜻으로도 써요.",
+          "word": "worn-out"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, I really am grateful,” Anne protested. “But I would be ever so much more grateful if you had made just one of them with puffed sleeves. Puffed sleeves are so fashionable now. Just wearing a dress with puffed sleeves would give me such a thrill, Marilla!” “Well, you’ll have to live without your thrill,” Marilla answered. “I didn’t have extra fabric to waste on puffed sleeves. They look ridiculous anyway. I prefer plain, sensible clothes.” “But I’d rather look ridiculous when everyone else does than plain and sensible all by myself,” Anne insisted gloomily.",
+      "ko": "“아, 정말 감사해요.” 앤이 항의하듯 말했다. “하지만 딱 한 벌만이라도 퍼프 소매로 만들어 주셨더라면 훨씬 더 감사했을 거예요. 요즘엔 퍼프 소매가 완전 유행이거든요. 마릴라, 퍼프 소매가 달린 드레스를 입어만 봐도 가슴이 두근거릴 것 같아요!” “글쎄, 그 두근거림 없이도 잘 살아가야 할 거다.” 마릴라가 대꾸했다. “퍼프 소매에 낭비할 여분의 천이 없었어. 어차피 우스꽝스럽게 생겼더구나. 난 깔끔하고 실용적인 옷이 더 좋아.” “하지만 전 혼자만 깔끔하고 실용적으로 보이는 것보다는 남들 다 우스꽝스러워 보일 때 같이 우스꽝스러워 보이는 게 차라리 나아요.” 앤이 시무룩하게 고집을 피웠다.",
+      "vocab": [
+        {
+          "lemma": "protest",
+          "level": "수능빈출",
+          "meaning": "항의하다, 반박하다",
+          "pos": "동사",
+          "tip": "상대방의 말에 억울하거나 동의하지 못해 따질 때 쓰는 동사예요.",
+          "word": "protested"
+        },
+        {
+          "lemma": "fashionable",
+          "level": "중학필수",
+          "meaning": "유행하는, 세련된",
+          "pos": "형용사",
+          "tip": "fashion(유행) + -able(~할 수 있는) = 유행을 따르는, 멋진!",
+          "word": "fashionable"
+        },
+        {
+          "lemma": "ridiculous",
+          "level": "고1핵심",
+          "meaning": "우스꽝스러운, 말도 안 되는",
+          "pos": "형용사",
+          "tip": "독해 지문에서 어이없고 우스꽝스럽다는 필자의 태도를 나타낼 때 자주 등장해요.",
+          "word": "ridiculous"
+        },
+        {
+          "lemma": "gloomily",
+          "level": "고1핵심",
+          "meaning": "우울하게, 시무룩하게",
+          "pos": "부사",
+          "tip": "gloomy(우울한, 어두운)의 부사형이에요.",
+          "word": "gloomily"
+        }
+      ]
+    },
+    {
+      "en": "“Of course you would!” Marilla snapped. “Now, hang those dresses carefully in your closet, and then sit down to study your Sunday-school lesson. I got a lesson booklet from Mr. Bell for you, and you’re going to Sunday-school tomorrow.” Marilla walked downstairs in a very bad mood. Anne pressed her hands together and stared at the dresses. “I really hoped there would be a white one with puffed sleeves,” she whispered with disappointment. “I prayed for one, though I didn’t really expect it. God wouldn’t have time to bother about a little orphan girl’s dress. I knew I had to depend on Marilla for that. Fortunately, I can imagine that one of them is snow-white cotton with lovely lace and triple-puffed sleeves.”",
+      "ko": "“너라면 당연히 그러겠지!” 마릴라가 쏘아붙였다. “자, 그 옷들 옷장에 잘 걸어 두고, 앉아서 주일학교 예습이나 해라. 벨 씨한테 네 교재도 받아 왔으니 내일 주일학교에 갈 거다.” 마릴라는 잔뜩 심통이 난 채 아래층으로 내려가 버렸다. 앤은 두 손을 꼭 맞잡고 원피스들을 바라보았다. “퍼프 소매 달린 하얀 원피스가 한 벌쯤 있기를 정말 바랐는데.” 앤은 실망하며 속삭였다. “하얀 옷을 달라고 기도까지 했지만 사실 기대는 안 했어요. 하느님이 작은 고아 소녀의 드레스 따위에 신경 쓸 시간이 없으실 테니까요. 그건 마릴라한테 기대야 할 일인 줄 알았죠. 그래도 다행히 이 중 한 벌이 사랑스러운 레이스에 퍼프가 세 번이나 들어간 눈처럼 하얀 면 드레스라고 상상할 순 있으니까요.”",
+      "vocab": [
+        {
+          "lemma": "disappointment",
+          "level": "중학필수",
+          "meaning": "실망",
+          "pos": "명사",
+          "tip": "동사 disappoint(실망시키다)의 명사형이에요. with disappointment = 실망하며.",
+          "word": "disappointment"
+        },
+        {
+          "lemma": "depend on",
+          "level": "중학필수",
+          "meaning": "~에 의지하다, ~에 달려 있다",
+          "pos": "숙어",
+          "tip": "rely on, count on과 바꿔 쓸 수 있는 필수 숙어예요.",
+          "word": "depend on"
+        },
+        {
+          "lemma": "fortunately",
+          "level": "중학필수",
+          "meaning": "다행히도",
+          "pos": "부사",
+          "tip": "문장 맨 앞에서 문장 전체를 꾸며 줘요. 반대말은 unfortunately(불행히도)!",
+          "word": "fortunately"
+        }
+      ]
+    },
+    {
+      "en": "The next morning, signs of a terrible headache prevented Marilla from going to Sunday-school with Anne. “You’ll have to walk down and stop by Mrs. Lynde’s house,” she said. “She’ll make sure you get into the right class. Now, mind that you behave yourself properly. Stay for the church service afterward, and ask Mrs. Lynde to show you our family seat. Here is one cent for the collection plate. Don’t stare at people, and don’t fidget. I expect you to tell me the Bible verse when you come home.”",
+      "ko": "다음 날 아침, 마릴라는 지독한 두통 기운 때문에 앤과 함께 주일학교에 갈 수 없었다. “걸어 내려가면서 린드 아주머니 댁에 들러야겠구나.” 마릴라가 말했다. “아주머니가 네가 알맞은 반에 들어가도록 챙겨 주실 거다. 자, 얌전하고 예의 바르게 행동해야 해. 끝나고 예배까지 마저 보고, 린드 아주머니께 우리 가족 자리도 보여 달라고 여쭤보렴. 여기 헌금함에 넣을 1센트 동전이다. 사람들 빤히 쳐다보지 말고, 꼼지락거리지도 마. 집에 오면 오늘 성경 말씀이 뭐였는지 꼭 말해 줘야 한다.”",
+      "vocab": [
+        {
+          "lemma": "prevent",
+          "level": "중학필수",
+          "meaning": "막다, 방해하다",
+          "pos": "동사",
+          "tip": "'prevent A from ~ing (A가 ~하는 것을 막다)' 구문은 내신·수능 0순위예요!",
+          "word": "prevented"
+        },
+        {
+          "lemma": "properly",
+          "level": "고1핵심",
+          "meaning": "제대로, 예의 바르게",
+          "pos": "부사",
+          "tip": "형용사 proper(적절한, 올바른)의 부사형이에요.",
+          "word": "properly"
+        },
+        {
+          "lemma": "stare at",
+          "level": "중학필수",
+          "meaning": "~을 빤히 쳐다보다",
+          "pos": "숙어",
+          "tip": "단순히 보는(look at) 게 아니라 눈을 떼지 않고 뚫어지게 쳐다보는 느낌이에요.",
+          "word": "stare at"
+        }
+      ]
+    },
+    {
+      "en": "Anne set off looking completely neat and proper in her stiff black-and-white dress. Although the dress was long enough, it seemed to highlight every sharp angle of her thin body. Her hat was a small, flat, shiny new sailor hat. Its extreme plainness had deeply disappointed Anne, who had secretly dreamed of ribbons and flowers. However, she soon solved that problem before reaching the main road. Halfway down the lane, she spotted a bright crowd of wind-blown yellow buttercups and gorgeous wild roses. Anne immediately wove them into a thick flower crown and placed it around her hat. Whatever others might think, the result thrilled Anne, and she skipped happily down the road with her pink-and-yellow crowned red head held high.",
+      "ko": "앤은 뻣뻣한 흑백 원피스를 차려입고 더할 나위 없이 단정하고 바른 모습으로 길을 나섰다. 치마 길이는 적당했지만, 깡마른 몸의 각지고 뾰족한 구석구석이 유독 도드라져 보였다. 모자는 작고 납작한 데다 반질반질한 새 세일러 모자였다. 몰래 리본과 꽃 장식을 꿈꾸던 앤은 그 극단적인 밋밋함에 크게 실망한 상태였다. 하지만 큰길에 닿기도 전에 그 문제는 금방 해결되었다. 오솔길 절반쯤 내려갔을 때, 바람에 흔들리는 노란 미나리아재비 꽃 무리와 탐스러운 들장미가 눈에 들어온 것이다. 앤은 즉시 꽃들을 엮어 두툼한 화관을 만들어 모자 둘레에 얹었다. 남들이 뭐라 생각하든 앤은 결과에 몹시 흡족했고, 분홍빛과 노란빛 꽃관을 쓴 빨간 머리를 당당히 치켜든 채 신나게 길을 따라 깡충깡충 걸었다.",
+      "vocab": [
+        {
+          "lemma": "highlight",
+          "level": "고1핵심",
+          "meaning": "두드러지게 하다, 강조하다",
+          "pos": "동사",
+          "tip": "형광펜(highlighter)처럼 어떤 특징을 눈에 띄게 만든다는 뜻이에요.",
+          "word": "highlight"
+        },
+        {
+          "lemma": "extreme",
+          "level": "고1핵심",
+          "meaning": "극단적인, 지나친",
+          "pos": "형용사",
+          "tip": "여기서는 아무 꾸밈도 없는 '극단적인 단조로움(extreme plainness)'을 말해요.",
+          "word": "extreme"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "right away, at once와 같은 뜻으로 독해에서 시간 흐름을 잡을 때 중요해요.",
+          "word": "immediately"
+        },
+        {
+          "lemma": "thrill",
+          "level": "고1핵심",
+          "meaning": "몹시 설레게 하다, 신나게 하다",
+          "pos": "동사",
+          "tip": "감정 동사여서 사람이 신날 때는 thrilled, 사물이 신나게 할 때는 thrilling을 써요.",
+          "word": "thrilled"
+        }
+      ]
+    },
+    {
+      "en": "When Anne arrived at Mrs. Lynde’s house, Mrs. Lynde had already left. Not discouraged at all, Anne walked on to the church alone. On the church porch, she saw a crowd of little girls dressed brightly in white, blue, and pink. Every single one stared with curious eyes at this stranger wearing a giant flower crown. The Avonlea girls had already heard strange stories about Anne. Mrs. Lynde said she had an awful temper, and Jerry Buote, the hired boy at Green Gables, claimed she talked constantly to herself or to trees and flowers like a crazy girl. They stared and whispered to one another behind their lesson booklets. Nobody made a single friendly move—not then, and not later when the opening prayers ended and Anne was placed in Miss Rogerson’s class.",
+      "ko": "린드 아주머니 집에 도착해 보니 아주머니는 이미 떠나고 없었다. 앤은 조금도 기죽지 않고 혼자서 교회를 향해 걸어갔다. 교회 현관에는 하얗고 파랗고 분홍빛 옷을 화사하게 차려입은 여자아이들이 잔뜩 모여 있었다. 아이들은 하나같이 거대한 화관을 쓰고 나타난 낯선 이방인을 호기심 가득한 눈으로 빤히 쳐다보았다. 에이번리 여자아이들은 이미 앤에 대한 이상한 소문을 들은 상태였다. 린드 아주머니는 앤이 성질이 고약하다고 했고, 초록 지붕 집의 일꾼 소년 제리 부오트는 앤이 미친 여자애처럼 혼잣말을 하거나 나무랑 꽃한테 쉴 새 없이 말을 건다고 떠들고 다녔기 때문이다. 아이들은 앤을 훔쳐보며 교재 뒤에서 서로 수군거렸다. 아무도 먼저 다정하게 말을 걸어오지 않았다. 그때도, 그리고 시작 기도가 끝나고 앤이 로저슨 선생님의 반에 들어간 뒤에도 마찬가지였다.",
+      "vocab": [
+        {
+          "lemma": "discourage",
+          "level": "고1핵심",
+          "meaning": "낙담한, 기가 죽은",
+          "pos": "형용사",
+          "tip": "encourage(격려하다)의 반대말! p.p. 형태가 '낙담한'이라는 형용사로 쓰였어요.",
+          "word": "discouraged"
+        },
+        {
+          "lemma": "curious",
+          "level": "중학필수",
+          "meaning": "호기심 많은, 궁금해하는",
+          "pos": "형용사",
+          "tip": "be curious about(~에 대해 궁금해하다) 형태로도 자주 쓰여요.",
+          "word": "curious"
+        },
+        {
+          "lemma": "constantly",
+          "level": "수능빈출",
+          "meaning": "끊임없이, 계속해서",
+          "pos": "부사",
+          "tip": "always보다 '쉴 새 없이 계속'이라는 뉘앙스가 강해요.",
+          "word": "constantly"
+        },
+        {
+          "lemma": "whisper",
+          "level": "중학필수",
+          "meaning": "속삭이다",
+          "pos": "동사",
+          "tip": "명사로 '속삭임'이라는 뜻도 같이 가지고 있어요.",
+          "word": "whispered"
+        }
+      ]
+    },
+    {
+      "en": "Miss Rogerson was a middle-aged woman who had taught Sunday-school for twenty years. Her teaching method was simple: she asked the printed questions from the booklet and looked strictly over the edge at whichever girl she expected to answer. She looked at Anne very often. Thanks to Marilla’s strict practice, Anne answered immediately, though it was doubtful whether she understood much of either the questions or the answers. Anne didn’t think she liked Miss Rogerson, and she felt completely miserable. Every other girl in the class had puffed sleeves. Anne felt that life was truly not worth living without puffed sleeves.",
+      "ko": "로저슨 선생님은 스무 해 동안이나 주일학교를 가르쳐 온 중년 부인이었다. 선생님의 수업 방식은 단순했다. 교재에 인쇄된 질문을 읽고, 대답해야 할 여자아이를 안경 너머로 매섭게 쏘아보는 식이었다. 선생님은 앤을 아주 자주 쳐다보았다. 마릴라가 엄격하게 예습을 시킨 덕분에 앤은 매번 곧바로 대답했지만, 질문이나 대답의 뜻을 제대로 이해하고 있었는지는 의문이었다. 앤은 로저슨 선생님이 별로 마음에 들지 않았고, 기분이 바닥까지 가라앉아 비참했다. 반의 다른 여자아이들은 전부 퍼프 소매를 입고 있었다. 앤은 퍼프 소매 없이는 인생이 정말 살 가치가 없다고 느꼈다.",
+      "vocab": [
+        {
+          "lemma": "method",
+          "level": "중학필수",
+          "meaning": "방법, 방식",
+          "pos": "명사",
+          "tip": "way, approach와 함께 '방법'을 뜻하는 핵심 명사예요.",
+          "word": "method"
+        },
+        {
+          "lemma": "thanks to",
+          "level": "중학필수",
+          "meaning": "~ 덕분에",
+          "pos": "전치사구",
+          "tip": "명사(구) 앞에 붙어 원인이나 도움을 나타내요. 여기서는 약간 익살스럽게 쓰였어요.",
+          "word": "thanks to"
+        },
+        {
+          "lemma": "doubtful",
+          "level": "고1핵심",
+          "meaning": "의심스러운, 확실치 않은",
+          "pos": "형용사",
+          "tip": "doubt(의심) + -ful = 의심스러운. 'it is doubtful whether ~'는 '~인지 의문스럽다'는 자주 나오는 구문이에요.",
+          "word": "doubtful"
+        },
+        {
+          "lemma": "miserable",
+          "level": "고1핵심",
+          "meaning": "비참한, 몹시 우울한",
+          "pos": "형용사",
+          "tip": "단순히 sad보다 훨씬 처참하고 서러운 기분을 나타낼 때 써요.",
+          "word": "miserable"
+        }
+      ]
+    },
+    {
+      "en": "“Well, how did you like Sunday-school?” Marilla asked when Anne came home. Because her flower crown had wilted, Anne had thrown it away in the lane, so Marilla did not find out about it for a while. “I didn’t like it at all. It was awful,” Anne said. “Anne Shirley!” Marilla scolded. Anne sat down in the rocking chair with a long sigh, kissed one of Bonny’s leaves, and waved to a blooming fuchsia flower. “They might have felt lonely while I was away,” she explained. “Now, about Sunday-school. I behaved well, just as you told me. Mrs. Lynde was gone, so I walked right in by myself. I sat in the corner of a bench by the window during the opening prayers. Mr. Bell gave an awfully long prayer. I would have grown terribly tired before he finished if I hadn’t sat by that window. But it looked right out onto the Lake of Shining Waters, so I gazed at the lake and imagined all kinds of wonderful things.”",
+      "ko": "“그래서, 주일학교는 어땠니?” 앤이 집에 돌아오자 마릴라가 물었다. 화관이 시드는 바람에 앤이 길가에 버리고 온 터라, 마릴라는 당분간 그 사건을 모르고 넘어갈 수 있었다. “조금도 좋지 않았어요. 끔찍했어요.” 앤이 말했다. “앤 셜리!” 마릴라가 꾸짖었다. 앤은 긴 한숨을 쉬며 흔들의자에 털썩 앉아 화분 보니의 이파리에 뽀뽀를 하고, 활짝 핀 푸크시아 꽃에게도 손을 흔들어 주었다. “제가 없는 동안 외로웠을지도 모르니까요.” 앤이 설명했다. “자, 이제 주일학교 얘기 해 드릴게요. 마릴라가 시킨 대로 얌전히 행동했어요. 린드 아주머니는 이미 가시고 없어서 혼자 곧장 들어갔죠. 시작 기도를 하는 동안에는 다른 아이들과 함께 창가 긴 의자 구석에 앉았어요. 벨 씨가 어찌나 기도를 길게 하시는지! 그 창가에 앉지 않았더라면 기도가 끝나기도 전에 지쳐 쓰러졌을 거예요. 다행히 창밖으로 ‘반짝이는 물의 호수’가 바로 내다보여서, 호수를 넋 놓고 바라보며 온갖 멋진 상상을 다 했어요.”",
+      "vocab": [
+        {
+          "lemma": "awful",
+          "level": "중학필수",
+          "meaning": "끔찍한, 지독한",
+          "pos": "형용사",
+          "tip": "기분이 나쁘거나 아주 싫을 때 쓰는 구어체 형용사예요.",
+          "word": "awful"
+        },
+        {
+          "lemma": "sigh",
+          "level": "고1핵심",
+          "meaning": "한숨",
+          "pos": "명사",
+          "tip": "take/give a deep sigh(깊은 한숨을 쉬다)로도 많이 쓰이고 동사로도 쓰여요.",
+          "word": "sigh"
+        },
+        {
+          "lemma": "behave",
+          "level": "중학필수",
+          "meaning": "행동하다, 예의 바르게 굴다",
+          "pos": "동사",
+          "tip": "behave well이라고 하면 '착하게/예의 바르게 행동하다'라는 뜻이 돼요.",
+          "word": "behaved"
+        },
+        {
+          "lemma": "gaze",
+          "level": "고1핵심",
+          "meaning": "뚫어지게 바라보다, 응시하다",
+          "pos": "동사",
+          "tip": "아름다운 풍경에 넋을 잃고 지그시 바라볼 때 주로 gaze at을 써요.",
+          "word": "gazed"
+        }
+      ]
+    },
+    {
+      "en": "“You shouldn’t have done anything like that,” Marilla replied. “You should have listened to Mr. Bell.” “But he wasn’t talking to me,” Anne protested. “He was talking to God, and he didn’t seem very interested in it himself. I think he felt God was too far away. There was a long row of white birch trees leaning over the lake, and the sunlight shone deep down into the water. Oh, Marilla, it was like a beautiful dream! It thrilled me so much that I whispered, ‘Thank you for it, God,’ two or three times.” “Not out loud, I hope,” Marilla said anxiously. “Oh, no, just under my breath.”",
+      "ko": "“그런 짓을 하면 안 되지.” 마릴라가 대꾸했다. “벨 씨 기도에 귀를 기울였어야지.” “하지만 저한테 말씀하시는 게 아니었는걸요.” 앤이 따졌다. “하느님한테 말씀하시는 거였는데, 본인도 별로 재미없어 보였어요. 하느님이 너무 멀리 계시다고 생각하시는 것 같았거든요. 호수 위로 하얀 자작나무들이 길게 늘어서 있었는데, 햇살이 물속 저 아래, 아주 깊은 곳까지 뚫고 들어갔어요. 아, 마릴라, 정말 아름다운 꿈만 같았어요! 어찌나 가슴이 벅차오르던지, 저도 모르게 ‘하느님, 이걸 주셔서 감사합니다’ 하고 두세 번이나 속삭였답니다.” “설마 큰 소리로 말한 건 아니겠지.” 마릴라가 걱정스럽게 물었다. “아, 아뇨. 그냥 속으로 작게 웅얼거렸을 뿐이에요.”",
+      "vocab": [
+        {
+          "lemma": "lean",
+          "level": "고1핵심",
+          "meaning": "기대다, 기울어지다",
+          "pos": "동사",
+          "tip": "나무가 호수 쪽으로 '기울어져 뻗어 있는' 모습을 생생하게 그려내요.",
+          "word": "leaning"
+        },
+        {
+          "lemma": "anxiously",
+          "level": "중학필수",
+          "meaning": "걱정스럽게, 불안하게",
+          "pos": "부사",
+          "tip": "anxious(불안해하는)의 부사형이에요. 짝꿍 명사는 anxiety(불안)!",
+          "word": "anxiously"
+        },
+        {
+          "lemma": "under one's breath",
+          "level": "수능빈출",
+          "meaning": "작은 소리로, 혼잣말로 속삭여",
+          "pos": "숙어",
+          "tip": "숨소리 아래로 낮게 말한다는 뜻에서 나온 아주 유용한 관용 표현이에요.",
+          "word": "under my breath"
+        }
+      ]
+    },
+    {
+      "en": "“Well, Mr. Bell finally finished, and someone told me to join Miss Rogerson’s class,” Anne continued. “There were nine other girls in it, and they all had puffed sleeves. I tried to imagine mine were puffed, too, but I couldn’t. Why couldn’t I? It was so easy to imagine they were puffed when I was alone in the east gable room, yet it was terribly hard there among girls who had real, genuine puffs.” “You shouldn’t have been thinking about your sleeves in Sunday-school,” said Marilla. “You should have been paying attention to the lesson. I hope you knew the answers.”",
+      "ko": "“아무튼 벨 씨가 드디어 기도를 끝내셔서, 누군가 일러 준 대로 로저슨 선생님 반으로 들어갔어요.” 앤이 말을 이었다. “다른 여자아이가 아홉 명 더 있었는데, 전부 퍼프 소매를 입었더라고요. 제 소매도 퍼프가 달렸다고 상상해 보려 했는데 안 됐어요. 왜 안 됐을까요? 동쪽 박공방에 혼자 있을 땐 퍼프 소매를 상상하는 게 식은 죽 먹기였는데, 진짜 퍼프 소매를 입은 아이들 틈에 끼어 있으니까 그게 정말 너무 어렵더라고요.” “주일학교에서 네 소매 생각이나 하고 있으면 안 되지.” 마릴라가 말했다. “수업 내용에 집중했어야지. 대답은 제대로 알았길 바란다.”",
+      "vocab": [
+        {
+          "lemma": "genuine",
+          "level": "수능빈출",
+          "meaning": "진짜의, 진실한",
+          "pos": "형용사",
+          "tip": "가짜가 아닌 '진짜'라는 뜻으로, 수능에서 real, authentic과 동의어로 자주 나와요.",
+          "word": "genuine"
+        },
+        {
+          "lemma": "pay attention to",
+          "level": "중학필수",
+          "meaning": "~에 집중하다, 주의를 기울이다",
+          "pos": "숙어",
+          "tip": "수업 시간이나 안내문에서 '귀를 기울이고 집중하라'고 할 때 필수 표현이에요.",
+          "word": "paying attention to"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, yes, and I answered lots of questions. Miss Rogerson asked so many! I don’t think it was fair for her to do all the asking. There were lots of things I wanted to ask her, too, but I hesitated because I didn’t think she was a kindred spirit. Then all the other girls recited a Bible poem. She asked if I knew any. I told her I didn’t, but I could recite ‘The Dog at His Master’s Grave’ if she liked. It’s in the Third Royal Reader. It isn’t really a religious poem, but it’s so sad and gloomy that it might as well be. She said it wouldn’t do and told me to memorize the nineteenth Bible poem for next Sunday. I read it over in church afterward, and it’s wonderful! Two lines especially really thrill me: ‘Quick as the slaughtered squadrons fell / In Midian’s evil day.’ I don’t know what ‘squadrons’ or ‘Midian’ means, but it sounds so tragic! I can hardly wait until next Sunday to recite it. I’ll practice it all week.”",
+      "ko": "“아, 네, 질문에도 엄청 많이 대답했어요. 로저슨 선생님이 어찌나 질문을 많이 하시던지! 선생님만 혼자 다 물어보시는 건 불공평한 것 같아요. 저도 선생님께 여쭤보고 싶은 게 정말 많았지만, 마음이 통하는 친구 같은 분이 아닌 것 같아서 망설였어요. 그다음엔 다른 아이들이 다 같이 성경 시를 암송했어요. 선생님께서 저한테도 아는 게 있냐고 물으시더군요. 전 모른다고 했지만, 원하신다면 ‘주인의 무덤 곁을 지킨 개’를 암송할 수 있다고 했어요. 세 번째 왕실 독본에 나오는 시거든요. 진짜 종교 시는 아니지만 너무 슬프고 우울해서 종교 시나 다름없거든요. 선생님은 그건 안 된다면서 다음 주 일요일까지 19번째 성경 시를 외워 오라고 하셨어요. 나중에 예배 시간에 읽어 봤는데 정말 멋지더라고요! 특히 두 구절은 완전 전율이 쫙 돋아요. ‘미디안의 재앙의 날, 도륙당한 부대들이 순식간에 쓰러졌네.’ ‘부대’가 무슨 뜻인지도 모르고 ‘미디안’이 뭔지도 모르지만, 정말 너무나 비극적으로 들리지 않나요! 어서 다음 주 일요일이 와서 암송하고 싶어 죽겠어요. 일주일 내내 연습할 거예요.”",
+      "vocab": [
+        {
+          "lemma": "hesitate",
+          "level": "고1핵심",
+          "meaning": "망설이다, 주저하다",
+          "pos": "동사",
+          "tip": "할까 말까 망설이는 마음을 뜻하며, 뒤에 to부정사를 자주 써요.",
+          "word": "hesitated"
+        },
+        {
+          "lemma": "gloomy",
+          "level": "고1핵심",
+          "meaning": "우울한, 어두컴컴한",
+          "pos": "형용사",
+          "tip": "원작의 어려운 단어 melancholy를 요즘 자주 쓰는 표현으로 바꾼 핵심 단어예요.",
+          "word": "gloomy"
+        },
+        {
+          "lemma": "memorize",
+          "level": "중학필수",
+          "meaning": "암기하다, 외우다",
+          "pos": "동사",
+          "tip": "memory(기억)에 동사를 만드는 -ize가 붙어서 '기억 속에 넣다 → 외우다'가 돼요.",
+          "word": "memorize"
+        },
+        {
+          "lemma": "tragic",
+          "level": "수능빈출",
+          "meaning": "비극적인, 매우 슬픈",
+          "pos": "형용사",
+          "tip": "명사 tragedy(비극)의 형용사형이에요. 반대말은 comic(희극적인)!",
+          "word": "tragic"
+        }
+      ]
+    },
+    {
+      "en": "“After Sunday-school, I asked Miss Rogerson to show me your seat because Mrs. Lynde was too far away. I sat as still as I could. The Bible verse was from Revelation, chapter three, verses two and three. It was a very long verse. If I were a minister, I’d pick short, lively ones. The sermon was awfully long, too. I suppose the minister had to match it to the verse. I didn’t think he was interesting at all. The trouble with him seems to be that he doesn’t have enough imagination. I didn’t listen to him very much. I just let my thoughts wander, and I thought of the most surprising things.”",
+      "ko": "“주일학교가 끝나고 나서 린드 아주머니가 너무 멀리 계셔서 로저슨 선생님께 마릴라 자리를 보여 달라고 부탁했어요. 최대한 꼼짝 않고 가만히 앉아 있었죠. 오늘 성경 말씀은 요한계시록 3장 2절과 3절이었어요. 아주 긴 구절이었어요. 제가 만약 목사님이라면 짧고 귀에 쏙쏙 들어오는 구절을 고를 텐데요. 설교도 끔찍하게 길었어요. 아마 목사님도 말씀 길이에 설교를 맞춰야 했나 봐요. 전 그분이 조금도 재미있지 않았어요. 문제는 그분한테 상상력이 부족하다는 것 같아요. 설교는 별로 귀담아듣지 않았어요. 그저 제 생각들이 이리저리 흘러가도록 내버려 두었더니, 정말 놀라운 생각들이 마구 떠오르더라고요.”",
+      "vocab": [
+        {
+          "lemma": "lively",
+          "level": "중학필수",
+          "meaning": "활기찬, 생생한",
+          "pos": "형용사",
+          "tip": "-ly로 끝나지만 부사가 아니라 형용사예요! friendly, lovely와 같은 패턴이니 조심하세요.",
+          "word": "lively"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)의 명사형으로 앤의 캐릭터를 대표하는 단어예요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "wander",
+          "level": "고1핵심",
+          "meaning": "헤매다, (생각이) 딴 데로 흐르다",
+          "pos": "동사",
+          "tip": "wonder(궁금해하다)와 철자가 비슷해서 시험에 낚시 문제로 자주 나와요!",
+          "word": "wander"
+        }
+      ]
+    },
+    {
+      "en": "Marilla felt helplessly that all of this deserved a strict scolding. Yet she was held back by an obvious fact: some of the things Anne had said—especially about the minister’s sermons and Mr. Bell’s prayers—were the exact thoughts she had secretly held deep in her heart for years without ever saying them aloud. It almost seemed to Marilla that her own secret, unspoken criticisms had suddenly taken living shape right in front of her, speaking through this outspoken little orphan girl.",
+      "ko": "마릴라는 이 모든 이야기가 엄한 꾸중을 들어 마땅하다고 속수무책으로 느꼈다. 하지만 부인할 수 없는 사실 하나가 마릴라의 발목을 잡았다. 앤이 늘어놓은 말들, 특히 목사님의 설교와 벨 씨의 기도에 대한 이야기는 사실 마릴라 자신이 수년 동안 마음속 깊이 몰래 품어 왔으면서도 차마 입 밖으로 내뱉지 못했던 바로 그 생각들이었기 때문이다. 마릴라의 눈에는 입 밖으로 꺼내지 못한 자신의 비밀스러운 비판들이 갑자기 살아 움직이는 모습이 되어, 저 거침없이 말하는 작은 고아 소녀의 입을 빌려 자신을 꾸짖고 있는 것처럼 보일 지경이었다.",
+      "vocab": [
+        {
+          "lemma": "deserve",
+          "level": "수능빈출",
+          "meaning": "~을 받을 만하다, ~할 가치가 있다",
+          "pos": "동사",
+          "tip": "칭찬이든 벌이든 마땅히 받을 자격이 있다는 뜻으로 독해에 아주 중요해요.",
+          "word": "deserved"
+        },
+        {
+          "lemma": "obvious",
+          "level": "고1핵심",
+          "meaning": "명백한, 분명한",
+          "pos": "형용사",
+          "tip": "누가 봐도 뻔히 알 수 있을 만큼 분명할 때 써요. clear와 비슷한 뜻이에요.",
+          "word": "obvious"
+        },
+        {
+          "lemma": "criticism",
+          "level": "수능빈출",
+          "meaning": "비판, 비평",
+          "pos": "명사",
+          "tip": "동사 criticize(비판하다)의 명사형이에요. 여기서는 마음속의 비판적인 생각을 뜻해요.",
+          "word": "criticisms"
+        },
+        {
+          "lemma": "outspoken",
+          "level": "수능빈출",
+          "meaning": "솔직히 말하는, 거침없는",
+          "pos": "형용사",
+          "tip": "out(밖으로) + spoken(말해진) = 속마음을 참지 않고 거침없이 내뱉는 성격을 뜻해요.",
+          "word": "outspoken"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "마릴라가 만들어 준 새 옷을 보고 앤이 가장 아쉬워했던 점은 무엇인가요?",
+      "options": [
+        "치마 길이가 너무 짧았던 것",
+        "어깨에 볼록한 퍼프 소매가 하나도 없었던 것",
+        "모자에 붙일 꽃과 리본 색깔이 촌스러웠던 것",
+        "세 벌 모두 하얀색 천으로 만들어졌던 것"
+      ],
+      "answer": 1,
+      "explanation": "앤은 마릴라가 옷을 만들어 준 것에는 감사해하면서도, 당시 유행하던 볼록한 퍼프 소매(puffed sleeves)가 하나도 없어 몹시 아쉬워했답니다."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 말로 가장 알맞은 것은? \"I felt completely ______ because every other girl in the class had puffed sleeves.\"",
+      "options": [
+        "practical",
+        "fashionable",
+        "miserable",
+        "grateful"
+      ],
+      "answer": 2,
+      "explanation": "다른 아이들이 전부 퍼프 소매를 입고 있는 바람에 앤은 기분이 몹시 처참하고 우울했으므로 '비참한, 몹시 우울한'이라는 뜻의 miserable이 알맞아요."
+    },
+    {
+      "question": "본문 속 숙어 'under my breath'의 뜻으로 알맞은 것은?",
+      "options": [
+        "숨이 찰 정도로 빠르게",
+        "남에게 들리지 않게 작은 소리로",
+        "숨을 크게 들이마시며",
+        "자신감 넘치는 큰 목소리로"
+      ],
+      "answer": 1,
+      "explanation": "under one's breath는 '숨소리 아래로 낮게'라는 뜻에서 나와, 남이 못 듣게 '작은 소리로, 혼잣말로 속삭여'라는 의미를 가져요."
+    }
+  ]
+}

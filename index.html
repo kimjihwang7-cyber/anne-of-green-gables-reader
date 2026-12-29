@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Anne of Green Gables — 빨간머리 앤 수능 브릿지 리더</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="빨간머리 앤">
+  <meta name="theme-color" content="#FAF6EE">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏡</text></svg>">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("aogg-color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content = savedScheme || "light dark";
+      if (savedScheme === "dark" || savedScheme === "light") {
+        document.documentElement.dataset.theme = savedScheme;
+      }
+      const savedPaper = localStorage.getItem("aogg-paper");
+      if (savedPaper) document.documentElement.dataset.paper = savedPaper;
+    } catch (_) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Scroll progress bar (native CSS scroll-driven animation + JS fallback) -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top sticky header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button id="drawer-open" class="icon-btn" type="button" aria-label="목차 열기" aria-expanded="false" aria-controls="chapter-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <button id="chapter-pill" class="chapter-pill" type="button" title="챕터 목록 열기">
+          <span class="pill-badge" id="pill-num">CH 1</span>
+          <span class="pill-title" id="pill-title">로딩 중...</span>
+        </button>
+      </div>
+
+      <div class="topbar-center">
+        <div class="mode-switch" role="group" aria-label="읽기 모드">
+          <button type="button" class="mode-btn active" data-mode="en">영어만</button>
+          <button type="button" class="mode-btn" data-mode="both">한·영</button>
+          <button type="button" class="mode-btn" data-mode="focus">집중</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button id="btn-tts" class="icon-btn" type="button" aria-label="오디오 읽어주기" title="이 챕터 읽어주기">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        </button>
+        <button id="btn-vocab" class="icon-btn badge-btn" type="button" aria-label="내 단어장" title="내 단어장 & 복습">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span id="vocab-count" class="count-dot" hidden>0</span>
+        </button>
+        <button id="btn-settings" class="icon-btn" type="button" aria-label="읽기 설정" title="글자·테마 설정">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile reading mode strip -->
+    <div class="mobile-mode-bar">
+      <div class="mode-switch" role="group" aria-label="읽기 모드">
+        <button type="button" class="mode-btn active" data-mode="en">영어만</button>
+        <button type="button" class="mode-btn" data-mode="both">한·영 같이</button>
+        <button type="button" class="mode-btn" data-mode="focus">집중 카드</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live generation banner (shown only while chapters are still building) -->
+  <div id="build-banner" class="build-banner" hidden>
+    <span id="build-banner-text">전권 변환 진행 중...</span>
+    <button type="button" id="btn-refresh-manifest" class="text-btn">새로고침</button>
+  </div>
+
+  <!-- TTS mini player bar -->
+  <div id="tts-bar" class="tts-bar" hidden>
+    <div class="tts-bar-inner">
+      <button type="button" id="tts-play-toggle" class="tts-ctrl-btn primary">일시정지</button>
+      <button type="button" id="tts-stop" class="tts-ctrl-btn">정지</button>
+      <span id="tts-status" class="tts-status">1번째 문단 읽는 중</span>
+      <select id="tts-rate" class="tts-select" aria-label="읽기 속도">
+        <option value="0.8">0.8x 천천히</option>
+        <option value="0.9">0.9x</option>
+        <option value="1" selected>1.0x 보통</option>
+        <option value="1.15">1.15x 빠르게</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Main reading container -->
+  <main id="reader-main" class="reader-main">
+    <article class="chapter-article" id="chapter-article">
+      <div class="chapter-hero" id="chapter-hero">
+        <div class="chapter-meta-row">
+          <span class="chapter-tag" id="chapter-tag">CHAPTER 1 OF 38</span>
+          <span class="chapter-est" id="chapter-est">약 5분</span>
+          <span class="chapter-done-badge" id="chapter-done-badge" hidden>✓ 완독함</span>
+        </div>
+        <h1 class="chapter-title-en" id="chapter-title-en">Anne of Green Gables</h1>
+        <p class="chapter-title-ko" id="chapter-title-ko">빨간머리 앤 · 수능 브릿지 에디션</p>
+        <div class="chapter-hook" id="chapter-hook">
+          <span class="hook-label">오늘의 장면</span>
+          <p id="chapter-summary-ko">챕터를 불러오는 중입니다...</p>
+        </div>
+        <div class="hero-tip">
+          <span>💡 밑줄 친 <strong>핵심 단어</strong>를 누르면 뜻과 발음이 바로 떠요. 문단 옆 <strong>한</strong> 버튼으로 해석을 잠깐 볼 수도 있어요.</span>
+        </div>
+      </div>
+
+      <!-- Focus mode progress header -->
+      <div id="focus-nav-top" class="focus-nav" hidden>
+        <span id="focus-counter" class="focus-counter">1 / 10 구간</span>
+        <div class="focus-progress-track"><div id="focus-progress-fill" class="focus-progress-fill"></div></div>
+      </div>
+
+      <!-- Chapter paragraphs -->
+      <div id="chapter-body" class="chapter-body"></div>
+
+      <!-- Focus mode navigation buttons -->
+      <div id="focus-nav-bottom" class="focus-controls" hidden>
+        <button type="button" id="focus-prev" class="btn-secondary">← 이전 구간</button>
+        <button type="button" id="focus-next" class="btn-primary">다음 구간 →</button>
+      </div>
+
+      <!-- Chapter vocab strip (collapsible summary) -->
+      <details id="chapter-vocab-details" class="chapter-vocab-details">
+        <summary>
+          <span>📚 이 챕터 핵심 단어 모아보기</span>
+          <span id="chapter-vocab-total" class="summary-count">0개</span>
+        </summary>
+        <div id="chapter-vocab-list" class="chapter-vocab-grid"></div>
+      </details>
+
+      <!-- Mini Quiz Section -->
+      <section id="quiz-section" class="quiz-section" hidden>
+        <div class="quiz-header">
+          <h2>⚡ 1분 복습 미니 퀴즈</h2>
+          <p>방금 읽은 내용과 단어를 가볍게 확인해 봐요!</p>
+        </div>
+        <div id="quiz-cards" class="quiz-cards"></div>
+      </section>
+
+      <!-- Chapter footer actions -->
+      <footer class="chapter-footer">
+        <button type="button" id="btn-mark-done" class="btn-complete">
+          <span id="mark-done-text">🎉 이 챕터 완독 체크하기</span>
+        </button>
+        <div class="chapter-nav-row">
+          <button type="button" id="btn-prev-chapter" class="btn-nav">← 이전 장</button>
+          <button type="button" id="btn-next-chapter" class="btn-nav primary">다음 장 →</button>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Floating Word Popover Card (native popover="auto") -->
+  <div id="word-popover" class="word-popover" popover="auto" role="region" aria-label="단어 뜻 보기">
+    <div class="wp-header">
+      <div>
+        <div class="wp-word-row">
+          <strong id="wp-word" class="wp-word">word</strong>
+          <span id="wp-pos" class="wp-pos">동사</span>
+          <span id="wp-level" class="wp-level">고1핵심</span>
+        </div>
+        <div id="wp-lemma" class="wp-lemma" hidden></div>
+      </div>
+      <button type="button" id="wp-close" class="wp-close-btn" aria-label="닫기">✕</button>
+    </div>
+    <p id="wp-meaning" class="wp-meaning">뜻</p>
+    <p id="wp-tip" class="wp-tip" hidden></p>
+    <div class="wp-actions">
+      <button type="button" id="wp-speak" class="wp-action-btn">🔊 발음 듣기</button>
+      <button type="button" id="wp-save" class="wp-action-btn save">⭐ 단어장 저장</button>
+      <a id="wp-naver" class="wp-action-btn link" href="#" target="_blank" rel="noopener noreferrer">사전 ↗</a>
+    </div>
+  </div>
+
+  <!-- 38-Chapter Navigation Drawer (native <dialog> + CSS scroll-snap) -->
+  <dialog id="chapter-drawer" class="Drawer" aria-label="38장 목차">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet" aria-label="챕터 목록">
+        <div class="drawer-head">
+          <div>
+            <h2 class="drawer-brand">Anne of Green Gables</h2>
+            <p id="drawer-progress-text" class="drawer-sub">0 / 38장 완독 (0%)</p>
+          </div>
+          <button id="drawer-close" class="icon-btn" type="button" aria-label="목차 닫기" autofocus>✕</button>
+        </div>
+        <div class="drawer-progress-bar">
+          <div id="drawer-progress-fill" class="drawer-progress-fill"></div>
+        </div>
+        <div class="drawer-search-wrap">
+          <input id="drawer-search" type="search" class="drawer-search" placeholder="챕터 번호나 제목 검색..." aria-label="챕터 검색">
+        </div>
+        <ul id="drawer-list" class="drawer-list"></ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- Wordbook & Flashcard Modal (native <dialog>) -->
+  <dialog id="vocab-modal" class="modal-dialog" closedby="any" aria-labelledby="vocab-modal-title">
+    <div class="modal-head">
+      <h1 id="vocab-modal-title">⭐ 내 단어장</h1>
+      <form method="dialog"><button class="icon-btn" aria-label="닫기" autofocus>✕</button></form>
+    </div>
+    <div class="modal-tabs" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="saved" role="tab" aria-selected="true">저장한 단어 (<span id="saved-tab-count">0</span>)</button>
+      <button type="button" class="tab-btn" data-tab="flashcard" role="tab" aria-selected="false">플래시카드 복습</button>
+    </div>
+    <div id="vocab-tab-saved" class="modal-body">
+      <div id="saved-vocab-list" class="saved-vocab-list"></div>
+    </div>
+    <div id="vocab-tab-flashcard" class="modal-body" hidden>
+      <div id="flashcard-area" class="flashcard-area"></div>
+    </div>
+  </dialog>
+
+  <!-- Settings Modal (native <dialog>) -->
+  <dialog id="settings-modal" class="modal-dialog settings-dialog" closedby="any" aria-labelledby="settings-modal-title">
+    <div class="modal-head">
+      <h1 id="settings-modal-title">⚙ 읽기 설정</h1>
+      <form method="dialog"><button class="icon-btn" aria-label="닫기" autofocus>✕</button></form>
+    </div>
+    <div class="modal-body settings-body">
+      <div class="setting-group">
+        <label class="setting-label">화면 테마</label>
+        <div class="segmented" id="theme-control" role="group" aria-label="화면 테마 선택">
+          <button type="button" data-scheme="light dark">시스템</button>
+          <button type="button" data-scheme="light">라이트</button>
+          <button type="button" data-scheme="dark">다크</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">종이 색감 (라이트 모드)</label>
+        <div class="segmented" id="paper-control" role="group" aria-label="종이 색감">
+          <button type="button" data-paper="cream">따뜻한 크림</button>
+          <button type="button" data-paper="white">깔끔한 화이트</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label" for="font-size-range">글자 크기: <strong id="font-size-val">19px</strong></label>
+        <input id="font-size-range" type="range" min="15" max="25" step="1" value="19">
+      </div>
+
+      <div class="setting-group row">
+        <div>
+          <div class="setting-label">핵심 단어 밑줄 표시</div>
+          <div class="setting-desc">수능·고1 핵심 단어에 은은한 밑줄을 표시해요</div>
+        </div>
+        <input id="toggle-highlights" type="checkbox" class="switch-input" checked>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">영어 발음 억양</label>
+        <div class="segmented" id="accent-control" role="group" aria-label="영어 발음 억양">
+          <button type="button" data-accent="en-US">🇺🇸 미국식</button>
+          <button type="button" data-accent="en-GB">🇬🇧 영국식</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">기록 백업</label>
+        <div class="backup-row">
+          <button type="button" id="btn-export-data" class="btn-secondary small">진도·단어장 내보내기</button>
+          <button type="button" id="btn-reset-progress" class="btn-danger small">진도 초기화</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

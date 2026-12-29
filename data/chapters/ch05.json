@@ -1,0 +1,913 @@
+{
+  "chapter": 5,
+  "title_en": "Anne’s History",
+  "title_ko": "앤이 들려주는 자신의 이야기",
+  "summary_ko": "고아원으로 돌아갈지도 모르는 마차 안에서, 앤이 마릴라에게 부모님의 사랑 이야기와 자신의 외로웠던 어린 시절을 쉴 새 없이 들려준다.",
+  "paragraphs": [
+    {
+      "en": "\"Do you know,\" Anne said, leaning in as if sharing a secret, \"I have decided to enjoy this ride. From my experience, you can almost always enjoy things if you firmly make up your mind to do it. Of course, you have to decide *firmly*. While we are riding, I will not think about going back to the orphanage. I am just going to focus on the ride. Oh, look! An early wild rose is already blooming! Isn't it lovely? Don't you think it must be happy to be a rose? Wouldn't it be wonderful if roses could talk? I am sure they would tell us such lovely things. And isn't pink the most charming color in the world? I love it, but I cannot wear it. Red-haired people cannot wear pink, not even in their imagination. Did you ever know anyone whose hair was red when she was young, but changed to another color when she grew up?\"",
+      "ko": "\"있잖아요.\" 앤이 비밀 이야기라도 꺼내듯 몸을 기울이며 속삭였다. \"저, 이번 마차 나들이를 마음껏 즐기기로 결심했어요. 제 경험상, 즐기겠다고 단단히 마음먹으면 웬만한 일은 다 즐거워지거든요. 물론 진짜 *단단히* 결심해야 하지만요. 이렇게 달리는 동안에는 고아원으로 돌아갈 생각은 안 할 거예요. 오직 이 나들이에만 집중할 거라고요. 어머, 저기 좀 보세요! 벌써 일찍 핀 들장미가 피어 있어요! 너무 사랑스럽지 않아요? 저 장미도 자신이 장미인 게 참 기쁘겠죠? 장미가 말을 할 수 있다면 얼마나 좋을까요? 분명 우리한테 아주 예쁜 이야기들을 들려줄 텐데요. 그리고 분홍색은 세상에서 제일 매력적인 색깔 아닌가요? 전 분홍색이 정말 좋은데, 입을 수가 없어요. 빨간 머리인 사람은 상상 속에서조차 분홍색을 못 입거든요. 혹시 어릴 때는 빨간 머리였다가 크면서 다른 색으로 바뀐 사람 본 적 있으세요?\"",
+      "vocab": [
+        {
+          "lemma": "experience",
+          "level": "중학필수",
+          "meaning": "경험",
+          "pos": "명사",
+          "tip": "from one's experience는 '경험상'이라는 자주 쓰는 표현이에요.",
+          "word": "experience"
+        },
+        {
+          "lemma": "make up one's mind",
+          "level": "중학필수",
+          "meaning": "결심하다",
+          "pos": "숙어",
+          "tip": "decide와 같은 뜻으로, 뒤에 to부정사가 자주 따라와요.",
+          "word": "make up your mind"
+        },
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 확고히",
+          "pos": "부사",
+          "tip": "형용사 firm(단단한, 확고한) + -ly 형태예요.",
+          "word": "firmly"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상, 상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)의 명사형이에요.",
+          "word": "imagination"
+        }
+      ]
+    },
+    {
+      "en": "\"No, I don't think I ever have,\" said Marilla without any mercy, \"and I doubt it is likely to happen in your case either.\"",
+      "ko": "\"아니, 그런 사람은 본 적 없다.\" 마릴라가 일말의 자비도 없이 딱 잘라 말했다. \"그리고 네 경우에도 그런 일이 일어날 것 같진 않구나.\"",
+      "vocab": [
+        {
+          "lemma": "mercy",
+          "level": "고1핵심",
+          "meaning": "자비, 동정심",
+          "pos": "명사",
+          "tip": "without mercy는 '인정사정없이, 무자비하게'라는 뜻이에요.",
+          "word": "mercy"
+        },
+        {
+          "lemma": "doubt",
+          "level": "중학필수",
+          "meaning": "의심하다, ~이 아닐 거라고 생각하다",
+          "pos": "동사",
+          "tip": "b는 묵음이라 [다우트]로 발음해요.",
+          "word": "doubt"
+        },
+        {
+          "lemma": "likely",
+          "level": "중학필수",
+          "meaning": "~할 것 같은, 가능성 있는",
+          "pos": "형용사",
+          "tip": "be likely to + 동사원형: '~할 가능성이 높다'라는 수능 필수 구문이에요.",
+          "word": "likely"
+        }
+      ]
+    },
+    {
+      "en": "Anne let out a long sigh. \"Well, there goes another hope. 'My life is a perfect graveyard of buried hopes.' I read that sentence in a book once. Now I repeat it to comfort myself whenever I feel disappointed about something.\"",
+      "ko": "앤이 길게 한숨을 내쉬었다. \"휴, 또 하나의 희망이 날아가 버렸네요. '내 삶은 묻혀 버린 희망들의 완벽한 공동묘지다.' 예전에 어떤 책에서 읽은 문장인데, 뭔가 실망할 때마다 속으로 되뇌면서 스스로를 위로하곤 해요.\"",
+      "vocab": [
+        {
+          "lemma": "sigh",
+          "level": "중학필수",
+          "meaning": "한숨",
+          "pos": "명사",
+          "tip": "let out a sigh는 '한숨을 내쉬다'라는 자연스러운 연어예요.",
+          "word": "sigh"
+        },
+        {
+          "lemma": "comfort",
+          "level": "중학필수",
+          "meaning": "위로하다",
+          "pos": "동사",
+          "tip": "명사로는 '위로, 편안함'이라는 뜻도 있어요.",
+          "word": "comfort"
+        },
+        {
+          "lemma": "disappointed",
+          "level": "중학필수",
+          "meaning": "실망한",
+          "pos": "형용사",
+          "tip": "감정을 느끼는 주어가 사람일 때는 -ed 형태를 써요.",
+          "word": "disappointed"
+        }
+      ]
+    },
+    {
+      "en": "\"I honestly don't understand how that brings you any comfort,\" said Marilla.",
+      "ko": "\"난 솔직히 그 말이 어디가 위로가 된다는 건지 도무지 이해가 안 가는구나.\" 마릴라가 말했다.",
+      "vocab": [
+        {
+          "lemma": "honestly",
+          "level": "중학필수",
+          "meaning": "솔직히, 정말로",
+          "pos": "부사",
+          "tip": "앞의 h가 묵음이라 [아니스틀리]로 읽어요.",
+          "word": "honestly"
+        },
+        {
+          "lemma": "understand",
+          "level": "중학필수",
+          "meaning": "이해하다",
+          "pos": "동사",
+          "tip": "how + 주어 + 동사 어순(간접의문문)과 함께 잘 쓰여요.",
+          "word": "understand"
+        }
+      ]
+    },
+    {
+      "en": "\"Why, because it sounds so lovely and romantic! It makes me feel just like a heroine in a book. I really love romantic things, and a graveyard full of buried hopes is about as romantic as anyone can imagine, isn't it? I am actually glad I have one. By the way, are we going across the Lake of Shining Waters today?\"",
+      "ko": "\"왜요, 듣기에 얼마나 멋지고 낭만적인데요! 꼭 책 속 여자 주인공이 된 기분이 든다니까요. 전 낭만적인 걸 정말 좋아해요. 묻혀 버린 희망으로 가득한 공동묘지라니, 이보다 더 로맨틱한 게 또 있을까요? 전 제 안에 그런 게 있어서 오히려 기뻐요. 그나저나 오늘 '반짝이는 물결의 호수'를 건너가나요?\"",
+      "vocab": [
+        {
+          "lemma": "romantic",
+          "level": "중학필수",
+          "meaning": "낭만적인, 로맨틱한",
+          "pos": "형용사",
+          "tip": "as + 형용사 + as 구문으로 '누구나 상상할 수 있을 만큼 ~한'을 표현했어요.",
+          "word": "romantic"
+        },
+        {
+          "lemma": "heroine",
+          "level": "고1핵심",
+          "meaning": "여자 주인공, 여걸",
+          "pos": "명사",
+          "tip": "남자 영웅/주인공 hero의 여성형 단어예요.",
+          "word": "heroine"
+        },
+        {
+          "lemma": "actually",
+          "level": "중학필수",
+          "meaning": "사실은, 실제로",
+          "pos": "부사",
+          "tip": "생각과 다르거나 의외인 사실을 말할 때 유용해요.",
+          "word": "actually"
+        }
+      ]
+    },
+    {
+      "en": "\"We aren't going over Barry's pond, if that is what you mean by your Lake of Shining Waters. We are taking the shore road instead.\"",
+      "ko": "\"네가 말하는 그 '반짝이는 물결의 호수'라는 게 배리네 연못을 뜻하는 거라면, 거긴 안 지나간다. 대신 바닷가 길로 갈 거야.\"",
+      "vocab": [
+        {
+          "lemma": "mean",
+          "level": "중학필수",
+          "meaning": "의미하다, 뜻하다",
+          "pos": "동사",
+          "tip": "mean A by B는 'B라고 말할 때 A를 뜻하다'라는 표현이에요.",
+          "word": "mean"
+        },
+        {
+          "lemma": "instead",
+          "level": "중학필수",
+          "meaning": "대신에, 그 대신",
+          "pos": "부사",
+          "tip": "앞 문장과 다른 선택을 할 때 문장 앞이나 끝에 단독으로 써요.",
+          "word": "instead"
+        }
+      ]
+    },
+    {
+      "en": "\"Shore road sounds wonderful,\" said Anne dreamily. \"Is it really as nice as it sounds? The moment you said 'shore road,' I pictured it in my mind right away! White Sands is a pretty name, too, though I don't like it as much as Avonlea. Avonlea is such a lovely name. It sounds just like music. How far is it to White Sands?\"",
+      "ko": "\"바닷가 길이라니, 말만 들어도 근사하네요.\" 앤이 꿈꾸는 듯한 표정으로 말했다. \"이름만큼 실제로도 멋진 곳인가요? 아주머니가 '바닷가 길'이라고 말하자마자 제 머릿속에 그림이 딱 펼쳐졌어요! 화이트 샌즈도 참 예쁜 이름이지만, 그래도 에이번리가 더 좋아요. 에이번리는 정말 사랑스러운 이름이에요. 마치 음악처럼 들리거든요. 화이트 샌즈까지는 얼마나 먼가요?\"",
+      "vocab": [
+        {
+          "lemma": "dreamily",
+          "level": "고1핵심",
+          "meaning": "꿈꾸는 듯이, 황홀하게",
+          "pos": "부사",
+          "tip": "dreamy(꿈같은)에서 파생된 부사예요.",
+          "word": "dreamily"
+        },
+        {
+          "lemma": "picture",
+          "level": "중학필수",
+          "meaning": "마음속에 그리다, 상상하다",
+          "pos": "동사",
+          "tip": "명사 '그림'뿐 아니라 동사로 '머릿속에 떠올리다'라는 뜻도 자주 쓰여요.",
+          "word": "pictured"
+        },
+        {
+          "lemma": "right away",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "숙어",
+          "tip": "immediately와 같은 뜻의 일상 회화 필수 표현이에요.",
+          "word": "right away"
+        }
+      ]
+    },
+    {
+      "en": "\"It is five miles away. And since you are clearly determined to keep talking, you might as well say something useful and tell me what you know about yourself.\"",
+      "ko": "\"5마일 거리다. 어차피 너는 작정하고 계속 떠들 모양이니, 기왕이면 쓸모 있는 얘기나 해 보렴. 네가 너 자신에 대해 아는 걸 전부 말해 보거라.\"",
+      "vocab": [
+        {
+          "lemma": "clearly",
+          "level": "중학필수",
+          "meaning": "분명히, 명백히",
+          "pos": "부사",
+          "tip": "obviously와 바꿔 쓸 수 있는 독해 핵심 부사예요.",
+          "word": "clearly"
+        },
+        {
+          "lemma": "determined",
+          "level": "고1핵심",
+          "meaning": "굳게 결심한, 단호한",
+          "pos": "형용사",
+          "tip": "be determined to + 동사원형: '~하기로 단단히 결심하다'라는 수능 빈출 표현이에요.",
+          "word": "determined"
+        },
+        {
+          "lemma": "useful",
+          "level": "중학필수",
+          "meaning": "유용한, 도움이 되는",
+          "pos": "형용사",
+          "tip": "접미사 -ful은 '~이 가득한, 도움이 되는'이라는 뜻을 만들어요.",
+          "word": "useful"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, what I actually *know* about myself isn't really worth telling,\" said Anne eagerly. \"If you just let me tell you what I *imagine* about myself, you'll find it so much more interesting!\"",
+      "ko": "\"어머, 제가 제 자신에 대해 *실제로* 아는 건 별로 말할 가치가 없어요.\" 앤이 신이 나서 말했다. \"그냥 제가 제 자신에 대해 *상상하는* 이야기를 들려주게 해 주시면 훨씬 더 재미있으실 텐데요!\"",
+      "vocab": [
+        {
+          "lemma": "worth",
+          "level": "중학필수",
+          "meaning": "~할 가치가 있는",
+          "pos": "형용사",
+          "tip": "be worth + -ing는 '~할 가치가 있다'라는 필수 구문이에요.",
+          "word": "worth"
+        },
+        {
+          "lemma": "eagerly",
+          "level": "고1핵심",
+          "meaning": "열정적으로, 간절히",
+          "pos": "부사",
+          "tip": "be eager to(~하기를 간절히 바라다)의 형용사 eager에서 나온 말이에요.",
+          "word": "eagerly"
+        },
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "명사형은 imagination, 형용사형은 imaginative(상상력이 풍부한)예요.",
+          "word": "imagine"
+        }
+      ]
+    },
+    {
+      "en": "\"No, I don't want to hear any of your made-up stories. Just stick to the plain facts. Start from the beginning. Where were you born, and how old are you?\"",
+      "ko": "\"아니다, 네 지어낸 이야기는 하나도 듣고 싶지 않아. 있는 그대로의 사실만 말하렴. 처음부터 시작해. 어디서 태어났고, 몇 살이니?\"",
+      "vocab": [
+        {
+          "lemma": "made-up",
+          "level": "고1핵심",
+          "meaning": "지어낸, 꾸며 낸",
+          "pos": "형용사",
+          "tip": "make up(이야기를 지어내다)에서 나온 합성 형용사예요.",
+          "word": "made-up"
+        },
+        {
+          "lemma": "stick to",
+          "level": "수능빈출",
+          "meaning": "~을 고수하다, ~만 따르다",
+          "pos": "숙어",
+          "tip": "원칙이나 사실 등에서 벗어나지 않고 딱 붙어 있다는 뜻이에요.",
+          "word": "stick to"
+        },
+        {
+          "lemma": "plain",
+          "level": "고1핵심",
+          "meaning": "있는 그대로의, 꾸밈없는",
+          "pos": "형용사",
+          "tip": "'평범한, 단순한' 외에 '명백한, 솔직한'이란 뜻으로도 시험에 잘 나와요.",
+          "word": "plain"
+        }
+      ]
+    },
+    {
+      "en": "\"I turned eleven last March,\" Anne said, giving in to the plain facts with a little sigh. \"I was born in Bolingbroke, Nova Scotia. My father's name was Walter Shirley, and he taught at Bolingbroke High School. My mother's name was Bertha Shirley. Aren't Walter and Bertha lovely names? I am so glad my parents had nice names. It would be truly embarrassing to have a father named—well, say, Jedediah—wouldn't it?\"",
+      "ko": "\"지난 3월에 열한 살이 됐어요.\" 앤이 작게 한숨을 쉬며 어쩔 수 없이 사실대로 말하기 시작했다. \"노바스코샤의 볼링브로크에서 태어났고요. 아빠 성함은 월터 셜리인데, 볼링브로크 고등학교 선생님이셨어요. 엄마 성함은 버사 셜리였고요. 월터랑 버사, 정말 예쁜 이름이지 않아요? 부모님 성함이 멋져서 얼마나 다행인지 몰라요. 만약 아빠 이름이… 음, 제디다이어 같은 거였으면 진짜 창피했을 텐데, 그렇죠?\"",
+      "vocab": [
+        {
+          "lemma": "give in",
+          "level": "고1핵심",
+          "meaning": "굴복하다, 마지못해 따르다",
+          "pos": "숙어",
+          "tip": "여기서는 분사구문으로 '~에 수긍하며, 받아들이며'라는 뜻으로 쓰였어요.",
+          "word": "giving in"
+        },
+        {
+          "lemma": "parents",
+          "level": "중학필수",
+          "meaning": "부모님",
+          "pos": "명사",
+          "tip": "어머니와 아버지 두 분을 함께 부를 때는 항상 복수형 parents를 써요.",
+          "word": "parents"
+        },
+        {
+          "lemma": "embarrassing",
+          "level": "고1핵심",
+          "meaning": "민망한, 창피한",
+          "pos": "형용사",
+          "tip": "상황이 창피하게 만드는 거라 -ing형, 사람이 민망함을 느끼면 embarrassed를 써요.",
+          "word": "embarrassing"
+        }
+      ]
+    },
+    {
+      "en": "\"I suppose a person's name doesn't matter as long as he behaves properly,\" said Marilla, feeling she ought to teach a good moral lesson.",
+      "ko": "\"사람이 바르게 행동하기만 한다면 이름이 뭐든 상관없다고 생각하네만.\" 마릴라가 옳고 유익한 교훈을 심어 주어야겠다고 마음먹으며 말했다.",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "완곡하게 자기 생각을 말할 때 guess나 think 대신 쓰기 좋아요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "behave",
+          "level": "중학필수",
+          "meaning": "행동하다, 예의 바르게 굴다",
+          "pos": "동사",
+          "tip": "명사형은 behavior(행동)예요.",
+          "word": "behaves"
+        },
+        {
+          "lemma": "moral",
+          "level": "수능빈출",
+          "meaning": "도덕적인, 교훈적인",
+          "pos": "형용사",
+          "tip": "명사로 쓰이면 '교훈'이라는 뜻도 돼요.",
+          "word": "moral"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, I'm not so sure.\" Anne looked thoughtful. \"I read in a book once that a rose by any other name would smell just as sweet, but I have never been able to believe it. I don't think a rose *would* be as lovely if people called it a prickly weed or a skunk cabbage. I guess my father could still have been a good man even if his name were Jedediah, though I am sure it would have been a heavy burden.\"",
+      "ko": "\"글쎄요, 그건 잘 모르겠어요.\" 앤이 생각에 잠긴 표정을 지었다. \"예전에 어떤 책에서 '장미는 다른 이름으로 불려도 똑같이 달콤한 향기가 난다'는 구절을 읽었는데, 전 도저히 믿을 수가 없었어요. 만약 장미를 '가시 잡초'나 '스컹크 양배추'라고 불렀다면 *절대* 지금처럼 사랑스럽지 않았을걸요. 물론 아빠 이름이 제디다이어였더라도 훌륭한 분이셨겠지만, 평생 꽤 무거운 짐을 지고 사셨을 게 분명해요.\"",
+      "vocab": [
+        {
+          "lemma": "thoughtful",
+          "level": "고1핵심",
+          "meaning": "생각에 잠긴, 사려 깊은",
+          "pos": "형용사",
+          "tip": "문맥에 따라 '깊이 생각하는' 또는 '배려심 깊은' 두 가지 뜻으로 쓰여요.",
+          "word": "thoughtful"
+        },
+        {
+          "lemma": "prickly",
+          "level": "고1핵심",
+          "meaning": "가시가 많은, 따가운",
+          "pos": "형용사",
+          "tip": "prick(찌르다)에서 나온 단어로, 성질이 까칠한 걸 비유할 때도 써요.",
+          "word": "prickly"
+        },
+        {
+          "lemma": "burden",
+          "level": "수능빈출",
+          "meaning": "짐, 부담",
+          "pos": "명사",
+          "tip": "물리적인 짐뿐만 아니라 마음의 부담이나 책임을 뜻하는 수능 단골 어휘예요.",
+          "word": "burden"
+        }
+      ]
+    },
+    {
+      "en": "\"Anyway, my mother was a high school teacher, too, but when she married my father, she naturally gave up teaching. Taking care of a husband was enough responsibility. Mrs. Thomas said they were just like two big babies and as poor as church mice. They moved into a tiny yellow house in Bolingbroke. I have never seen that house, but I have imagined it thousands of times. I picture honeysuckle vines over the living room window, lilacs in the front yard, and white bells of lilies of the valley right inside the gate. Oh, and light cotton curtains in every window. Light curtains give a house such a graceful style.\"",
+      "ko": "\"아무튼 엄마도 고등학교 선생님이셨는데, 아빠랑 결혼하면서 당연히 교사 일을 그만두셨대요. 남편 한 명 챙기는 것만으로도 책임이 벅찼으니까요. 토머스 아주머니 말씀으로는 두 분이 꼭 철없는 애들 같았고 교회 쥐처럼 가난했대요. 두 분은 볼링브로크에 있는 조그맣고 노란 집으로 이사해서 사셨어요. 전 그 집을 한 번도 본 적이 없지만, 수천 번도 넘게 상상해 봤어요. 거실 창문 위에는 달콤한 인동덩굴이 드리워져 있고, 앞마당에는 라일락이, 대문 바로 안쪽에는 은방울꽃이 피어 있었을 거예요. 맞다, 모든 창문에는 얇고 하늘거리는 면 커튼이 걸려 있었을 거고요. 얇은 커튼은 집 분위기를 얼마나 우아하게 만들어 주는지 몰라요.\"",
+      "vocab": [
+        {
+          "lemma": "naturally",
+          "level": "중학필수",
+          "meaning": "당연히, 자연스럽게",
+          "pos": "부사",
+          "tip": "'자연적으로'라는 뜻 외에도 이야기 흐름상 '당연히, 으레'라는 뜻으로 자주 나와요.",
+          "word": "naturally"
+        },
+        {
+          "lemma": "responsibility",
+          "level": "고1핵심",
+          "meaning": "책임, 책임감",
+          "pos": "명사",
+          "tip": "형용사 responsible(책임감 있는)의 명사형이에요.",
+          "word": "responsibility"
+        },
+        {
+          "lemma": "graceful",
+          "level": "고1핵심",
+          "meaning": "우아한, 품위 있는",
+          "pos": "형용사",
+          "tip": "grace(우아함) + -ful 형태로, 움직임이나 분위기가 고급스럽고 단아할 때 써요.",
+          "word": "graceful"
+        }
+      ]
+    },
+    {
+      "en": "\"I was born in that house. Mrs. Thomas said I was the plainest baby she had ever seen—so tiny and skinny, with nothing but big eyes. Still, my mother thought I was completely beautiful. Wouldn't a mother be a better judge than a poor woman hired to scrub floors? Anyway, I am glad my mother was happy with me. I would feel heartbroken if I thought I had been a disappointment to her, because she did not live very long after that. She died of a fever when I was only three months old. I really wish she had lived long enough for me to remember calling her 'mother.' Don't you think it would feel so sweet to say 'mother'?\"",
+      "ko": "\"제가 바로 그 집에서 태어났어요. 토머스 아주머니 말로는 제가 평생 본 아기 중에 제일 못생겼었대요. 어찌나 작고 비쩍 말랐는지 온통 눈만 커다랬다고요. 그래도 엄마 눈에는 제가 더할 나위 없이 예뻤대요. 바닥 닦으러 온 가난한 아주머니보다는 친엄마가 훨씬 더 정확하게 보셨을 거라고 생각하지 않으세요? 어쨌든 엄마가 저를 보고 만족해하셔서 다행이에요. 만약 제가 엄마한테 실망을 안겨 드렸다고 생각하면 마음이 찢어졌을 텐데, 엄마는 그 뒤로 오래 살지 못하셨거든요. 제가 겨우 생후 석 달일 때 열병으로 돌아가셨어요. 엄마를 '엄마'라고 불렀던 기억이라도 남을 만큼만 더 사셨다면 얼마나 좋았을까요. '엄마'라고 불러 보는 건 정말 달콤할 것 같지 않아요?\"",
+      "vocab": [
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "totally와 비슷한 뜻으로 형용사나 동사를 강하게 꾸며 줘요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "judge",
+          "level": "중학필수",
+          "meaning": "판단하는 사람, 심판",
+          "pos": "명사",
+          "tip": "'판사'라는 뜻도 있지만 일상에서는 '잘 분별하고 평가하는 사람'으로 많이 쓰여요.",
+          "word": "judge"
+        },
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망, 실망감",
+          "pos": "명사",
+          "tip": "동사 disappoint의 명사형으로, 셀 수 있는 명사처럼 a disappointment라고 쓰면 '실망을 주는 존재'라는 뜻이 돼요.",
+          "word": "disappointment"
+        }
+      ]
+    },
+    {
+      "en": "\"Four days later, my father died of the same fever, too. That left me an orphan, and Mrs. Thomas said people had no idea what to do with me. You see, nobody wanted me even back then. It seems to be my fate. Both of my parents came from faraway towns, and everyone knew they had no living relatives. In the end, Mrs. Thomas agreed to take me in, even though she was poor and had a husband who drank too much. She raised me by hand, feeding me with a bottle. Do you know if being raised by hand is supposed to make someone better than other people? Because whenever I made trouble, Mrs. Thomas would look at me with a blaming face and ask how I could be such a bad girl after she had raised me by hand.\"",
+      "ko": "\"그리고 나흘 뒤에는 아빠마저 같은 열병으로 돌아가셨어요. 그렇게 저는 고아가 됐고, 토머스 아주머니 말로는 동네 사람들이 저를 어찌해야 할지 몰라 발을 동동 굴렀대요. 보세요, 그때도 아무도 저를 원하지 않았어요. 이게 제 운명인가 봐요. 부모님 두 분 다 아주 먼 고향에서 오셨고, 살아 계신 친척도 전혀 없다는 걸 모두가 알고 있었거든요. 결국 토머스 아주머니가 저를 데려가겠다고 하셨어요. 집도 가난하고 술주정뱅이 남편까지 있으면서요. 아주머니는 저를 젖병 물려 가며 손수 키워 주셨어요. 그런데 혹시 '손수 키웠다'는 게, 그렇게 자란 사람을 남들보다 더 착하게 만들어야 하는 무슨 특별한 이유가 있나요? 제가 말썽을 부릴 때마다 토머스 아주머니는 원망스러운 얼굴로 '내가 너를 어떻게 손수 키웠는데 이렇게 못된 애가 될 수 있니!' 하고 묻곤 하셨거든요.\"",
+      "vocab": [
+        {
+          "lemma": "orphan",
+          "level": "고1핵심",
+          "meaning": "고아",
+          "pos": "명사",
+          "tip": "고아원은 orphanage라고 해요. 앞부분에 나온 단어와 함께 외워 두세요!",
+          "word": "orphan"
+        },
+        {
+          "lemma": "fate",
+          "level": "고1핵심",
+          "meaning": "운명",
+          "pos": "명사",
+          "tip": "destiny와 비슷한 뜻으로, 피할 수 없는 운명이라는 느낌이 강해요.",
+          "word": "fate"
+        },
+        {
+          "lemma": "relative",
+          "level": "중학필수",
+          "meaning": "친척",
+          "pos": "명사",
+          "tip": "형용사로 '상대적인'이라는 뜻도 있어서 수능 독해에 아주 자주 나와요.",
+          "word": "relatives"
+        },
+        {
+          "lemma": "be supposed to",
+          "level": "수능빈출",
+          "meaning": "~하기로 되어 있다, ~해야 한다",
+          "pos": "숙어",
+          "tip": "규칙이나 기대에 따라 '~해야 마땅하다'라는 뉘앙스를 전할 때 꼭 쓰는 표현이에요.",
+          "word": "supposed to"
+        }
+      ]
+    },
+    {
+      "en": "“Mr. and Mrs. Thomas moved from Bolingbroke to Marysville, and I lived with them until I was eight. I helped look after their four younger children, and they certainly needed a lot of care. Then Mr. Thomas died in a train accident. His mother offered to take Mrs. Thomas and the children, but she didn’t want me. Mrs. Thomas had no idea what to do with me. Just then, Mrs. Hammond came down from up the river and offered to take me because I was good with kids. So I moved up the river to live with her in a tiny open space among tree stumps. It was such a lonely place. I’m sure I could never have survived there without my imagination. Mr. Hammond worked at a small sawmill, and Mrs. Hammond had eight children. She had twins three times in a row! I like babies in small doses, but three pairs of twins in a row is simply too much. I told Mrs. Hammond that firmly when the last pair arrived. I used to get terribly tired from carrying them around all day.",
+      "ko": "“토마스 씨 부부가 볼링브로크에서 메리스빌로 이사를 갔고, 저는 여덟 살 때까지 그 집에서 살았어요. 저보다 어린 아이가 넷이나 있었는데, 그 애들을 돌보는 일을 도왔거든요. 진짜 손이 엄청나게 많이 갔어요. 그러다 토마스 씨가 기차 사고로 돌아가셨어요. 시어머니가 토마스 아주머니랑 아이들은 데려가겠다고 했지만, 저는 원하지 않으셨죠. 아주머니는 저를 어떻게 해야 할지 몰라 막막해하셨어요. 그때 강 상류에 살던 해먼드 아주머니가 내려와서 제가 애들을 잘 본다며 데려가겠다고 했어요. 그래서 강을 거슬러 올라가 나무 그루터기들 사이의 작은 빈터에 있는 집에서 살게 됐죠. 정말 외로운 곳이었어요. 상상력이 없었다면 거기서 도저히 버티지 못했을 거예요. 해먼드 아저씨는 작은 제재소에서 일했고, 해먼드 아주머니는 아이가 여덟이나 됐어요. 쌍둥이를 세 번이나 낳으셨거든요! 저도 아기들을 적당히 좋아하는 편이지만, 세 번 연속 쌍둥이는 솔직히 너무하잖아요. 마지막 쌍둥이가 태어났을 때 아주머니께 단호하게 말씀드렸어요. 하루 종일 업고 안고 다니다가 너무 지쳐 버리곤 했거든요.",
+      "vocab": [
+        {
+          "lemma": "look after",
+          "level": "중학필수",
+          "meaning": "~을 돌보다",
+          "pos": "숙어",
+          "tip": "take care of / care for와 바꿔 쓸 수 있어요.",
+          "word": "look after"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)에서 나온 명사예요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "in a row",
+          "level": "고1핵심",
+          "meaning": "연달아, 연속으로",
+          "pos": "숙어",
+          "tip": "three times in a row = 세 번 연속으로.",
+          "word": "in a row"
+        },
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 확고하게",
+          "pos": "부사",
+          "tip": "형용사 firm(단단한, 확고한)에 -ly가 붙은 형태예요.",
+          "word": "firmly"
+        }
+      ]
+    },
+    {
+      "en": "“I lived up the river with Mrs. Hammond for over two years. Then Mr. Hammond died, and Mrs. Hammond had to close down her home. She sent her children to different relatives and moved to the United States. I had to go to the orphanage in Hopeton because nobody else would take me. Even the orphanage didn’t want me at first. They said they were already too crowded. Still, they had to let me in, and I stayed there for four months until Mrs. Spencer came.”",
+      "ko": "“해먼드 아주머니랑 강 상류에서 2년 넘게 살았어요. 그러다 해먼드 아저씨마저 돌아가셔서 아주머니가 살림을 접게 되셨죠. 아이들을 친척 집에 나눠 보내고 미국으로 떠나셨어요. 저를 데려갈 사람이 아무도 없어서 호프턴에 있는 고아원에 가야만 했어요. 처음엔 고아원에서도 저를 달가워하지 않았어요. 안 그래도 사람이 너무 꽉 찼다고 했거든요. 그래도 결국 받아 줄 수밖에 없었고, 저는 스펜서 아주머니가 오실 때까지 그곳에서 넉 달 동안 지냈어요.”",
+      "vocab": [
+        {
+          "lemma": "relative",
+          "level": "중학필수",
+          "meaning": "친척",
+          "pos": "명사",
+          "tip": "형용사로 쓰이면 '상대적인'이라는 뜻도 있어요.",
+          "word": "relatives"
+        },
+        {
+          "lemma": "orphanage",
+          "level": "고1핵심",
+          "meaning": "고아원, 보육원",
+          "pos": "명사",
+          "tip": "orphan(고아) + -age(장소/집합) 조합이에요.",
+          "word": "orphanage"
+        },
+        {
+          "lemma": "crowded",
+          "level": "중학필수",
+          "meaning": "붐비는, 가득 찬",
+          "pos": "형용사",
+          "tip": "be crowded with(~로 붐비다) 표현으로 자주 나와요.",
+          "word": "crowded"
+        }
+      ]
+    },
+    {
+      "en": "Anne finished with another sigh—this time, a sigh of relief. Obviously, she did not enjoy talking about her past in a world that had never wanted her.",
+      "ko": "앤은 또 한 번 한숨을 내쉬며 이야기를 마쳤다. 이번에는 안도의 한숨이었다. 자신을 원하지 않았던 세상에서 겪었던 일들을 떠올리며 말하는 게 결코 즐겁지 않은 게 분명했다.",
+      "vocab": [
+        {
+          "lemma": "relief",
+          "level": "고1핵심",
+          "meaning": "안도, 안심",
+          "pos": "명사",
+          "tip": "a sigh of relief = 안도의 한숨으로 세트로 외워 두면 좋아요.",
+          "word": "relief"
+        },
+        {
+          "lemma": "obviously",
+          "level": "수능빈출",
+          "meaning": "분명히, 명백하게",
+          "pos": "부사",
+          "tip": "형용사 obvious(분명한)에 -ly를 붙여 문장 전체를 꾸며 줘요.",
+          "word": "Obviously"
+        }
+      ]
+    },
+    {
+      "en": "“Did you ever go to school?” Marilla asked sharply, turning the reddish-brown horse onto the shore road.",
+      "ko": "“학교에는 다녀 본 적 있니?” 마릴라가 적갈색 말의 방향을 바닷가 길로 틀며 툭 던지듯 물었다.",
+      "vocab": [
+        {
+          "lemma": "sharply",
+          "level": "고1핵심",
+          "meaning": "날카롭게, 따지듯",
+          "pos": "부사",
+          "tip": "sharp(날카로운) + -ly. 말투가 딱딱하거나 날카로울 때 써요.",
+          "word": "sharply"
+        },
+        {
+          "lemma": "shore",
+          "level": "중학필수",
+          "meaning": "해안, 바닷가",
+          "pos": "명사",
+          "tip": "coast(해안선)보다 물 바로 옆 바닷가 느낌에 가까워요.",
+          "word": "shore"
+        }
+      ]
+    },
+    {
+      "en": "“Not very much. I went a little during my last year with Mrs. Thomas. When we moved up the river, the school was too far away to walk in winter, and summer was vacation. So I could only go in spring and fall. Of course, I attended school at the orphanage, too. I can read pretty well, and I know so many poems by heart—‘The Battle of Hohenlinden,’ ‘Edinburgh after Flodden,’ ‘Bingen on the Rhine,’ lots of ‘The Lady of the Lake,’ and most of ‘The Seasons’ by James Thompson. Don’t you just love poetry that sends a thrilling shiver down your spine? There’s a poem in the Fifth Reader called ‘The Downfall of Poland’ that is full of excitement. I was only in the Fourth Reader myself, of course, but the older girls used to lend me their books to read.”",
+      "ko": "“그렇게 많이는 못 갔어요. 토마스 아주머니 댁에 있던 마지막 해에 잠깐 다녔고요. 강 상류로 이사 가서는 학교가 너무 멀어서 겨울엔 걸어갈 수 없었고, 여름엔 방학이라 봄이랑 가을에만 다닐 수 있었어요. 물론 고아원에 있는 동안엔 계속 다녔죠. 글은 꽤 잘 읽고요, 시도 정말 많이 외우고 있어요! ‘호엔린덴의 전투’, ‘플로든 전투 후의 에든버러’, ‘라인 강의 빙겐’, ‘호수의 여인’도 엄청 많이 외우고, 제임스 톰슨의 ‘사계’도 거의 다 외워요. 등줄기가 찌릿찌릿해지는 시, 정말 좋지 않아요? 5단계 읽기 책에 나오는 ‘폴란드의 몰락’이라는 시는 진짜 전율이 넘쳐요. 물론 저는 4단계 반이었지만, 큰 언니들이 자기 책을 빌려주곤 했거든요.”",
+      "vocab": [
+        {
+          "lemma": "attend",
+          "level": "중학필수",
+          "meaning": "다니다, 출석하다",
+          "pos": "동사",
+          "tip": "attend school = 학교에 다니다. 뒤에 전치사 to/at을 바로 붙이지 않아요!",
+          "word": "attended"
+        },
+        {
+          "lemma": "by heart",
+          "level": "고1핵심",
+          "meaning": "암기하여, 외워서",
+          "pos": "숙어",
+          "tip": "know ~ by heart = ~을 완전히 외우고 있다.",
+          "word": "by heart"
+        },
+        {
+          "lemma": "poetry",
+          "level": "고1핵심",
+          "meaning": "시(문학 장르 전체)",
+          "pos": "명사",
+          "tip": "poem은 시 한 편(셀 수 있음), poetry는 시 전체(셀 수 없음)를 가리켜요.",
+          "word": "poetry"
+        },
+        {
+          "lemma": "lend",
+          "level": "중학필수",
+          "meaning": "빌려주다",
+          "pos": "동사",
+          "tip": "lend(빌려주다)와 borrow(빌리다)를 헷갈리지 않도록 주의하세요!",
+          "word": "lend"
+        }
+      ]
+    },
+    {
+      "en": "“Were those women—Mrs. Thomas and Mrs. Hammond—kind to you?” asked Marilla, glancing at Anne out of the corner of her eye.",
+      "ko": "“그 여자들…… 토마스 부인이랑 해먼드 부인은 너한테 잘해 줬니?” 마릴라가 곁눈질로 앤을 슬쩍 살피며 물었다.",
+      "vocab": [
+        {
+          "lemma": "glance",
+          "level": "고1핵심",
+          "meaning": "힐끗 보다",
+          "pos": "동사",
+          "tip": "stare(뚫어지게 쳐다보다)와 달리 슬쩍 보는 동작이에요.",
+          "word": "glancing"
+        },
+        {
+          "lemma": "out of the corner of one's eye",
+          "level": "수능빈출",
+          "meaning": "곁눈질로, 슬쩍",
+          "pos": "숙어",
+          "tip": "상대방 눈치를 살피며 눈 끝으로 슬쩍 쳐다보는 모습이에요.",
+          "word": "out of the corner of her eye"
+        }
+      ]
+    },
+    {
+      "en": "“Oh...” Anne hesitated. Her sensitive face suddenly turned bright red, and she looked deeply embarrassed. “Well, they meant to be—I know they tried to be as good and kind as possible. And when people mean to be good to you, you don’t mind so much if they aren’t always that way. They had a lot to worry about, you know. It’s very exhausting to have a husband who drinks too much, and it must be exhausting to have twins three times in a row, don’t you think? Still, I’m sure they truly meant to be kind to me.”",
+      "ko": "“아…… 음…….” 앤이 말끝을 흐리며 망설였다. 감수성이 예민한 작은 얼굴이 순식간에 빨개지더니, 난처한 기색이 역력했다. “그분들도 잘해 주려고는 하셨어요. 최대한 친절하고 잘해 주려 애쓰셨다는 거 알아요. 누가 나한테 잘해 줄 마음이 있다는 걸 알면, 가끔 그렇지 못하더라도 그렇게 서운하지 않잖아요. 두 분 다 걱정거리가 정말 많으셨거든요. 술을 너무 마시는 남편을 두면 얼마나 힘들겠어요. 게다가 쌍둥이를 세 번 연달아 낳는 건 또 얼마나 진 빠지는 일이겠어요, 안 그래요? 아무튼 저는 그분들이 진심으로 잘해 주고 싶어 하셨다고 믿어요.”",
+      "vocab": [
+        {
+          "lemma": "hesitate",
+          "level": "수능빈출",
+          "meaning": "망설이다, 주저하다",
+          "pos": "동사",
+          "tip": "hesitate to V = ~하기를 망설이다.",
+          "word": "hesitated"
+        },
+        {
+          "lemma": "sensitive",
+          "level": "수능빈출",
+          "meaning": "예민한, 감수성이 풍부한",
+          "pos": "형용사",
+          "tip": "sensible(분별 있는)과 철자가 비슷하니 꼭 구분해 두세요!",
+          "word": "sensitive"
+        },
+        {
+          "lemma": "embarrassed",
+          "level": "고1핵심",
+          "meaning": "당황한, 민망한",
+          "pos": "형용사",
+          "tip": "사람이 느끼는 감정일 땐 -ed, 상황을 말할 땐 embarrassing(-ing)을 써요.",
+          "word": "embarrassed"
+        },
+        {
+          "lemma": "exhausting",
+          "level": "수능빈출",
+          "meaning": "진 빠지게 하는, 몹시 힘든",
+          "pos": "형용사",
+          "tip": "일이나 상황이 사람을 지치게 만드는 거라 -ing 형태를 써요.",
+          "word": "exhausting"
+        }
+      ]
+    },
+    {
+      "en": "Marilla asked no more questions. Anne fell into a quiet, delighted silence as she watched the shore road, while Marilla absentmindedly drove the horse and thought deeply. Pity was suddenly growing in her heart for the child. What a lonely, unloved life Anne had lived—a life of hard work, poverty, and neglect! Marilla was sharp enough to read between the lines of Anne’s story and guess the truth. No wonder the girl was so thrilled about the chance of having a real home. It seemed a shame to send her back. What if Marilla gave in to Matthew’s strange wish and let her stay? He really wanted it, and the child seemed polite and eager to learn.",
+      "ko": "마릴라는 더 이상 묻지 않았다. 앤은 바닷가 풍경에 넋을 잃고 조용히 감탄했고, 마릴라는 고삐를 쥔 채 깊은 생각에 잠겼다. 어느새 마음속에서 아이를 향한 연민이 피어올랐다. 얼마나 사랑받지 못하고 굶주린 삶을 살았을까. 고된 노동과 가난, 그리고 방치 속에서 자란 아이였다. 마릴라는 앤이 돌려 말한 이야기 속 숨은 진실을 간파할 만큼 눈치가 빨랐다. 진짜 집이 생긴다는 기대감에 그렇게 들떠 있었던 것도 무리가 아니었다. 돌려보내야 한다는 게 안타까웠다. 매슈의 그 알 수 없는 고집을 받아들여 아이를 눌러앉게 해 주면 어떨까? 매슈도 간절히 바라고 있고, 아이도 착하고 가르치면 잘 배울 것 같았다.",
+      "vocab": [
+        {
+          "lemma": "poverty",
+          "level": "수능빈출",
+          "meaning": "가난, 빈곤",
+          "pos": "명사",
+          "tip": "반대말은 wealth(부, 재산)예요.",
+          "word": "poverty"
+        },
+        {
+          "lemma": "neglect",
+          "level": "수능빈출",
+          "meaning": "방치, 소홀",
+          "pos": "명사",
+          "tip": "동사로 '~을 방치하다, 소홀히 하다'라는 뜻으로도 자주 쓰여요.",
+          "word": "neglect"
+        },
+        {
+          "lemma": "read between the lines",
+          "level": "수능빈출",
+          "meaning": "행간을 읽다, 숨은 뜻을 파악하다",
+          "pos": "숙어",
+          "tip": "글이나 말의 줄(lines) 사이에 숨겨진 진짜 의미를 알아챈다는 뜻이에요.",
+          "word": "read between the lines"
+        },
+        {
+          "lemma": "thrilled",
+          "level": "고1핵심",
+          "meaning": "매우 신난, 감격한",
+          "pos": "형용사",
+          "tip": "be thrilled about ~ = ~에 들떠서 기뻐하다.",
+          "word": "thrilled"
+        }
+      ]
+    },
+    {
+      "en": "“She talks far too much,” Marilla thought, “but I could probably train her out of that habit. And she never says anything rude or vulgar. In fact, she has good manners. Her parents were probably decent people.”",
+      "ko": "‘말이 너무 많긴 해.’ 마릴라는 속으로 생각했다. ‘하지만 그 버릇이야 고쳐 주면 되지. 게다가 하는 말 중에 버릇없거나 천박한 표현이 하나도 없어. 오히려 예의가 바르단 말이야. 부모님이 꽤 괜찮은 분들이셨나 보네.’",
+      "vocab": [
+        {
+          "lemma": "rude",
+          "level": "중학필수",
+          "meaning": "무례한, 버릇없는",
+          "pos": "형용사",
+          "tip": "반대말은 polite(예의 바른)예요.",
+          "word": "rude"
+        },
+        {
+          "lemma": "manner",
+          "level": "중학필수",
+          "meaning": "예절, 예의범절",
+          "pos": "명사",
+          "tip": "단수 manner는 '방식', 복수 manners는 '예절'로 뜻이 달라져요.",
+          "word": "manners"
+        },
+        {
+          "lemma": "decent",
+          "level": "수능빈출",
+          "meaning": "점잖은, 꽤 괜찮은, 품위 있는",
+          "pos": "형용사",
+          "tip": "사람에게 쓰면 '점잖고 괜찮은', 사물에 쓰면 '제법 쓸 만한'이라는 뜻이에요.",
+          "word": "decent"
+        }
+      ]
+    },
+    {
+      "en": "The shore road was wild, wooded, and lonely. On the right, tough little pine trees grew thick and strong, never beaten down by years of fighting the strong sea winds. On the left rose steep red cliffs, sometimes so close to the path that a less steady horse might have scared the passengers. Down at the bottom of the cliffs lay piles of smooth, wave-worn rocks and tiny sandy bays filled with pebbles like ocean jewels. Beyond them stretched the bright blue sea, sparkling in the sun, while white seagulls soared overhead with silver-bright wings.",
+      "ko": "바닷가 길은 숲이 우거지고 거칠고 고즈넉했다. 오른편에는 오랜 세월 바닷바람과 맞서 싸우고도 기개가 꺾이지 않은 작은 전나무들이 빽빽하게 자라고 있었다. 왼편에는 가파른 붉은 절벽이 서 있었는데, 어떤 곳은 길과 너무 가까워서 지금 끄는 말이 아니었다면 뒤에 탄 사람들의 간담을 서늘하게 했을 것이다. 절벽 아래쪽에는 파도에 깎여 매끄러워진 바위 무더기와 바닷속 보석 같은 자갈이 깔린 작은 모래사장이 펼쳐져 있었다. 그 너머로는 푸른 바다가 햇살을 받아 반짝였고, 그 위로는 갈매기들이 은빛 날개를 번쩍이며 하늘 높이 날아올랐다.",
+      "vocab": [
+        {
+          "lemma": "steep",
+          "level": "고1핵심",
+          "meaning": "가파른",
+          "pos": "형용사",
+          "tip": "절벽이나 언덕 경사가 급할 때 쓰는 단어예요.",
+          "word": "steep"
+        },
+        {
+          "lemma": "steady",
+          "level": "수능빈출",
+          "meaning": "안정된, 차분한, 꾸준한",
+          "pos": "형용사",
+          "tip": "흔들림 없이 침착하거나 일정하게 이어질 때 써요.",
+          "word": "steady"
+        },
+        {
+          "lemma": "soar",
+          "level": "수능빈출",
+          "meaning": "하늘 높이 날아오르다, 치솟다",
+          "pos": "동사",
+          "tip": "새가 날아오를 때도, 물가나 점수가 급상승할 때도 써요.",
+          "word": "soared"
+        }
+      ]
+    },
+    {
+      "en": "“Isn’t the sea wonderful?” Anne said, waking from a long, wide-eyed silence. “Once, when I lived in Marysville, Mr. Thomas rented a large wagon and took us all to spend the day at the beach ten miles away. I loved every single minute of that day, even though I had to watch the kids the whole time. I relived that day in happy dreams for years afterward. Still, this coast is much prettier than the one in Marysville. Aren’t those seagulls amazing? Wouldn’t you like to be a gull? I think I would—well, if I couldn’t be a human girl. Imagine waking up at sunrise, diving down over the waves, and gliding over that lovely blue water all day, then flying home to your nest at night! Oh, I can practically see myself doing it. Excuse me, what is that big house just ahead?”",
+      "ko": "“바다가 정말 멋지지 않아요?” 눈을 동그랗게 뜨고 한참 말을 잃었던 앤이 입을 열었다. “예전에 메리스빌에 살 때요, 토마스 아저씨가 큰 마차를 빌려서 10마일 떨어진 바닷가로 다 같이 소풍을 데려가 주신 적이 있어요. 하루 종일 애들을 돌봐야 했는데도 그날의 매 순간이 너무 행복했어요. 그 뒤로 몇 년 동안이나 그날을 떠올리며 행복한 꿈을 꿨다니까요. 그래도 여기 바닷가가 메리스빌보다 훨씬 더 예뻐요. 저 갈매기들 좀 보세요, 진짜 멋지지 않아요? 아주머니도 갈매기가 되고 싶지 않으세요? 저는 되고 싶어요. 물론 사람 여자아이가 될 수 없다면 말이지만요. 해 뜰 때 일어나서 파도 위로 휙 내려왔다가 온종일 저 눈부신 푸른 바다 위를 날아다니고, 밤이 되면 내 둥지로 돌아가는 거예요. 아, 제가 그렇게 날아다니는 모습이 눈앞에 그려질 정도예요! 저기, 바로 앞에 보이는 저 큰 집은 뭐예요?”",
+      "vocab": [
+        {
+          "lemma": "even though",
+          "level": "중학필수",
+          "meaning": "비록 ~일지라도",
+          "pos": "숙어",
+          "tip": "뒤에 주어+동사가 오는 접속사예요. despite(전치사)와 구분하세요!",
+          "word": "even though"
+        },
+        {
+          "lemma": "coast",
+          "level": "중학필수",
+          "meaning": "해안, 바닷가",
+          "pos": "명사",
+          "tip": "앞서 나온 shore와 비슷한 의미로 자주 쓰여요.",
+          "word": "coast"
+        },
+        {
+          "lemma": "sunrise",
+          "level": "중학필수",
+          "meaning": "일출, 해돋이",
+          "pos": "명사",
+          "tip": "반대말은 sunset(일몰, 해질녘)이에요.",
+          "word": "sunrise"
+        },
+        {
+          "lemma": "practically",
+          "level": "수능빈출",
+          "meaning": "거의, 사실상",
+          "pos": "부사",
+          "tip": "'실용적으로' 말고도 회화에서 '거의 ~나 마찬가지'라는 뜻으로 아주 많이 써요.",
+          "word": "practically"
+        }
+      ]
+    },
+    {
+      "en": "“That’s the White Sands Hotel. Mr. Kirke runs it, though the summer season hasn’t started yet. Crowds of Americans come here every summer. They think this beach is just perfect.”",
+      "ko": "“화이트 샌즈 호텔이야. 커크 씨가 운영하는데 아직 여름 성수기가 시작되진 않았단다. 여름이면 미국 사람들이 떼로 몰려오지. 다들 여기 바닷가가 딱 좋다고들 하더구나.”",
+      "vocab": [
+        {
+          "lemma": "run",
+          "level": "중학필수",
+          "meaning": "(가게·사업체 등을) 운영하다",
+          "pos": "동사",
+          "tip": "'달리다' 말고도 회사나 호텔을 '경영하다, 운영하다'라는 뜻이 정말 자주 나와요!",
+          "word": "runs"
+        },
+        {
+          "lemma": "crowds of",
+          "level": "고1핵심",
+          "meaning": "수많은, 떼 지은",
+          "pos": "숙어",
+          "tip": "a crowd of / crowds of + 복수명사 = 아주 많은 ~.",
+          "word": "Crowds of"
+        }
+      ]
+    },
+    {
+      "en": "“I was afraid it might be Mrs. Spencer’s house,” Anne said sadly. “I don’t want to get there. Somehow, it feels like it will be the end of everything.”",
+      "ko": "“스펜서 아주머니 집일까 봐 걱정했어요.” 앤이 슬픈 목소리로 말했다. “거기 가기 싫어요. 왠지 거기에 도착하면 모든 게 다 끝나 버릴 것만 같아요.”",
+      "vocab": [
+        {
+          "lemma": "afraid",
+          "level": "중학필수",
+          "meaning": "걱정하는, 두려워하는",
+          "pos": "형용사",
+          "tip": "I'm afraid (that)... = ~일까 봐 걱정되다 / 유감스럽게도 ~하다.",
+          "word": "afraid"
+        },
+        {
+          "lemma": "somehow",
+          "level": "고1핵심",
+          "meaning": "왠지, 어쩐지",
+          "pos": "부사",
+          "tip": "이유는 정확히 모르겠지만 '어쩐지, 어떻게든'이라는 느낌일 때 써요.",
+          "word": "Somehow"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "앤의 이야기를 들은 마릴라가 마음속으로 떠올린 생각으로 가장 알맞은 것은?",
+      "options": [
+        "앤의 부모님이 무례하고 거친 사람이었을 것이다.",
+        "앤이 말을 너무 많이 해서 고아원으로 돌려보내는 편이 낫겠다.",
+        "앤이 가엽게 자랐으니 매슈의 바람대로 집에 머물게 할까 고민한다.",
+        "앤이 화이트 샌즈 호텔에서 일하면 좋겠다고 생각한다."
+      ],
+      "answer": 2,
+      "explanation": "앤이 사랑받지 못하고 고생하며 자란 사연을 눈치챈 마릴라는 불쌍한 마음이 들어, 매슈의 바람대로 앤을 집에 머물게 할지 고민하게 됩니다."
+    },
+    {
+      "question": "다음 중 본문에 나온 숙어 'read between the lines'의 뜻으로 가장 알맞은 것은?",
+      "options": [
+        "글자를 하나도 빠짐없이 소리 내어 읽다",
+        "말이나 글의 숨은 뜻을 파악하다",
+        "책에 중요한 문장을 밑줄 치며 읽다",
+        "시나 소설을 통째로 암기하다"
+      ],
+      "answer": 1,
+      "explanation": "'read between the lines'는 글의 줄 사이에 숨겨진 뜻, 즉 겉으로 드러나지 않은 진짜 의미나 속마음을 파악한다는 뜻입니다."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 말로 가장 자연스러운 것은? \"I know so many poems _____, so I can recite them anytime without looking at a book.\"",
+      "options": [
+        "in a row",
+        "by heart",
+        "out of sight",
+        "even though"
+      ],
+      "answer": 1,
+      "explanation": "'by heart'는 '암기하여, 외워서'라는 뜻입니다. 책을 보지 않고도 시를 읊을 수 있다는 문맥에 가장 잘 어울립니다."
+    }
+  ]
+}

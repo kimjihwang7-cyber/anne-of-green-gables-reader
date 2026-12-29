@@ -1,0 +1,1243 @@
+{
+  "chapter": 37,
+  "title_en": "The Reaper Whose Name Is Death",
+  "title_ko": "죽음이라는 이름의 수확자",
+  "summary_ko": "어느 날 갑작스레 세상을 떠난 매슈 앞에서, 슬픔을 삼키던 앤과 무뚝뚝했던 마릴라가 처음으로 속마음을 털어놓으며 서로의 곁을 지킵니다.",
+  "paragraphs": [
+    {
+      "en": "\"Matthew—Matthew—what is the matter? Matthew, are you sick?\"",
+      "ko": "\"매슈—매슈—무슨 일이에요? 어디 아픈 거예요?\"",
+      "vocab": [
+        {
+          "lemma": "matter",
+          "level": "중학필수",
+          "meaning": "문제, 일",
+          "pos": "명사",
+          "tip": "What is the matter?는 '무슨 일이에요?'라는 뜻의 필수 표현이에요.",
+          "word": "matter"
+        },
+        {
+          "lemma": "sick",
+          "level": "중학필수",
+          "meaning": "아픈, 편찮은",
+          "pos": "형용사",
+          "tip": "아픈 상태를 물을 때 Are you sick?처럼 자주 써요.",
+          "word": "sick"
+        }
+      ]
+    },
+    {
+      "en": "Marilla spoke first, with sudden alarm in her shaky voice. Anne was walking through the hall with her hands full of white narcissus. For a long time after that day, Anne could not bear the sight or scent of those flowers. She arrived just in time to hear Marilla and see Matthew in the porch doorway. He was holding a folded newspaper, and his face looked strangely pale and gray. Anne dropped her flowers and rushed across the kitchen toward him with Marilla. They were both too late. Before they could reach him, Matthew collapsed onto the floor at the doorway.",
+      "ko": "다급하고 떨리는 목소리로 먼저 말을 꺼낸 건 마릴라였습니다. 앤은 두 손 가득 하얀 수선화를 안고 복도를 지나오던 참이었어요. 그날 이후로 아주 오랫동안, 앤은 하얀 수선화를 보거나 그 향기를 맡는 것조차 견딜 수 없었지요. 앤이 딱 맞춰 들어서며 마릴라의 목소리를 들었을 때, 현관 문간에 서 있는 매슈가 보였습니다. 접힌 신문을 손에 쥔 매슈의 얼굴은 낯설 정도로 창백하고 잿빛이었어요. 앤은 꽃을 바닥에 떨어뜨리고 마릴라와 동시에 부엌을 가로질러 달려갔습니다. 하지만 둘 다 한발 늦었습니다. 두 사람이 닿기도 전에 매슈는 문턱에 쓰러지고 말았습니다.",
+      "vocab": [
+        {
+          "lemma": "alarm",
+          "level": "고1핵심",
+          "meaning": "놀람, 불안감",
+          "pos": "명사",
+          "tip": "'경보'라는 뜻 외에도 갑작스러운 '놀람, 공포'라는 뜻으로 독해에 자주 나와요.",
+          "word": "alarm"
+        },
+        {
+          "lemma": "scent",
+          "level": "고1핵심",
+          "meaning": "향기, 냄새",
+          "pos": "명사",
+          "tip": "smell보다 은은하고 기분 좋은 향기를 말할 때 주로 써요.",
+          "word": "scent"
+        },
+        {
+          "lemma": "fold",
+          "level": "중학필수",
+          "meaning": "접힌",
+          "pos": "형용사",
+          "tip": "fold(접다)의 과거분사가 명사 앞에서 '접힌'이라는 형용사 역할을 해요.",
+          "word": "folded"
+        },
+        {
+          "lemma": "collapse",
+          "level": "수능빈출",
+          "meaning": "쓰러졌다, 무너졌다",
+          "pos": "동사",
+          "tip": "사람이 쓰러질 때도 쓰고 건물이나 은행이 무너질 때도 쓰는 수능 핵심 단어예요.",
+          "word": "collapsed"
+        }
+      ]
+    },
+    {
+      "en": "\"He's fainted,\" Marilla gasped. \"Anne, run and get Martin—quickly! He's at the barn.\"",
+      "ko": "\"기절하셨나 봐.\" 마릴라가 숨을 헐떡이며 말했습니다. \"앤, 어서 마틴을 불러와—빨리! 헛간에 있을 거야.\"",
+      "vocab": [
+        {
+          "lemma": "faint",
+          "level": "고1핵심",
+          "meaning": "기절했다, 정신을 잃었다",
+          "pos": "동사",
+          "tip": "형용사로는 '희미한'이라는 뜻도 있으니 문맥으로 구별해 보세요.",
+          "word": "fainted"
+        },
+        {
+          "lemma": "gasp",
+          "level": "고1핵심",
+          "meaning": "숨을 헐떡이며 말했다",
+          "pos": "동사",
+          "tip": "놀라거나 숨이 차서 헉 하고 숨을 들이쉬며 말할 때 써요.",
+          "word": "gasped"
+        }
+      ]
+    },
+    {
+      "en": "Martin, the farm worker, had just driven back from the post office. He immediately set off to get the doctor, stopping at Orchard Slope on the way to send Mr. and Mrs. Barry over. Mrs. Lynde, who was visiting the Barrys on an errand, came along too. When they arrived, Anne and Marilla were frantically trying to wake Matthew up.",
+      "ko": "마침 우체국에서 마차를 몰고 돌아온 일꾼 마틴은 곧장 의사를 부르러 달려갔습니다. 가는 길에 오처드 슬로프에 들러 배리 씨 부부에게도 건너와 달라고 전했지요. 마침 볼일이 있어 그곳에 와 있던 린드 부인도 함께 달려왔습니다. 그들이 도착했을 때, 앤과 마릴라는 정신없이 매슈를 깨워 보려고 애쓰고 있었습니다.",
+      "vocab": [
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "at once나 right away와 같은 뜻으로 자주 쓰이는 필수 부사예요.",
+          "word": "immediately"
+        },
+        {
+          "lemma": "errand",
+          "level": "고1핵심",
+          "meaning": "볼일, 심부름",
+          "pos": "명사",
+          "tip": "on an errand는 '볼일이 있어, 심부름 중이라'라는 덩어리 표현으로 외우면 좋아요.",
+          "word": "errand"
+        },
+        {
+          "lemma": "frantically",
+          "level": "수능빈출",
+          "meaning": "정신없이, 필사적으로",
+          "pos": "부사",
+          "tip": "형용사 frantic(정신없는, 다급한)에서 파생된 부사예요.",
+          "word": "frantically"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Lynde gently pushed them aside, checked his pulse, and placed her ear over his heart. Then she looked sadly at their anxious faces, and tears filled her eyes.",
+      "ko": "린드 부인은 두 사람을 조심스레 비키게 한 뒤, 매슈의 맥박을 짚어 보고 가슴에 귀를 대 보았습니다. 그리고 걱정 가득한 두 사람의 얼굴을 슬픈 눈으로 바라보더니, 끝내 눈에 눈물이 맺혔습니다.",
+      "vocab": [
+        {
+          "lemma": "pulse",
+          "level": "고1핵심",
+          "meaning": "맥박",
+          "pos": "명사",
+          "tip": "check someone's pulse라고 하면 '맥박을 짚어보다'라는 뜻이 돼요.",
+          "word": "pulse"
+        },
+        {
+          "lemma": "anxious",
+          "level": "수능빈출",
+          "meaning": "불안해하는, 걱정하는",
+          "pos": "형용사",
+          "tip": "수능 심경 추론 문제에서 정말 자주 등장하는 핵심 감정 단어예요.",
+          "word": "anxious"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, Marilla,\" she said seriously. \"I don't think there is anything we can do for him.\"",
+      "ko": "\"아, 마릴라.\" 린드 부인이 무겁게 입을 열었습니다. \"우리가 해 드릴 수 있는 일이... 없는 것 같아.\"",
+      "vocab": [
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "상황이 가볍지 않고 무거울 때 '심각하게, 진지하게'라는 뜻으로 써요.",
+          "word": "seriously"
+        },
+        {
+          "lemma": "anything",
+          "level": "중학필수",
+          "meaning": "무엇이든, 어떤 것",
+          "pos": "명사",
+          "tip": "부정문(don't) 안에서는 '아무것도 (~않다)'라는 느낌으로 해석해요.",
+          "word": "anything"
+        }
+      ]
+    },
+    {
+      "en": "\"Mrs. Lynde, you don't mean—you can't think Matthew is—is—\" Anne could not say the terrible word. She felt sick and turned completely pale.",
+      "ko": "\"린드 부인, 설마—매슈 아저씨가 돌아가셨다고 생각하시는 건 아니죠—?\" 앤은 차마 그 무서운 단어를 입에 올리지 못했습니다. 속이 울렁거리고 얼굴이 새하얗게 질렸지요.",
+      "vocab": [
+        {
+          "lemma": "terrible",
+          "level": "중학필수",
+          "meaning": "끔찍한, 무서운",
+          "pos": "형용사",
+          "tip": "terrific(아주 멋진)과 철자가 비슷하지만 뜻은 정반대이니 꼭 구별하세요!",
+          "word": "terrible"
+        },
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히",
+          "pos": "부사",
+          "tip": "상태 변화를 강조할 때 형용사 앞에 자주 붙어요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "pale",
+          "level": "고1핵심",
+          "meaning": "창백한",
+          "pos": "형용사",
+          "tip": "놀라거나 아파서 핏기가 가실 때 turn pale라고 자주 표현해요.",
+          "word": "pale"
+        }
+      ]
+    },
+    {
+      "en": "\"My dear child, yes, I am afraid so. Look at his face. When you have seen that expression as often as I have, you know what it means.\"",
+      "ko": "\"얘야, 유감이지만 그렇단다. 얼굴을 보렴. 나처럼 저런 표정을 여러 번 본 사람이라면 무슨 뜻인지 바로 알 수밖에 없지.\"",
+      "vocab": [
+        {
+          "lemma": "afraid",
+          "level": "중학필수",
+          "meaning": "유감스러운, 염려되는",
+          "pos": "형용사",
+          "tip": "I'm afraid so는 '무섭다'가 아니라 '유감이지만 그런 것 같아'라는 완곡한 표현이에요.",
+          "word": "afraid"
+        },
+        {
+          "lemma": "expression",
+          "level": "고1핵심",
+          "meaning": "표정, 표현",
+          "pos": "명사",
+          "tip": "얼굴의 '표정'과 말의 '표현' 두 가지 뜻 모두 독해에 자주 나와요.",
+          "word": "expression"
+        }
+      ]
+    },
+    {
+      "en": "Anne looked down at his still face and saw the quiet, solemn mark of death upon it.",
+      "ko": "앤이 미동도 없는 매슈의 얼굴을 내려다보자, 그 위에는 이미 죽음이 남긴 고요하고 엄숙한 흔적이 자리하고 있었습니다.",
+      "vocab": [
+        {
+          "lemma": "still",
+          "level": "고1핵심",
+          "meaning": "움직이지 않는, 고요한",
+          "pos": "형용사",
+          "tip": "'여전히'라는 부사로 많이 알지만, 명사 앞에서는 '가만히 멈춘, 고요한'이라는 형용사예요.",
+          "word": "still"
+        },
+        {
+          "lemma": "solemn",
+          "level": "수능빈출",
+          "meaning": "엄숙한, 경건한",
+          "pos": "형용사",
+          "tip": "무겁고 진지한 분위기를 나타낼 때 자주 나오는 수능 고급 어휘예요.",
+          "word": "solemn"
+        }
+      ]
+    },
+    {
+      "en": "When the doctor arrived, he said that Matthew's death had been instant and probably painless. Most likely, it had been caused by a sudden shock. They soon discovered the reason for that shock in the newspaper Matthew had been holding, which Martin had brought from the post office that morning. It reported the failure of the Abbey Bank.",
+      "ko": "의사가 도착해 진찰한 뒤, 매슈가 고통 없이 순식간에 숨을 거둔 것 같다고 말했습니다. 아마 갑작스러운 큰 충격 때문일 거라고 했지요. 그 충격의 정체는 매슈가 손에 쥐고 있던 신문, 즉 그날 아침 마틴이 우체국에서 받아 온 신문 속에서 드러났습니다. 거기에는 애비 은행이 파산했다는 기사가 실려 있었습니다.",
+      "vocab": [
+        {
+          "lemma": "instant",
+          "level": "수능빈출",
+          "meaning": "즉각적인, 순식간의",
+          "pos": "형용사",
+          "tip": "인스턴트(즉석) 식품 할 때의 그 단어! '즉각적인, 순식간에 일어난'이라는 뜻이에요.",
+          "word": "instant"
+        },
+        {
+          "lemma": "painless",
+          "level": "고1핵심",
+          "meaning": "고통이 없는",
+          "pos": "형용사",
+          "tip": "pain(고통) 뒤에 '~이 없는'을 뜻하는 접미사 -less가 붙은 단어예요.",
+          "word": "painless"
+        },
+        {
+          "lemma": "discover",
+          "level": "중학필수",
+          "meaning": "발견했다, 알아냈다",
+          "pos": "동사",
+          "tip": "cover(덮다)에 반대 뜻인 dis-가 붙어 '덮여 있던 걸 찾아내다'라는 뜻이 됐어요.",
+          "word": "discovered"
+        },
+        {
+          "lemma": "failure",
+          "level": "고1핵심",
+          "meaning": "파산, 실패",
+          "pos": "명사",
+          "tip": "보통은 '실패'지만, 은행이나 기업 문맥에서는 '파산, 부도'라는 뜻으로 쓰여요.",
+          "word": "failure"
+        }
+      ]
+    },
+    {
+      "en": "The news spread quickly through Avonlea. All day long, friends and neighbors crowded into Green Gables, coming and going to help both the living and the dead. For the first time in his life, shy, quiet Matthew Cuthbert was the center of attention. The quiet dignity of death rested upon him and made him seem almost like a king.",
+      "ko": "소식은 에이번리 전체로 순식간에 퍼졌습니다. 온종일 친구들과 이웃들이 초록 지붕 집으로 몰려들어, 고인과 남은 가족을 위해 친절한 손길을 보태며 분주히 오갔지요. 평생 수줍고 조용하기만 했던 매슈 커스버트가 난생처음 모든 관심의 중심에 서게 되었습니다. 죽음이 가져다준 고요한 품위가 매슈를 감싸며, 마치 왕관을 쓴 사람처럼 그를 특별하게 보이게 했습니다.",
+      "vocab": [
+        {
+          "lemma": "spread",
+          "level": "중학필수",
+          "meaning": "퍼졌다",
+          "pos": "동사",
+          "tip": "원형-과거-과거분사가 모두 spread로 똑같은 불규칙 변화 동사예요.",
+          "word": "spread"
+        },
+        {
+          "lemma": "neighbor",
+          "level": "중학필수",
+          "meaning": "이웃들",
+          "pos": "명사",
+          "tip": "영국식 철자 neighbour에서 u를 뺀 미국식 철자예요.",
+          "word": "neighbors"
+        },
+        {
+          "lemma": "attention",
+          "level": "중학필수",
+          "meaning": "관심, 주의",
+          "pos": "명사",
+          "tip": "the center of attention은 '관심의 중심'이라는 뜻으로 정말 자주 쓰이는 표현이에요.",
+          "word": "attention"
+        },
+        {
+          "lemma": "dignity",
+          "level": "수능빈출",
+          "meaning": "품위, 위엄",
+          "pos": "명사",
+          "tip": "인간의 존엄성이나 품격을 말할 때 수능에 단골로 나오는 단어예요.",
+          "word": "dignity"
+        }
+      ]
+    },
+    {
+      "en": "When the calm night settled softly over Green Gables, the old house grew quiet and peaceful. In the living room, Matthew Cuthbert lay in his coffin. His long gray hair framed his calm face, which held a gentle smile, as if he were only sleeping and having pleasant dreams. Flowers lay all around him—sweet, old-fashioned blooms that his mother had planted in the family garden when she was a young bride. Matthew had always felt a secret, silent love for those flowers. Anne had picked them and brought them to him, her heartbroken, tearless eyes burning in her pale face. It was the last thing she could do for him.",
+      "ko": "고요한 밤이 초록 지붕 집 위로 부드럽게 내려앉자, 오래된 집은 숨을 죽인 듯 평온해졌습니다. 거실 관 속에는 매슈 커스버트가 누워 있었습니다. 길고 희끗한 머리카락이 평온한 얼굴을 감싸고 있었고, 입가에는 마치 기분 좋은 꿈을 꾸며 잠든 것처럼 다정한 미소가 남아 있었습니다. 매슈의 주위에는 꽃들이 놓여 있었습니다. 그의 어머니가 신부 시절 집 앞 정원에 심었던 소박하고 정겨운 옛날 꽃들이었지요. 매슈는 평생 말없이 몰래 그 꽃들을 아껴 왔습니다. 앤이 그 꽃들을 꺾어다 매슈 곁에 놓아준 것이었습니다. 하얗게 질린 앤의 얼굴에서 눈물조차 흐르지 않는 고통스러운 두 눈이 붉게 타오르고 있었습니다. 그것이 앤이 매슈를 위해 해 줄 수 있는 마지막 일이었습니다.",
+      "vocab": [
+        {
+          "lemma": "peaceful",
+          "level": "중학필수",
+          "meaning": "평화로운, 고요한",
+          "pos": "형용사",
+          "tip": "peace(평화)에 '~가 가득한'이라는 뜻의 -ful이 붙은 기본 형용사예요.",
+          "word": "peaceful"
+        },
+        {
+          "lemma": "pleasant",
+          "level": "고1핵심",
+          "meaning": "기분 좋은, 유쾌한",
+          "pos": "형용사",
+          "tip": "please(기쁘게 하다)와 같은 어원에서 나왔는데, 철자에 a가 들어가는 점을 주의하세요.",
+          "word": "pleasant"
+        },
+        {
+          "lemma": "secret",
+          "level": "중학필수",
+          "meaning": "비밀스러운, 남몰래 간직한",
+          "pos": "형용사",
+          "tip": "명사로 '비밀'이라는 뜻도 있지만, 여기서는 명사 love를 꾸미는 형용사로 쓰였어요.",
+          "word": "secret"
+        },
+        {
+          "lemma": "heartbroken",
+          "level": "고1핵심",
+          "meaning": "상심한, 마음이 찢어지는 듯한",
+          "pos": "형용사",
+          "tip": "heart(마음) + broken(부서진)이 합쳐져 극심한 슬픔을 나타내요.",
+          "word": "heartbroken"
+        }
+      ]
+    },
+    {
+      "en": "The Barrys and Mrs. Lynde stayed with them that night. Diana walked into the east gable room, where Anne was standing by her window, and spoke gently.",
+      "ko": "그날 밤 배리 씨 부부와 린드 부인은 초록 지붕 집에 남았습니다. 다이애나는 창가에 서 있는 앤을 찾아 동쪽 다락방으로 올라와 조심스럽게 말을 건넸습니다.",
+      "vocab": [
+        {
+          "lemma": "stay",
+          "level": "중학필수",
+          "meaning": "머물렀다",
+          "pos": "동사",
+          "tip": "stay with someone은 '누군가의 곁에 머물며 함께 지내다'라는 뜻이에요.",
+          "word": "stayed"
+        },
+        {
+          "lemma": "gently",
+          "level": "중학필수",
+          "meaning": "다정하게, 조심스럽게",
+          "pos": "부사",
+          "tip": "gentle(부드러운)에서 끝의 e를 빼고 y를 붙이면 부사가 돼요.",
+          "word": "gently"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne dear, would you like me to stay and sleep with you tonight?\"",
+      "ko": "\"앤, 오늘 밤 내가 네 옆에서 같이 자 줄까?\"",
+      "vocab": [
+        {
+          "lemma": "dear",
+          "level": "중학필수",
+          "meaning": "소중한, 사랑하는",
+          "pos": "형용사",
+          "tip": "이름 앞뒤에 붙여 다정함과 애정을 담아 부를 때 써요.",
+          "word": "dear"
+        },
+        {
+          "lemma": "tonight",
+          "level": "중학필수",
+          "meaning": "오늘 밤에",
+          "pos": "부사",
+          "tip": "앞에 전치사 in이나 at을 붙이지 않고 단독으로 '오늘 밤에'라는 뜻으로 써요.",
+          "word": "tonight"
+        }
+      ]
+    },
+    {
+      "en": "\"Thank you, Diana.\" Anne looked seriously into her friend's face. \"I hope you won't misunderstand me when I say I want to be alone. I am not afraid. I haven't had a single minute alone since it happened, and I really need that. I want to sit in complete silence and try to understand that it's real. I still can't accept it. Half the time, it feels impossible that Matthew is dead. The other half of the time, it feels like he has been gone for ages and I have carried this terrible, heavy ache ever since.\"",
+      "ko": "\"고마워, 다이애나.\" 앤은 친구의 얼굴을 진지하게 바라보며 말했습니다. \"혼자 있고 싶다고 해도 네가 오해하지 않을 거라고 믿어. 무섭지는 않아. 그 일이 일어난 뒤로 단 1분도 혼자 있어 보질 못했거든. 이제 좀 혼자 있고 싶어. 아주 조용한 곳에서 마음을 가라앉히고, 이 현실을 받아들이려고 해 보고 싶어. 아직도 실감이 안 나. 절반쯤은 매슈 아저씨가 돌아가셨다는 게 도저히 믿기지가 않고, 나머지 절반은 마치 아저씨가 아주 오래전에 돌아가셔서 내가 그때부터 계속 이 끔찍하고 먹먹한 통증을 안고 살아온 것만 같아.\"",
+      "vocab": [
+        {
+          "lemma": "misunderstand",
+          "level": "중학필수",
+          "meaning": "오해하다",
+          "pos": "동사",
+          "tip": "understand(이해하다) 앞에 '잘못'을 뜻하는 mis-가 붙어 '오해하다'가 됐어요.",
+          "word": "misunderstand"
+        },
+        {
+          "lemma": "silence",
+          "level": "고1핵심",
+          "meaning": "침묵, 고요",
+          "pos": "명사",
+          "tip": "형용사 silent(조용한)의 명사형이에요.",
+          "word": "silence"
+        },
+        {
+          "lemma": "impossible",
+          "level": "중학필수",
+          "meaning": "불가능한",
+          "pos": "형용사",
+          "tip": "possible 앞에 부정 접두사 im-이 붙었어요.",
+          "word": "impossible"
+        },
+        {
+          "lemma": "ache",
+          "level": "고1핵심",
+          "meaning": "아픔, 통증",
+          "pos": "명사",
+          "tip": "headache(두통), heartache(상심)처럼 다른 단어 뒤에도 자주 붙어요.",
+          "word": "ache"
+        }
+      ]
+    },
+    {
+      "en": "Diana did not fully understand. Marilla's loud, stormy grief broke through her usual quiet nature and lifelong habits, and Diana could understand that much better than Anne's tearless pain. Still, she kindly walked away, leaving Anne alone to face her first night of sorrow.",
+      "ko": "다이애나는 앤의 마음을 다 이해하지는 못했습니다. 평소 과묵한 성격과 평생의 습관마저 무너뜨릴 만큼 거세게 터져 나온 마릴라의 격한 슬픔이라면 몰라도, 눈물 한 방울 없이 버티는 앤의 고통은 이해하기 어려웠지요. 그래도 다이애나는 다정히 발걸음을 돌려, 슬픔과 맞서는 첫 밤을 앤 혼자 보낼 수 있게 자리를 비켜 주었습니다.",
+      "vocab": [
+        {
+          "lemma": "grief",
+          "level": "수능빈출",
+          "meaning": "깊은 슬픔, 비탄",
+          "pos": "명사",
+          "tip": "사랑하는 사람을 잃었을 때 느끼는 아주 깊고 무거운 슬픔을 말해요.",
+          "word": "grief"
+        },
+        {
+          "lemma": "habit",
+          "level": "중학필수",
+          "meaning": "습관들",
+          "pos": "명사",
+          "tip": "오랫동안 몸에 밴 버릇이나 생활 방식을 뜻해요.",
+          "word": "habits"
+        },
+        {
+          "lemma": "sorrow",
+          "level": "고1핵심",
+          "meaning": "슬픔, 비애",
+          "pos": "명사",
+          "tip": "sadness보다 조금 더 문학적이고 깊은 슬픔을 표현할 때 써요.",
+          "word": "sorrow"
+        }
+      ]
+    },
+    {
+      "en": "Anne hoped that the tears would finally come once she was alone. It felt awful that she could not cry even a single tear for Matthew, whom she had loved so deeply and who had always been so kind to her. Just yesterday evening, Matthew had walked beside her at sunset. Now, he was lying in the dim room downstairs with that frightening peace on his forehead. Yet no tears came at first, even when she knelt in the dark by her window and prayed while looking up at the stars above the hills. There were no tears—only that same heavy, miserable ache that kept hurting until she fell asleep, completely exhausted by the day's pain and shock.",
+      "ko": "앤은 혼자가 되면 마침내 눈물이 터져 나올 거라고 생각했습니다. 그토록 사랑했고 언제나 다정했던 매슈 아저씨를 위해 눈물 한 방울조차 흘리지 못한다는 게 너무나 끔찍하게 느껴졌지요. 바로 어제저녁 노을 질 때만 해도 아저씨는 앤과 나란히 걷고 있었는데, 지금은 아래층 어둑한 방에 누워 두려울 만큼 고요한 표정을 짓고 계셨습니다. 하지만 어둠 속 창가에 무릎을 꿇고 언덕 너머 별들을 올려다보며 기도를 드려도 처음에는 눈물이 나오지 않았습니다. 그저 가슴을 짓누르는 둔하고 처참한 통증만 계속될 뿐이었지요. 그러다 하루 동안 겪은 아픔과 충격에 완전히 지쳐, 앤은 그대로 잠이 들고 말았습니다.",
+      "vocab": [
+        {
+          "lemma": "sunset",
+          "level": "중학필수",
+          "meaning": "일몰, 해 질 녘",
+          "pos": "명사",
+          "tip": "반대말은 sunrise(일출)예요. 두 단어를 세트로 외워 두면 좋아요.",
+          "word": "sunset"
+        },
+        {
+          "lemma": "frightening",
+          "level": "고1핵심",
+          "meaning": "무서운, 섬뜩한",
+          "pos": "형용사",
+          "tip": "무서움을 유발하는 대상은 frightening(-ing), 사람이 느끼는 감정은 frightened(-ed)를 써요.",
+          "word": "frightening"
+        },
+        {
+          "lemma": "miserable",
+          "level": "수능빈출",
+          "meaning": "비참한, 몹시 괴로운",
+          "pos": "형용사",
+          "tip": "명사형은 misery(비참함, 고통)예요. 뮤지컬 '레 미제라블(Les Misérables)'을 떠올리면 기억하기 쉬워요.",
+          "word": "miserable"
+        },
+        {
+          "lemma": "exhaust",
+          "level": "수능빈출",
+          "meaning": "기진맥진한, 완전히 지친",
+          "pos": "형용사",
+          "tip": "tired보다 훨씬 심하게 기운이 다 빠졌을 때 쓰는 수능 필수 단어예요.",
+          "word": "exhausted"
+        }
+      ]
+    },
+    {
+      "en": "In the middle of the night, Anne woke up in the dark, silent room. All the memories of the day rushed over her like a wave of sorrow. She could see Matthew's face smiling at her, just as he had smiled when they said goodbye at the gate the evening before. She could clearly hear his voice saying, \"My girl—my girl that I'm proud of.\" Then the tears finally came, and Anne cried her heart out. Marilla heard her sobbing and quietly came in to comfort her.",
+      "ko": "한밤중, 짙은 어둠과 정적 속에서 앤이 눈을 떴습니다. 낮에 있었던 일들이 슬픔의 파도처럼 한꺼번에 밀려들었지요. 어제저녁 대문 앞에서 헤어지며 환하게 웃어 주던 매슈 아저씨의 얼굴이 눈앞에 선했습니다. \"내 딸—내가 정말 자랑스럽게 여기는 내 딸.\" 하고 다정히 말하던 목소리도 귓가에 생생히 들리는 듯했습니다. 그제야 마침내 눈물이 터져 나왔고, 앤은 목이 메도록 펑펑 울었습니다. 그 울음소리를 들은 마릴라가 앤을 위로하려고 살며시 방으로 들어왔습니다.",
+      "vocab": [
+        {
+          "lemma": "memory",
+          "level": "중학필수",
+          "meaning": "기억들, 추억",
+          "pos": "명사",
+          "tip": "자음 + y로 끝나는 명사라 복수형을 만들 때 y를 i로 바꾸고 -es를 붙여요.",
+          "word": "memories"
+        },
+        {
+          "lemma": "proud",
+          "level": "중학필수",
+          "meaning": "자랑스러운",
+          "pos": "형용사",
+          "tip": "be proud of는 '~을 자랑스러워하다'라는 기본 숙어예요.",
+          "word": "proud"
+        },
+        {
+          "lemma": "comfort",
+          "level": "고1핵심",
+          "meaning": "위로하다",
+          "pos": "동사",
+          "tip": "명사로는 '편안함, 위안', 동사로는 '위로하다'라는 뜻이에요.",
+          "word": "comfort"
+        }
+      ]
+    },
+    {
+      "en": "\"There, there—don't cry like that, dear. Crying can't bring him back. It isn't right to cry so hard. I knew that earlier today, too, though I couldn't stop myself then. He was always such a good, kind brother to me—but God knows best.\"",
+      "ko": "\"그만, 그만—그렇게 서럽게 울지 마라, 얘야. 운다고 오라버니가 돌아오시는 것도 아닌데. 이렇게까지 우는 건 옳지 못해. 나도 낮에 그걸 알면서도 어쩔 수 없이 울고 말았지만 말이다. 나한테는 평생 참 착하고 다정한 오라버니셨어—그래도 다 뜻이 있겠지.\"",
+      "vocab": [
+        {
+          "lemma": "right",
+          "level": "중학필수",
+          "meaning": "옳은, 바른",
+          "pos": "형용사",
+          "tip": "'오른쪽의'라는 뜻 외에 도덕적으로 '옳은, 맞는'이라는 뜻으로도 자주 쓰여요.",
+          "word": "right"
+        },
+        {
+          "lemma": "early",
+          "level": "중학필수",
+          "meaning": "아까, 더 이른 시간에",
+          "pos": "부사",
+          "tip": "earlier today는 '오늘 아까 전에'라는 자연스러운 시간 표현이에요.",
+          "word": "earlier"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, just let me cry, Marilla,\" Anne sobbed. \"The tears don't hurt me the way that dull ache did. Stay here with me for a little while and keep your arm around me—just like this. I couldn't ask Diana to stay. She is so good and kind and sweet, but this isn't her sorrow. She stands outside of it and couldn't reach deep enough into my heart to comfort me. This is our sorrow—yours and mine. Oh, Marilla, what are we going to do without him?\"",
+      "ko": "\"아, 그냥 울게 내버려 두세요, 마릴라.\" 앤이 흐느끼며 말했습니다. \"아까 그 먹먹한 통증에 비하면 눈물은 전혀 아프지 않아요. 잠시만 여기 내 옆에 있어 주세요. 이렇게 팔로 꼭 안아 주시고요. 다이애나한테는 같이 있어 달라고 할 수가 없었어요. 다이애나는 정말 착하고 다정하고 사랑스러운 친구지만, 이건 다이애나의 슬픔이 아니니까요. 다이애나는 이 슬픔 밖에 있어서, 내 마음 깊은 곳까지 들어와 날 달래 줄 수가 없어요. 이건 마릴라와 나, 우리 둘만의 슬픔이에요. 아, 마릴라, 우리 이제 아저씨 없이 어떻게 살아가죠?\"",
+      "vocab": [
+        {
+          "lemma": "sob",
+          "level": "고1핵심",
+          "meaning": "흐느껴 울었다",
+          "pos": "동사",
+          "tip": "단모음+단자음이라 과거형을 만들 때 b를 한 번 더 써서 sobbed가 돼요.",
+          "word": "sobbed"
+        },
+        {
+          "lemma": "dull",
+          "level": "수능빈출",
+          "meaning": "둔한, 먹먹한",
+          "pos": "형용사",
+          "tip": "날이 무디거나 지루할 때도 쓰지만, 통증이 찌르지 않고 '둔하고 묵직할' 때도 써요.",
+          "word": "dull"
+        },
+        {
+          "lemma": "comfort",
+          "level": "고1핵심",
+          "meaning": "위로하다, 달래다",
+          "pos": "동사",
+          "tip": "앞 문단에서도 쓰였죠! 슬픈 마음을 따뜻하게 어루만져 준다는 뜻이에요.",
+          "word": "comfort"
+        }
+      ]
+    },
+    {
+      "en": "\"We still have each other, Anne. I don't know what I would do if you weren't here—if you had never come. Oh, Anne, I know I may have been strict and harsh with you sometimes. Still, you must never think I didn't love you just as much as Matthew did. I want to tell you this now while I can. It has never been easy for me to speak from my heart, yet at moments like this it feels easier. I love you as dearly as if you were my own flesh and blood. You have been my joy and my comfort ever since you first came to Green Gables.\"",
+      "ko": "\"우리에게는 서로가 있잖니, 앤. 네가 여기 없었다면—네가 처음부터 오지 않았더라면 내가 어땠을지 상상조차 안 되는구나. 앤, 내가 너한테 좀 엄하고 모질게 굴었던 적도 있다는 거 나도 알아. 하지만 그렇다고 해서 내가 매슈만큼 너를 사랑하지 않았다고 생각하면 절대 안 된다. 말할 수 있을 때 지금 꼭 해 두고 싶구나. 마음속에 있는 말을 입 밖으로 꺼내는 게 나한테는 늘 쉽지 않았지만, 이런 순간에는 조금 더 쉬워지는구나. 나는 네가 내 친딸이나 다름없을 만큼 소중하고 사랑스럽다. 네가 초록 지붕 집에 온 날부터 지금까지, 너는 내 기쁨이자 가장 큰 위안이었어.\"",
+      "vocab": [
+        {
+          "lemma": "strict",
+          "level": "고1핵심",
+          "meaning": "엄격한",
+          "pos": "형용사",
+          "tip": "규칙을 깐깐하게 지키는 성격을 말할 때 써요.",
+          "word": "strict"
+        },
+        {
+          "lemma": "harsh",
+          "level": "수능빈출",
+          "meaning": "모진, 가혹한",
+          "pos": "형용사",
+          "tip": "말이나 태도, 혹은 날씨가 거칠고 매서울 때 자주 쓰는 수능 핵심 형용사예요.",
+          "word": "harsh"
+        },
+        {
+          "lemma": "flesh and blood",
+          "level": "고1핵심",
+          "meaning": "혈육, 친자식",
+          "pos": "숙어",
+          "tip": "살(flesh)과 피(blood)를 나눈 '친가족, 혈육'을 뜻하는 관용 표현이에요.",
+          "word": "flesh and blood"
+        },
+        {
+          "lemma": "comfort",
+          "level": "고1핵심",
+          "meaning": "위안, 위로",
+          "pos": "명사",
+          "tip": "바로 앞 문단에서는 동사(위로하다)였고, 여기서는 명사(위안)로 쓰였어요!",
+          "word": "comfort"
+        }
+      ]
+    },
+    {
+      "en": "Two days later, they carried Matthew Cuthbert over his front doorstep for the last time. He left behind the fields he had farmed, the orchards he had loved, and the trees he had planted. Then Avonlea returned to its usual quiet peace. Even at Green Gables, daily life slipped back into its old routine. Work was done and duties were completed regularly, just as before. Still, there was always an aching sense of \"loss in all familiar things.\" Anne was new to deep grief, so this surprised and saddened her. How could they simply keep going in the old way without Matthew? She felt a sense of shame and guilt when she noticed her own feelings. The sunrises behind the fir trees and the pale pink buds opening in the garden still filled her with sudden joy. Diana's visits still cheered her up, and Diana's lively words made her smile and laugh. In short, the beautiful world of flowers, love, and friendship had lost none of its power to delight her imagination and thrill her heart. Life was still calling out to her with many insistent voices.",
+      "ko": "이틀 뒤, 사람들은 매슈 커스버트를 모시고 집 현관문을 나섰다. 평생 일구어 온 들판과 아끼던 과수원, 직접 심은 나무들을 뒤로한 마지막 길이었다. 그 후 에이번리는 언제나처럼 고요한 평화를 되찾았다. 초록 지붕 집의 일상도 다시 예전 궤도로 돌아왔다. 집안일과 맡은 일들은 전처럼 규칙적으로 이어졌다. 하지만 늘 '익숙한 모든 것 속에 빈자리가 남아 있는 듯한' 아릿한 상실감이 따라다녔다. 깊은 슬픔이 처음이었던 앤은 이 사실이 서글프고도 낯설었다. 매슈 없이도 어떻게 예전처럼 똑같이 살아갈 수 있을까 싶었던 것이다. 게다가 전나무 숲 뒤로 떠오르는 해와 정원에서 피어나는 연분홍 꽃봉오리를 보며 문득 예전 같은 기쁨이 차오르는 걸 느낄 때면, 앤은 왠지 모를 부끄러움과 죄책감마저 들었다. 다이애나가 놀러 오면 여전히 반갑고, 다이애나의 명랑한 말과 행동에 저절로 웃음이 터졌다. 한마디로 꽃과 사랑, 우정이 어우러진 아름다운 세상은 여전히 앤의 상상력을 자극하고 가슴을 뛰게 할 힘을 잃지 않았던 것이다. 삶은 여전히 간절하고 힘찬 목소리로 앤을 부르고 있었다.",
+      "vocab": [
+        {
+          "lemma": "orchard",
+          "level": "고1핵심",
+          "meaning": "과수원",
+          "pos": "명사",
+          "tip": "복수형 -s가 붙어 '과수원들'이라는 뜻으로 쓰였어요.",
+          "word": "orchards"
+        },
+        {
+          "lemma": "routine",
+          "level": "중학필수",
+          "meaning": "일상, 정해진 일과",
+          "pos": "명사",
+          "tip": "slip back into ~ routine 하면 '예전 일상으로 돌아가다'라는 자연스러운 표현이에요.",
+          "word": "routine"
+        },
+        {
+          "lemma": "guilt",
+          "level": "고1핵심",
+          "meaning": "죄책감",
+          "pos": "명사",
+          "tip": "형용사형은 guilty(죄책감을 느끼는, 유죄의)예요.",
+          "word": "guilt"
+        },
+        {
+          "lemma": "insistent",
+          "level": "수능빈출",
+          "meaning": "간절히 요구하는, 끈질긴",
+          "pos": "형용사",
+          "tip": "동사 insist(주장하다, 고집하다)에서 나온 형용사예요.",
+          "word": "insistent"
+        }
+      ]
+    },
+    {
+      "en": "\"It feels somehow disloyal to Matthew to enjoy these things now that he is gone,\" Anne said softly one evening as she walked with Mrs. Allan in the pastor's garden. \"I miss him so much, all the time. Yet, Mrs. Allan, the world and life still seem so beautiful and interesting to me. Today Diana said something funny, and I suddenly caught myself laughing. When Matthew died, I thought I could never laugh again. Somehow, it feels like I shouldn't.\"",
+      "ko": "\"매슈 아저씨가 안 계신데 이런 것들을 즐거워하는 건 아저씨께 도리가 아닌 것 같아요.\" 어느 날 저녁, 앨런 사모님과 목사관 정원을 거닐던 앤이 나지막이 말했다. \"매슈 아저씨가 정말, 매 순간 너무 보고 싶어요. 그런데도 사모님, 제 눈에는 세상과 삶이 여전히 너무 아름답고 흥미롭게 보여요. 오늘도 다이애나가 웃긴 말을 했는데, 어느새 제가 막 웃고 있는 거예요. 그 일이 있고 나서는 다시는 웃을 수 없을 줄 알았거든요. 왠지 그러면 안 될 것만 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "disloyal",
+          "level": "고1핵심",
+          "meaning": "충실하지 못한, 도리에 어긋나는",
+          "pos": "형용사",
+          "tip": "loyal(충실한) 앞에 반대 접두사 dis-가 붙었어요.",
+          "word": "disloyal"
+        },
+        {
+          "lemma": "now that",
+          "level": "수능빈출",
+          "meaning": "~이므로, 이제 ~하니",
+          "pos": "숙어",
+          "tip": "'now that + 주어 + 동사'는 이유나 바뀐 상황을 나타내는 접속사 구문이에요.",
+          "word": "now that"
+        },
+        {
+          "lemma": "catch oneself -ing",
+          "level": "고1핵심",
+          "meaning": "나도 모르게 ~하고 있는 걸 깨닫다",
+          "pos": "숙어",
+          "tip": "catch + 목적어 + -ing 형태로 '누군가 ~하는 걸 알아채다'라는 뜻이 돼요.",
+          "word": "caught myself"
+        }
+      ]
+    },
+    {
+      "en": "\"When Matthew was here, he loved to hear you laugh,\" said Mrs. Allan gently. \"He loved knowing that you found joy in the pleasant things around you. He is simply away right now, and he feels the exact same way. I'm sure we shouldn't close our hearts to the healing comfort that nature offers us. Still, I understand how you feel. We all experience that same feeling. When someone we love isn't here to share our happiness, we feel upset that anything can still make us smile. We almost feel unfaithful to our sorrow when our interest in life begins to return.\"",
+      "ko": "\"매슈 아저씨는 살아 계실 때도 네 웃음소리를 참 좋아하셨잖아.\" 앨런 사모님이 다정하게 말했다. \"네가 주변의 예쁜 것들을 보며 기뻐하는 모습을 흐뭇해하셨지. 지금은 잠시 멀리 떠나 계실 뿐, 마음은 그때와 똑같을 거야. 자연이 건네는 치유의 손길에 마음을 닫아걸 필요는 없단다. 그래도 네 마음이 어떤지 충분히 이해해. 우리 모두 그런 감정을 겪거든. 사랑하는 사람이 곁에 없어서 기쁨을 나눌 수 없을 땐, 무언가가 내 마음을 즐겁게 해 준다는 사실 자체가 괜히 밉고 속상하단다. 삶에 대한 의욕이 다시 돌아오면, 마치 내 슬픔을 배신하는 것 같은 기분이 들기도 하지.\"",
+      "vocab": [
+        {
+          "lemma": "pleasant",
+          "level": "중학필수",
+          "meaning": "기분 좋은, 즐거운",
+          "pos": "형용사",
+          "tip": "please(기쁘게 하다)와 같은 어원에서 나온 단어예요.",
+          "word": "pleasant"
+        },
+        {
+          "lemma": "comfort",
+          "level": "중학필수",
+          "meaning": "위로, 편안함",
+          "pos": "명사",
+          "tip": "동사로 쓰이면 '위로하다'라는 뜻도 돼요.",
+          "word": "comfort"
+        },
+        {
+          "lemma": "unfaithful",
+          "level": "고1핵심",
+          "meaning": "충실하지 못한, 저버리는",
+          "pos": "형용사",
+          "tip": "faith(신뢰, 신의) + -ful + 반대 접두사 un-이 합쳐진 말이에요.",
+          "word": "unfaithful"
+        }
+      ]
+    },
+    {
+      "en": "\"I went down to the graveyard this afternoon to plant a rosebush on Matthew's grave,\" Anne said dreamily. \"I took a cutting from the little white Scotch rosebush that his mother brought from Scotland long ago. Matthew always liked those roses the best because they were so small and sweet on their thorny stems. Planting it by his grave made me feel glad. It felt like I was doing something to make him happy by bringing those flowers close to him. I hope he has roses like that in heaven. Maybe the spirits of all the little white roses he loved for so many summers were waiting there to greet him. Now I must hurry home. Marilla is all alone, and she gets lonely at twilight.\"",
+      "ko": "\"오늘 오후에는 공동묘지에 가서 매슈 아저씨 무덤가에 장미나무를 심고 왔어요.\" 앤이 꿈결처럼 말했다. \"아저씨 어머니가 옛날에 스코틀랜드에서 가져오신 조그만 하얀 스코틀랜드 장미 꺾꽂이를 가져갔어요. 아저씨는 가시 돋친 줄기 끝에 작고 달콤하게 피어나는 그 장미를 늘 제일 좋아하셨거든요. 무덤 옆에 심고 나니 마음이 한결 가벼워졌어요. 아저씨 곁으로 꽃을 데려다드리면 좋아하실 것 같아서요. 천국에도 그런 장미가 피어 있으면 좋겠어요. 아저씨가 수많은 여름 동안 아끼시던 그 작은 하얀 장미들의 영혼이 천국 문 앞에서 아저씨를 마중 나왔을지도 모르잖아요. 이제 얼른 집에 가 봐야 해요. 마릴라 아주머니 혼자 계시면 해 질 녘에 많이 외로워하시거든요.\"",
+      "vocab": [
+        {
+          "lemma": "grave",
+          "level": "중학필수",
+          "meaning": "무덤",
+          "pos": "명사",
+          "tip": "형용사로 쓰이면 '심각한, 중대한'이라는 뜻으로도 수능에 자주 나와요.",
+          "word": "grave"
+        },
+        {
+          "lemma": "thorny",
+          "level": "고1핵심",
+          "meaning": "가시가 많은",
+          "pos": "형용사",
+          "tip": "명사 thorn(가시)에 -y가 붙어 형용사가 되었어요.",
+          "word": "thorny"
+        },
+        {
+          "lemma": "twilight",
+          "level": "고1핵심",
+          "meaning": "황혼, 해 질 녘",
+          "pos": "명사",
+          "tip": "at twilight 하면 '해 질 녘에'라는 뜻의 자주 쓰이는 표현이에요.",
+          "word": "twilight"
+        }
+      ]
+    },
+    {
+      "en": "\"I'm afraid she will feel even lonelier when you go back to college,\" said Mrs. Allan.",
+      "ko": "\"네가 다시 대학에 가면 마릴라 아주머니가 훨씬 더 외로우실 텐데 걱정이다.\" 앨런 사모님이 말했다.",
+      "vocab": [
+        {
+          "lemma": "be afraid (that)",
+          "level": "중학필수",
+          "meaning": "(유감이지만) ~일 것 같다, ~가 걱정이다",
+          "pos": "숙어",
+          "tip": "무섭다는 뜻 외에 '유감스럽게도 ~하다'라고 완곡하게 말할 때 자주 써요.",
+          "word": "I'm afraid"
+        },
+        {
+          "lemma": "lonely",
+          "level": "중학필수",
+          "meaning": "더 외로운",
+          "pos": "형용사",
+          "tip": "even + 비교급(lonelier)은 '훨씬 더 ~한'이라는 뜻으로 비교급을 강조해요.",
+          "word": "lonelier"
+        },
+        {
+          "lemma": "college",
+          "level": "중학필수",
+          "meaning": "대학",
+          "pos": "명사",
+          "tip": "고유한 학업 과정으로서의 대학을 말할 때 관사 없이 go to college라고 써요.",
+          "word": "college"
+        }
+      ]
+    },
+    {
+      "en": "Anne did not answer. She said good night and walked slowly back to Green Gables. Marilla was sitting on the front steps, and Anne sat down beside her. The front door stood open behind them, held in place by a large pink seashell. Its smooth inner curves glowed with soft colors like a sunset over the sea.",
+      "ko": "앤은 대답하지 않았다. 그저 잘 자라는 인사를 남기고 천천히 초록 지붕 집으로 발걸음을 옮겼다. 마릴라는 현관 계단에 앉아 있었고, 앤은 그 옆에 나란히 걸터앉았다. 등 뒤로 열려 있는 현관문은 커다란 분홍빛 소라 껍데기가 받치고 있었다. 매끈한 소라 안쪽 굴곡에는 마치 바다 위 노을을 담아낸 듯한 은은한 빛깔이 감돌았다.",
+      "vocab": [
+        {
+          "lemma": "in place",
+          "level": "고1핵심",
+          "meaning": "제자리에 고정되어",
+          "pos": "숙어",
+          "tip": "hold ~ in place는 '~을 제자리에 잡아 두다, 고정하다'라는 뜻이에요.",
+          "word": "in place"
+        },
+        {
+          "lemma": "smooth",
+          "level": "중학필수",
+          "meaning": "매끄러운, 부드러운",
+          "pos": "형용사",
+          "tip": "반대말은 rough(거친)예요.",
+          "word": "smooth"
+        },
+        {
+          "lemma": "glow",
+          "level": "고1핵심",
+          "meaning": "은은하게 빛나다",
+          "pos": "동사",
+          "tip": "은은한 빛이나 노을빛, 기쁨으로 얼굴이 발그레 빛날 때도 써요.",
+          "word": "glowed"
+        }
+      ]
+    },
+    {
+      "en": "Anne picked a few stems of pale-yellow honeysuckle and tucked them into her hair. She loved the sweet, gentle scent floating above her like a soft blessing whenever she moved.",
+      "ko": "앤은 연노랑 인동덩굴 꽃 줄기를 몇 개 꺾어 머리에 꽂았다. 움직일 때마다 머리 위에서 하늘의 축복처럼 살며시 감도는 달콤하고 은은한 향기가 좋았다.",
+      "vocab": [
+        {
+          "lemma": "tuck",
+          "level": "고1핵심",
+          "meaning": "밀어 넣다, (머리 등에) 꽂다",
+          "pos": "동사",
+          "tip": "tuck A into B는 'A를 B 안에 쏙 집어넣다/꽂다'라는 뜻이에요.",
+          "word": "tucked"
+        },
+        {
+          "lemma": "scent",
+          "level": "고1핵심",
+          "meaning": "향기",
+          "pos": "명사",
+          "tip": "주로 꽃이나 향수처럼 은은하고 좋은 냄새를 가리킬 때 써요.",
+          "word": "scent"
+        },
+        {
+          "lemma": "blessing",
+          "level": "수능빈출",
+          "meaning": "축복",
+          "pos": "명사",
+          "tip": "동사 bless(축복하다)에서 나온 명사예요.",
+          "word": "blessing"
+        }
+      ]
+    },
+    {
+      "en": "\"Doctor Spencer stopped by while you were out,\" Marilla said. \"He told me an eye specialist will be in town tomorrow, and he insists that I go in for an exam. I suppose I should just go and get it over with. I'll be deeply grateful if the doctor can give me the right glasses for my eyes. You won't mind staying here alone while I'm gone, will you? Martin has to drive me into town, and there is still ironing and baking to finish.\"",
+      "ko": "\"네가 나간 사이에 스펜서 의사 선생님이 들르셨단다.\" 마릴라가 말했다. \"내일 읍내에 안과 전문의가 오신다면서, 나보고 꼭 가서 눈 검사를 받아 보라고 신신당부를 하시더구나. 그냥 가서 후딱 해치우고 오는 게 낫겠지. 내 눈에 딱 맞는 안경만 맞춰 줄 수 있다면 더없이 고마울 텐데. 내가 없는 동안 혼자 있어도 괜찮겠니? 마틴이 읍내까지 마차를 몰아 줘야 해서, 다림질이랑 빵 굽는 일도 남아 있는데.\"",
+      "vocab": [
+        {
+          "lemma": "specialist",
+          "level": "고1핵심",
+          "meaning": "전문의, 전문가",
+          "pos": "명사",
+          "tip": "special(특별한) + -ist(사람)가 만나 '특정 분야의 전문가'가 됐어요.",
+          "word": "specialist"
+        },
+        {
+          "lemma": "insist",
+          "level": "수능빈출",
+          "meaning": "강력히 요구하다, 주장하다",
+          "pos": "동사",
+          "tip": "insist that + 주어 + (should) + 동사원형 구문은 수능 단골 문법이에요!",
+          "word": "insists"
+        },
+        {
+          "lemma": "get ~ over with",
+          "level": "고1핵심",
+          "meaning": "(귀찮거나 힘든 일을) 어서 해치우다, 끝내다",
+          "pos": "숙어",
+          "tip": "하기 싫지만 꼭 해야 하는 일을 빨리 끝내고 털어버릴 때 써요.",
+          "word": "get it over with"
+        },
+        {
+          "lemma": "grateful",
+          "level": "수능빈출",
+          "meaning": "고마워하는, 감사하는",
+          "pos": "형용사",
+          "tip": "great(큰)와 철자가 달라요! g-r-a-t-e-f-u-l 철자에 주의하세요.",
+          "word": "grateful"
+        }
+      ]
+    },
+    {
+      "en": "\"I'll be fine. Diana can come over to keep me company. I'll handle all the ironing and baking carefully. Don't worry—I won't put starch on the handkerchiefs or flavor the cake with pain-relief medicine!\"",
+      "ko": "\"전 괜찮아요. 다이애나가 놀러 와서 같이 있어 줄 거예요. 다림질도 빵 굽는 것도 야무지게 잘 해놓을게요. 손수건에 풀을 먹이거나 케이크에 진통제를 넣어 굽는 일은 절대 없을 테니 걱정 마세요!\"",
+      "vocab": [
+        {
+          "lemma": "keep ~ company",
+          "level": "고1핵심",
+          "meaning": "~와 함께 있어 주다, 말벗이 되어 주다",
+          "pos": "숙어",
+          "tip": "여기서 company는 '회사'가 아니라 '함께 있음, 동반'이라는 뜻이에요.",
+          "word": "keep me company"
+        },
+        {
+          "lemma": "handle",
+          "level": "수능빈출",
+          "meaning": "처리하다, 다루다",
+          "pos": "동사",
+          "tip": "명사로는 '손잡이', 동사로는 '일이나 상황을 다루다'라는 뜻이에요.",
+          "word": "handle"
+        },
+        {
+          "lemma": "flavor",
+          "level": "고1핵심",
+          "meaning": "~에 맛을 내다, 향을 더하다",
+          "pos": "동사",
+          "tip": "명사로는 '맛, 풍미'라는 뜻으로 더 자주 쓰여요.",
+          "word": "flavor"
+        }
+      ]
+    },
+    {
+      "en": "Marilla laughed. \"What a girl you were for making mistakes back in those days, Anne! You were always getting into trouble. Honestly, I used to think something had gotten into you. Do you remember the time you dyed your hair?\"",
+      "ko": "마릴라가 웃음을 터뜨렸다. \"앤, 너도 그 시절엔 정말 사고뭉치였지. 하루가 멀다 하고 말썽을 피웠잖아. 솔직히 난 네가 귀신에라도 씐 줄 알았다니까. 머리 염색했던 날 기억나니?\"",
+      "vocab": [
+        {
+          "lemma": "get into trouble",
+          "level": "중학필수",
+          "meaning": "곤경에 처하다, 말썽을 일으키다",
+          "pos": "숙어",
+          "tip": "반대로 '곤경에서 빠져나오다'는 get out of trouble이에요.",
+          "word": "getting into trouble"
+        },
+        {
+          "lemma": "used to",
+          "level": "중학필수",
+          "meaning": "(과거에) ~하곤 했다, ~였었다",
+          "pos": "숙어",
+          "tip": "지금은 그렇지 않은 과거의 습관이나 상태를 나타낼 때 써요.",
+          "word": "used to"
+        },
+        {
+          "lemma": "dye",
+          "level": "고1핵심",
+          "meaning": "염색하다",
+          "pos": "동사",
+          "tip": "die(죽다)와 발음은 같지만 철자가 달라요! 과거형은 dyed예요.",
+          "word": "dyed"
+        }
+      ]
+    },
+    {
+      "en": "\"Yes, I certainly do. I'll never forget it,\" Anne smiled, touching the thick braid wrapped neatly around her head. \"Sometimes I laugh a little now when I think how much I worried about my hair. Still, I don't laugh too much, because it felt like a very real tragedy back then. I really suffered over my hair and my freckles. Now my freckles are finally gone, and people are kind enough to call my hair rich reddish-brown—everyone except Josie Pye, that is. Yesterday she told me she thought it looked redder than ever, or at least my black dress made it seem redder. Then she asked me if red-haired people ever get used to it! Marilla, I've almost decided to give up trying to like Josie Pye. I've made a heroic effort to be nice to her, but she just refuses to be liked.\"",
+      "ko": "\"네, 그럼요. 평생 못 잊을 거예요.\" 앤은 머리에 단정하게 땋아 올린 굵은 머리채를 만지며 미소 지었다. \"예전에 머리 색깔 때문에 얼마나 속을 끓였는지 생각하면 가끔 웃음이 나오기도 해요. 그렇다고 마냥 크게 웃진 못하겠어요. 그땐 정말 제 인생의 커다란 비극 같았거든요. 빨간 머리에 주근깨까지 겹쳐서 얼마나 힘들었는지 몰라요. 이제 주근깨는 다 사라졌고, 다들 제 머리를 멋스러운 적갈색이라고 좋게 말해 주는데, 딱 한 사람 조시 파이만 빼고요. 어제는 제 머리가 예전보다 더 빨개 보인대요. 적어도 검은 상복을 입어서 더 빨갛게 보이나 보다고 하면서, 빨간 머리인 사람들은 자기 머리에 익숙해지는 날이 오긴 하냐고 묻지 뭐예요! 마릴라 아주머니, 전 이제 조시 파이를 좋아해 보려는 노력을 거의 포기했어요. 그 애를 좋아해 보려고 정말 눈물겨운 노력을 다했는데, 조시 파이 본인이 사랑을 받기 싫다는데 어쩌겠어요.\"",
+      "vocab": [
+        {
+          "lemma": "tragedy",
+          "level": "수능빈출",
+          "meaning": "비극",
+          "pos": "명사",
+          "tip": "반대말은 comedy(희극)예요.",
+          "word": "tragedy"
+        },
+        {
+          "lemma": "suffer",
+          "level": "수능빈출",
+          "meaning": "고통받다, 괴로워하다",
+          "pos": "동사",
+          "tip": "suffer from ~ 하면 '~로 고통받다'라는 뜻의 자주 쓰이는 표현이에요.",
+          "word": "suffered"
+        },
+        {
+          "lemma": "heroic",
+          "level": "고1핵심",
+          "meaning": "영웅적인, 대단한",
+          "pos": "형용사",
+          "tip": "hero(영웅)에 -ic가 붙어 형용사가 되었어요.",
+          "word": "heroic"
+        },
+        {
+          "lemma": "get used to",
+          "level": "고1핵심",
+          "meaning": "~에 익숙해지다",
+          "pos": "숙어",
+          "tip": "여기서 to는 전치사라서 뒤에 명사나 동명사(-ing)가 와요. 앞 단락의 used to와 구별하세요!",
+          "word": "get used to"
+        }
+      ]
+    },
+    {
+      "en": "\"Josie is a Pye,\" Marilla said sharply, \"so she can't help being unpleasant. I suppose people like that serve some useful purpose in society, though I have no idea what it is—just like I don't know what prickly weeds are good for. Is Josie going to be a teacher?\"",
+      "ko": "\"조시는 파이 집안 애잖니.\" 마릴라가 톡 쏘듯 말했다. \"그러니 얄밉게 구는 것도 어쩔 수 없지. 그런 부류의 사람들도 세상 어딘가에는 쓸모가 있겠지만, 난 도무지 뭔지 모르겠구나. 마치 가시 돋친 엉겅퀴가 어디에 쓰이는지 모르는 것처럼 말이야. 그런데 조시도 교사가 될 거라니?\"",
+      "vocab": [
+        {
+          "lemma": "sharply",
+          "level": "고1핵심",
+          "meaning": "날카롭게, 톡 쏘듯이",
+          "pos": "부사",
+          "tip": "sharp(날카로운) + -ly 형태예요.",
+          "word": "sharply"
+        },
+        {
+          "lemma": "cannot help -ing",
+          "level": "수능빈출",
+          "meaning": "~하지 않을 수 없다, 어쩔 수 없이 ~하다",
+          "pos": "숙어",
+          "tip": "can't help + -ing는 수능 필수 관용 표현이에요!",
+          "word": "can't help"
+        },
+        {
+          "lemma": "unpleasant",
+          "level": "고1핵심",
+          "meaning": "불쾌한, 얄미운",
+          "pos": "형용사",
+          "tip": "앞 단락에 나온 pleasant(기분 좋은)에 반대 접두사 un-이 붙었어요.",
+          "word": "unpleasant"
+        },
+        {
+          "lemma": "purpose",
+          "level": "중학필수",
+          "meaning": "목적, 용도",
+          "pos": "명사",
+          "tip": "on purpose는 '일부러, 고의로'라는 뜻이에요.",
+          "word": "purpose"
+        }
+      ]
+    },
+    {
+      "en": "\"No, she is going back to Queen's Academy next year. Moody Spurgeon and Charlie Sloane are going back, too. Jane and Ruby are going to teach, and both of them have already found schools. Jane will teach at Newbridge, and Ruby got a school somewhere out west.\"",
+      "ko": "\"아니요, 내년에도 퀸스 학원에 다시 들어간대요. 무디 스퍼전이나 찰리 슬론도 마찬가지래요. 제인이랑 루비는 교사로 나가는데 둘 다 벌써 학교를 구했어요. 제인은 뉴브리지에서 가르치고, 루비는 서쪽 어딘가에 있는 학교로 정해졌대요.\"",
+      "vocab": [
+        {
+          "lemma": "academy",
+          "level": "고1핵심",
+          "meaning": "학원, 전문학교",
+          "pos": "명사",
+          "tip": "학문이나 예술 등을 가르치는 교육 기관을 뜻해요.",
+          "word": "Academy"
+        },
+        {
+          "lemma": "already",
+          "level": "중학필수",
+          "meaning": "이미, 벌써",
+          "pos": "부사",
+          "tip": "긍정문에서 '이미 ~했다'라고 말할 때 주로 have와 과거분사 사이에 와요.",
+          "word": "already"
+        },
+        {
+          "lemma": "somewhere",
+          "level": "중학필수",
+          "meaning": "어딘가에",
+          "pos": "부사",
+          "tip": "장소가 정확히 정해지지 않았을 때 쓰는 부사예요.",
+          "word": "somewhere"
+        }
+      ]
+    },
+    {
+      "en": "\"Gilbert Blythe is going to teach too, isn't he?\" Marilla asked.\n\"Yes,\" Anne answered briefly.",
+      "ko": "\"길버트 블라이스도 교사가 되려나 보구나, 그렇지?\" 마릴라가 물었다.\n\"네.\" 앤이 짧게 대답했다.",
+      "vocab": [
+        {
+          "lemma": "teach",
+          "level": "중학필수",
+          "meaning": "가르치다",
+          "pos": "동사",
+          "tip": "과거형과 과거분사는 taught로 불규칙하게 변해요.",
+          "word": "teach"
+        },
+        {
+          "lemma": "briefly",
+          "level": "수능빈출",
+          "meaning": "짧게, 간단히",
+          "pos": "부사",
+          "tip": "brief(짧은, 간단한)에 -ly가 붙어 '간단히, 짧게'라는 뜻이 됐어요.",
+          "word": "briefly"
+        }
+      ]
+    },
+    {
+      "en": "\"What a handsome young man he is,\" Marilla said thoughtfully. \"I saw him at church last Sunday, and he looked so tall and mature. He looks a lot like his father did at that age. John Blythe was a wonderful boy. He and I used to be very close friends. People even called him my sweetheart.\"",
+      "ko": "\"참 훤칠하고 잘생긴 청년이야.\" 마릴라가 생각에 잠긴 듯 말했다. \"지난 일요일에 교회에서 봤는데 키도 크고 아주 어른스러워 보더구나. 그 나이 때 자기 아버지랑 똑 닮았어. 존 블라이스도 참 괜찮은 소년이었지. 나랑 둘도 없는 친구 사이였거든. 사람들이 내 연인이라고 부를 정도였지.\"",
+      "vocab": [
+        {
+          "lemma": "thoughtfully",
+          "level": "고1핵심",
+          "meaning": "생각에 잠긴 듯이, 사려 깊게",
+          "pos": "부사",
+          "tip": "thoughtful은 문맥에 따라 '생각에 잠긴' 또는 '배려 깊은'이라는 뜻으로 쓰여요.",
+          "word": "thoughtfully"
+        },
+        {
+          "lemma": "mature",
+          "level": "수능빈출",
+          "meaning": "성숙한, 어른스러운",
+          "pos": "형용사",
+          "tip": "반대말은 immature(미성숙한)예요.",
+          "word": "mature"
+        },
+        {
+          "lemma": "sweetheart",
+          "level": "중학필수",
+          "meaning": "연인, 애인",
+          "pos": "명사",
+          "tip": "사랑하는 사람이나 연인을 부를 때 쓰는 다정한 말이에요.",
+          "word": "sweetheart"
+        }
+      ]
+    },
+    {
+      "en": "Anne looked up with sudden interest. \"Oh, Marilla—what happened? Why didn't you—\"",
+      "ko": "앤이 눈을 반짝이며 고개를 번쩍 들었다. \"어머, 마릴라 아주머니—그래서 어떻게 됐어요? 왜 두 분이—\"",
+      "vocab": [
+        {
+          "lemma": "sudden",
+          "level": "중학필수",
+          "meaning": "갑작스러운",
+          "pos": "형용사",
+          "tip": "all of a sudden은 '갑자기'라는 뜻의 자주 쓰이는 표현이에요.",
+          "word": "sudden"
+        },
+        {
+          "lemma": "interest",
+          "level": "중학필수",
+          "meaning": "관심, 흥미",
+          "pos": "명사",
+          "tip": "with interest 하면 '관심을 가지고, 흥미롭게'라는 뜻이에요.",
+          "word": "interest"
+        }
+      ]
+    },
+    {
+      "en": "\"We had an argument. I refused to forgive him when he asked me to. I meant to forgive him later, but I was stubborn and angry, and I wanted to punish him first. He never came back—the Blythes were always very proud and independent. Still, I always felt rather sorry about it. I've always wished I had forgiven him when I had the chance.\"",
+      "ko": "\"우리 둘이 크게 다퉜거든. 존이 용서를 빌었을 때 내가 받아 주지 않았어. 조금 지나면 풀어 줄 생각이었지만, 그땐 내가 고집이 세고 화가 나서 먼저 좀 혼내 주고 싶었거든. 그런데 그 사람은 다시는 돌아오지 않았어. 블라이스 집안 사람들은 다들 자존심이 세고 독립적이었으니까. 그래도 마음 한구석엔 늘 미안함이 남았지. 기회가 있었을 때 용서해 줄 걸 그랬다고 늘 후회했단다.\"",
+      "vocab": [
+        {
+          "lemma": "argument",
+          "level": "수능빈출",
+          "meaning": "말다툼, 논쟁",
+          "pos": "명사",
+          "tip": "동사 argue(다투다, 주장하다)의 명사형이에요. e가 빠지는 철자에 주의하세요!",
+          "word": "argument"
+        },
+        {
+          "lemma": "forgive",
+          "level": "중학필수",
+          "meaning": "용서하다",
+          "pos": "동사",
+          "tip": "과거형은 forgave, 과거분사는 forgiven이에요.",
+          "word": "forgive"
+        },
+        {
+          "lemma": "stubborn",
+          "level": "수능빈출",
+          "meaning": "고집 센, 완고한",
+          "pos": "형용사",
+          "tip": "성격이나 태도가 꺾이지 않고 고집스러울 때 쓰는 필수 수능 단어예요.",
+          "word": "stubborn"
+        },
+        {
+          "lemma": "independent",
+          "level": "고1핵심",
+          "meaning": "독립적인, 자주적인",
+          "pos": "형용사",
+          "tip": "dependent(의존적인) 앞에 반대 접두사 in-이 붙었어요.",
+          "word": "independent"
+        }
+      ]
+    },
+    {
+      "en": "\"So you've had a bit of romance in your life, too,\" Anne said softly.",
+      "ko": "\"아주머니 인생에도 그런 로맨스가 있었군요.\" 앤이 나지막이 말했다.",
+      "vocab": [
+        {
+          "lemma": "romance",
+          "level": "중학필수",
+          "meaning": "로맨스, 연애 사건",
+          "pos": "명사",
+          "tip": "형용사형은 romantic(낭만적인)이에요.",
+          "word": "romance"
+        },
+        {
+          "lemma": "softly",
+          "level": "중학필수",
+          "meaning": "부드럽게, 나지막이",
+          "pos": "부사",
+          "tip": "목소리를 낮추어 조용하고 부드럽게 말할 때 자주 써요.",
+          "word": "softly"
+        }
+      ]
+    },
+    {
+      "en": "\"Yes, I suppose you could call it that. You wouldn't guess it just by looking at me, would you? You can never judge people by their outside appearance. Everyone has forgotten about John and me. I had even forgotten myself. Still, all those memories came rushing back when I saw Gilbert last Sunday.\"",
+      "ko": "\"그래, 뭐 그렇게 부를 수도 있겠지. 내 겉모습만 봐서는 전혀 상상도 못 했을 테지? 사람은 겉모습만 보고는 절대 알 수 없는 법이란다. 존이랑 내 이야기는 이제 세상 사람들 다 잊었을 거야. 나조차도 잊고 살았는걸. 그런데 지난 일요일에 길버트를 보니까 옛날 기억이 한꺼번에 밀려오더구나.\"",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "~라고 생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "I suppose ~ 는 '내 생각엔 ~인 것 같아'라고 부드럽게 말할 때 자주 써요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "judge",
+          "level": "고1핵심",
+          "meaning": "판단하다",
+          "pos": "동사",
+          "tip": "judge A by B는 'B를 보고 A를 판단하다'라는 뜻의 자주 쓰이는 구문이에요.",
+          "word": "judge"
+        },
+        {
+          "lemma": "appearance",
+          "level": "수능빈출",
+          "meaning": "겉모습, 외모",
+          "pos": "명사",
+          "tip": "appear(나타나다, ~처럼 보이다)에서 나온 명사예요. '출현, 등장'이라는 뜻도 있어요.",
+          "word": "appearance"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "이 글에서 마릴라가 젊은 시절 존 블라이스와 다시 이어지지 못했던 가장 큰 이유는 무엇인가요?",
+      "options": [
+        "존 블라이스가 다른 마을로 일자리를 구해 떠났기 때문에",
+        "존이 사과했을 때 마릴라가 화가 나서 고집을 부리며 용서하지 않았기 때문에",
+        "마릴라의 가족들이 블라이스 집안과의 만남을 반대했기 때문에",
+        "둘 다 다른 사람과 이미 결혼하기로 약속했기 때문에"
+      ],
+      "answer": 1,
+      "explanation": "마릴라는 존이 용서를 빌었을 때 화가 나고 고집이 세서 바로 용서하지 않고 먼저 혼내 주려 했고, 자존심이 센 존은 다시 돌아오지 않았다고 털어놓아요."
+    },
+    {
+      "question": "다음 두 문장에 들어갈 표현의 뜻으로 올바르게 짝지어진 것은?\\n① I used to think something had gotten into you.\\n② Do red-haired people ever get used to it?",
+      "options": [
+        "① ~하곤 했다 / ② ~에 익숙해지다",
+        "① ~에 익숙하다 / ② ~를 사용하다",
+        "① ~하기 위해 사용되다 / ② ~하곤 했다",
+        "① ~을 포기하다 / ② ~을 후회하다"
+      ],
+      "answer": 0,
+      "explanation": "'used to + 동사원형'은 과거에 '~하곤 했다(예전엔 ~였다)'라는 뜻이고, 'get used to + 명사/-ing'는 '~에 익숙해지다'라는 뜻이에요!"
+    },
+    {
+      "question": "다음 문장에서 각 단어의 뜻이 문맥과 가장 잘 어울리는 것은?\\n\"He insists that I go in for an exam.\" / \"I was stubborn and angry.\"",
+      "options": [
+        "insist: 망설이다 / stubborn: 친절한",
+        "insist: 강력히 요구하다 / stubborn: 고집 센",
+        "insist: 거절하다 / stubborn: 부끄러워하는",
+        "insist: 사과하다 / stubborn: 독립적인"
+      ],
+      "answer": 1,
+      "explanation": "스펜서 의사는 마릴라에게 안과 검진을 꼭 받으라고 강력히 요구(insist)했고, 마릴라는 젊은 시절 자신이 고집이 세고(stubborn) 화가 나 있었다고 회상해요."
+    }
+  ]
+}

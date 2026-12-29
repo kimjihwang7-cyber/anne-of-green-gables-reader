@@ -1,0 +1,1121 @@
+{
+  "chapter": 6,
+  "title_en": "Marilla Makes Up Her Mind",
+  "title_ko": "마릴라의 결심",
+  "summary_ko": "착오를 바로잡으려 스펜서 부인 댁을 찾은 마릴라와 앤 앞에, 앤을 데려가겠다는 매서운 블류엣 부인이 나타납니다.",
+  "paragraphs": [
+    {
+      "en": "However, they finally reached their destination. Mrs. Spencer lived in a big yellow house at White Sands Cove. She opened the door with surprise and warmth mixed on her kind expression.",
+      "ko": "하지만 두 사람은 머지않아 목적지에 도착했어요. 스펜서 부인은 화이트샌즈 코브의 커다란 노란 집에 살고 있었고, 놀라움과 반가움이 뒤섞인 다정한 표정으로 문을 열어 주었어요.",
+      "vocab": [
+        {
+          "lemma": "destination",
+          "level": "고1핵심",
+          "meaning": "목적지",
+          "pos": "명사",
+          "tip": "destin(정하다) + -ation이 합쳐져 '가기로 정해진 곳'이라는 뜻이 돼요.",
+          "word": "destination"
+        },
+        {
+          "lemma": "warmth",
+          "level": "고1핵심",
+          "meaning": "따뜻함, 온기",
+          "pos": "명사",
+          "tip": "형용사 warm(따뜻한)에 -th를 붙여 만든 명사형이에요.",
+          "word": "warmth"
+        },
+        {
+          "lemma": "expression",
+          "level": "고1핵심",
+          "meaning": "표정, 표현",
+          "pos": "명사",
+          "tip": "글이나 말의 '표현'뿐 아니라 얼굴의 '표정'이라는 뜻으로도 자주 쓰여요.",
+          "word": "expression"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh my!\" she exclaimed. \"You are the last people I expected to see today, but I am truly glad you came. Will you put your horse in the barn? And how are you doing, Anne?\"",
+      "ko": "\"어머나!\" 스펜서 부인이 반갑게 소리쳤어요. \"오늘 오실 줄은 꿈에도 생각 못 했는데, 정말 잘 오셨네요! 말은 마구간에 넣어 두실 거죠? 그리고 앤, 너는 잘 지냈니?\"",
+      "vocab": [
+        {
+          "lemma": "exclaim",
+          "level": "고1핵심",
+          "meaning": "소리치다, 감탄하며 말하다",
+          "pos": "동사",
+          "tip": "놀라거나 반가울 때 감정을 담아 크게 말하는 동사예요.",
+          "word": "exclaimed"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "예상하다, 기대하다",
+          "pos": "동사",
+          "tip": "the last people I expected to see는 '전혀 예상하지 못한 사람들'이라는 관용 표현이에요.",
+          "word": "expected"
+        },
+        {
+          "lemma": "truly",
+          "level": "중학필수",
+          "meaning": "정말로, 진심으로",
+          "pos": "부사",
+          "tip": "true에서 끝의 e를 빼고 -ly를 붙이는 철자에 주의하세요.",
+          "word": "truly"
+        }
+      ]
+    },
+    {
+      "en": "\"I'm as well as can be expected, thank you,\" Anne said without a smile. A deep gloom seemed to have settled over her.",
+      "ko": "\"이만하면 괜찮은 편이에요, 감사합니다.\" 앤은 웃음기 하나 없는 얼굴로 대답했어요. 금방이라도 시들어 버릴 것처럼 깊은 우울함이 앤의 마음을 무겁게 짓누르고 있는 듯했지요.",
+      "vocab": [
+        {
+          "lemma": "without a smile",
+          "level": "중학필수",
+          "meaning": "웃음기 없이",
+          "pos": "숙어",
+          "tip": "without + 명사 형태로 '~없이'라는 상황을 깔끔하게 나타낼 수 있어요.",
+          "word": "without a smile"
+        },
+        {
+          "lemma": "gloom",
+          "level": "수능빈출",
+          "meaning": "우울함, 어두운 기분",
+          "pos": "명사",
+          "tip": "gloomy(우울한)의 명사형으로 분위기나 마음이 무겁게 가라앉은 느낌을 전해요.",
+          "word": "gloom"
+        },
+        {
+          "lemma": "settle",
+          "level": "고1핵심",
+          "meaning": "자리 잡다, 내려앉다",
+          "pos": "동사",
+          "tip": "안개나 어두운 기분이 위에서 '가라앉다, 감싸다'라는 뜻으로도 쓰여요.",
+          "word": "settled"
+        }
+      ]
+    },
+    {
+      "en": "\"I suppose we can stay a little while to rest our horse,\" said Marilla, \"but I promised Matthew I would be home early. The truth is, Mrs. Spencer, there has been a strange mistake somewhere, and I came here to find out what happened. Matthew and I sent a message asking you to bring us a boy from the orphanage. We told your brother Robert to let you know we wanted a boy ten or eleven years old.\"",
+      "ko": "\"말을 좀 쉬게 해 주느라 잠깐은 머물 수 있을 거예요.\" 마릴라가 말했어요. \"하지만 매슈에게 일찍 집에 돌아가겠다고 약속했거든요. 사실 스펜서 부인, 어딘가에서 이상한 착오가 생긴 것 같아서 어떻게 된 일인지 알아보러 왔어요. 매슈랑 나는 고아원에서 남자아이를 데려다 달라고 전갈을 보냈어요. 부인의 오빠인 로버트 씨에게 열 살이나 열한 살짜리 사내아이를 원한다고 전해 달라고 했거든요.\"",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "추측하다, ~일 거라 생각하다",
+          "pos": "동사",
+          "tip": "부드럽게 '아마 ~일 거예요'라고 말할 때 문장 앞에 I suppose를 자주 붙여요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "mistake",
+          "level": "중학필수",
+          "meaning": "실수, 착오",
+          "pos": "명사",
+          "tip": "make a mistake(실수하다)처럼 일상과 독해 모두에서 꼭 나오는 단어예요.",
+          "word": "mistake"
+        },
+        {
+          "lemma": "orphanage",
+          "level": "고1핵심",
+          "meaning": "고아원",
+          "pos": "명사",
+          "tip": "orphan(고아)에 장소를 뜻하는 -age가 붙어 '고아원'이 되었어요.",
+          "word": "orphanage"
+        }
+      ]
+    },
+    {
+      "en": "\"Marilla Cuthbert, you can't be serious!\" Mrs. Spencer cried in shock. \"Why, Robert sent a message through his daughter Nancy, and she told us you wanted a girl—didn't she, Flora Jane?\" She turned to her daughter, who had just appeared on the steps.",
+      "ko": "\"마릴라 커스버트 씨, 설마 정말이에요?!\" 스펜서 부인이 깜짝 놀라 외쳤어요. \"어머나, 로버트 오빠가 딸 낸시 편으로 말을 전했는데, 낸시가 분명히 두 분이 여자아이를 원하신다고 했단 말이에요. 그렇지 않니, 플로라 제인?\" 부인은 마침 현관 계단에 모습을 드러낸 딸을 돌아보며 물었어요.",
+      "vocab": [
+        {
+          "lemma": "serious",
+          "level": "중학필수",
+          "meaning": "진심인, 심각한",
+          "pos": "형용사",
+          "tip": "상대 말에 놀라 '진짜야?'라고 되물을 때 you can't be serious처럼 쓰여요.",
+          "word": "serious"
+        },
+        {
+          "lemma": "shock",
+          "level": "중학필수",
+          "meaning": "충격, 놀람",
+          "pos": "명사",
+          "tip": "in shock는 '충격을 받아서, 깜짝 놀라서'라는 뜻의 짧은 전치사구예요.",
+          "word": "shock"
+        },
+        {
+          "lemma": "appear",
+          "level": "중학필수",
+          "meaning": "나타나다, 모습을 드러내다",
+          "pos": "동사",
+          "tip": "반대말은 disappear(사라지다)로 함께 묶어 외우면 좋아요.",
+          "word": "appeared"
+        }
+      ]
+    },
+    {
+      "en": "\"She certainly did, Miss Cuthbert,\" Flora Jane confirmed sincerely.",
+      "ko": "\"네, 정말로 그랬어요, 커스버트 아가씨.\" 플로라 제인이 진지한 얼굴로 맞장구를 쳤어요.",
+      "vocab": [
+        {
+          "lemma": "certainly",
+          "level": "중학필수",
+          "meaning": "확실히, 틀림없이",
+          "pos": "부사",
+          "tip": "certain(확실한) + -ly 형태예요. 대화에서 강하게 동의할 때도 써요.",
+          "word": "certainly"
+        },
+        {
+          "lemma": "confirm",
+          "level": "고1핵심",
+          "meaning": "확인해 주다, 사실임을 밝히다",
+          "pos": "동사",
+          "tip": "con(함께) + firm(단단한)이 만나 '사실을 단단히 확인하다'라는 뜻이 돼요.",
+          "word": "confirmed"
+        },
+        {
+          "lemma": "sincerely",
+          "level": "고1핵심",
+          "meaning": "진심으로, 진지하게",
+          "pos": "부사",
+          "tip": "영어 편지 끝인사 'Sincerely yours'에서도 자주 볼 수 있는 단어예요.",
+          "word": "sincerely"
+        }
+      ]
+    },
+    {
+      "en": "\"I'm terribly sorry,\" said Mrs. Spencer. \"It's such a pity, but it truly wasn't my fault, Miss Cuthbert. I did my very best, and I believed I was following your instructions. Nancy is terribly careless. I have often had to scold her for not paying attention.\"",
+      "ko": "\"정말 너무 죄송해요.\" 스펜서 부인이 말했어요. \"정말 딱한 일이네요. 하지만 커스버트 아가씨도 보시다시피 제 잘못은 아니었답니다. 저는 최선을 다했고, 아가씨의 부탁대로 했다고 생각했거든요. 낸시가 워낙 덤벙대고 정신이 없어요. 그 애가 부주의한 것 때문에 야단친 적도 한두 번이 아니랍니다.\"",
+      "vocab": [
+        {
+          "lemma": "fault",
+          "level": "중학필수",
+          "meaning": "잘못, 책임",
+          "pos": "명사",
+          "tip": "It wasn't my fault(내 잘못이 아니었다)처럼 회화에서 매우 자주 쓰여요.",
+          "word": "fault"
+        },
+        {
+          "lemma": "instruction",
+          "level": "고1핵심",
+          "meaning": "지시, 안내 사항",
+          "pos": "명사",
+          "tip": "'지시 사항'이나 '설명서'를 뜻할 때는 주로 복수형 instructions로 써요.",
+          "word": "instructions"
+        },
+        {
+          "lemma": "careless",
+          "level": "중학필수",
+          "meaning": "부주의한, 덤벙대는",
+          "pos": "형용사",
+          "tip": "care(주의) + -less(없는)가 합쳐진 말로, 반대말은 careful이에요.",
+          "word": "careless"
+        },
+        {
+          "lemma": "scold",
+          "level": "고1핵심",
+          "meaning": "야단치다, 꾸짖다",
+          "pos": "동사",
+          "tip": "scold A for B는 'B 때문에 A를 혼내다'라는 구조로 시험에 잘 나와요.",
+          "word": "scold"
+        }
+      ]
+    },
+    {
+      "en": "\"It was our own fault,\" Marilla admitted calmly. \"We should have come to you directly instead of passing an important message from person to person like that. Anyway, the mistake has already happened, and all we can do now is fix it. Can we send the child back to the orphanage? I guess they will take her back, won't they?\"",
+      "ko": "\"우리 잘못이에요.\" 마릴라가 체념한 듯 차분히 인정했어요. \"그렇게 입에서 입으로 중요한 말을 건네게 둘 게 아니라, 우리가 직접 찾아왔어야 했어요. 어쨌든 실수는 이미 벌어졌고, 이제 우리가 할 일은 바로잡는 것뿐이지요. 아이를 고아원으로 다시 돌려보낼 수 있을까요? 거기서 다시 받아 주겠지요, 그렇죠?\"",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다",
+          "pos": "동사",
+          "tip": "자신의 잘못이나 사실을 솔직히 '인정하다'라는 뜻의 수능 빈출 동사예요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "directly",
+          "level": "중학필수",
+          "meaning": "직접, 곧바로",
+          "pos": "부사",
+          "tip": "중간에 누군가를 거치지 않고 '직접'이라는 뜻으로 쓰였어요.",
+          "word": "directly"
+        },
+        {
+          "lemma": "instead of",
+          "level": "중학필수",
+          "meaning": "~하는 대신에",
+          "pos": "숙어",
+          "tip": "전치사구이므로 뒤에 명사나 동명사(-ing)가 이어져요.",
+          "word": "instead of"
+        }
+      ]
+    },
+    {
+      "en": "\"I suppose so,\" Mrs. Spencer said thoughtfully, \"but I don't think it will be necessary to send her back. Mrs. Peter Blewett visited here yesterday, and she told me she wished she had asked me to bring a little girl to help her. You know Mrs. Peter has a big family, and it is hard for her to find help. Anne will be the exact right girl for her. Honestly, I think this is a real blessing!\"",
+      "ko": "\"아마 그러겠죠.\" 스펜서 부인이 곰곰이 생각하며 말했어요. \"하지만 굳이 돌려보낼 필요는 없을 것 같아요. 어제 피터 블류엣 부인이 여기 들렀는데, 일손을 도울 여자아이를 하나 데려다 달라고 나한테 부탁할 걸 그랬다며 얼마나 아쉬워했는지 몰라요. 아시다시피 블류엣 부인 댁은 식구가 엄청 많아서 일할 사람 구하기가 하늘의 별 따기잖아요. 앤이 그 집에 딱 맞는 아이일 거예요. 이건 정말 하늘이 도운 행운이나 다름없다니까요!\"",
+      "vocab": [
+        {
+          "lemma": "thoughtfully",
+          "level": "고1핵심",
+          "meaning": "생각에 잠겨, 신중하게",
+          "pos": "부사",
+          "tip": "thoughtful(생각이 깊은)에서 나온 부사로 곰곰이 생각하며 말하는 모습이에요.",
+          "word": "thoughtfully"
+        },
+        {
+          "lemma": "necessary",
+          "level": "중학필수",
+          "meaning": "필요한",
+          "pos": "형용사",
+          "tip": "c가 1개, s가 2개 들어가는 철자(ne-c-e-ss-ary)를 헷갈리지 않게 조심하세요.",
+          "word": "necessary"
+        },
+        {
+          "lemma": "blessing",
+          "level": "고1핵심",
+          "meaning": "축복, 고마운 행운",
+          "pos": "명사",
+          "tip": "동사 bless(축복하다)에서 나온 명사로 '정말 다행인 일'을 뜻해요.",
+          "word": "blessing"
+        }
+      ]
+    },
+    {
+      "en": "Marilla did not look convinced that luck had anything to do with it. Here was an unexpectedly easy chance to pass this unwanted orphan to someone else, yet she did not feel grateful at all.",
+      "ko": "하지만 마릴라는 이게 무슨 하늘이 도운 행운이라는 말에 전혀 공감하지 않는 눈치였어요. 원치 않았던 고아 아이를 손쉽게 다른 사람에게 넘길 뜻밖의 좋은 기회가 찾아왔는데도, 마릴라는 조금도 고맙다는 생각이 들지 않았거든요.",
+      "vocab": [
+        {
+          "lemma": "convinced",
+          "level": "수능빈출",
+          "meaning": "확신하는, 납득한",
+          "pos": "형용사",
+          "tip": "convince(납득시키다)의 과거분사로 '납득한, 믿는'이라는 뜻으로 자주 써요.",
+          "word": "convinced"
+        },
+        {
+          "lemma": "unexpectedly",
+          "level": "고1핵심",
+          "meaning": "뜻밖에, 예상치 못하게",
+          "pos": "부사",
+          "tip": "un(아닌) + expect(예상하다) + -ed + -ly가 합쳐져 '예상 밖으로'가 돼요.",
+          "word": "unexpectedly"
+        },
+        {
+          "lemma": "grateful",
+          "level": "고1핵심",
+          "meaning": "고마워하는, 감사하는",
+          "pos": "형용사",
+          "tip": "thankful과 같은 뜻으로 고등 독해 지문에 훨씬 자주 나오는 핵심 단어예요.",
+          "word": "grateful"
+        }
+      ]
+    },
+    {
+      "en": "Marilla only knew Mrs. Peter Blewett by sight as a tiny, sharp-faced woman with not a bit of extra fat on her bones. Still, she had heard plenty about her. People said Mrs. Peter was a harsh boss who drove everyone to exhaustion. Former servant girls told scary stories about her bad temper, her greed, and her rude, troublesome children. Marilla felt a sudden wave of guilt at the thought of leaving Anne in that woman's \"gentle\" care.",
+      "ko": "마릴라는 피터 블류엣 부인을 그저 얼굴만 아는 사이였어요. 몸에 살점 하나 없이 바싹 마르고 날카로운 인상의 작은 여자였지요. 하지만 소문은 익히 들어 잘 알고 있었어요. 사람들은 블류엣 부인이 남들을 기진맥진할 때까지 몰아세우는 매서운 주인이라고 했거든요. 그 집에서 일하다 그만둔 하녀들은 부인의 고약한 성미와 구두쇠 같은 인색함, 그리고 버릇없고 말썽만 부리는 아이들에 대해 무서운 이야기를 늘어놓곤 했어요. 마릴라는 앤을 그런 여자의 그 '따뜻한' 보살핌에 맡긴다고 생각하니 문득 양심이 찔렸어요.",
+      "vocab": [
+        {
+          "lemma": "harsh",
+          "level": "고1핵심",
+          "meaning": "가혹한, 모진",
+          "pos": "형용사",
+          "tip": "사람의 태도나 날씨, 현실 등이 '매섭고 가혹하다'고 할 때 자주 쓰여요.",
+          "word": "harsh"
+        },
+        {
+          "lemma": "exhaustion",
+          "level": "수능빈출",
+          "meaning": "극심한 피로, 탈진",
+          "pos": "명사",
+          "tip": "exhaust(지치게 하다)의 명사형으로 기운이 완전히 바닥난 상태를 뜻해요.",
+          "word": "exhaustion"
+        },
+        {
+          "lemma": "temper",
+          "level": "고1핵심",
+          "meaning": "성질, 화",
+          "pos": "명사",
+          "tip": "lose one's temper는 '화를 내다'라는 뜻의 필수 숙어예요.",
+          "word": "temper"
+        },
+        {
+          "lemma": "guilt",
+          "level": "고1핵심",
+          "meaning": "죄책감",
+          "pos": "명사",
+          "tip": "형용사형은 guilty(죄책감을 느끼는, 유죄의)예요.",
+          "word": "guilt"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, I'll step inside and we can discuss the matter,\" she said.",
+      "ko": "\"자, 안으로 들어가서 이 문제를 이야기해 봅시다.\" 마릴라가 말했어요.",
+      "vocab": [
+        {
+          "lemma": "discuss",
+          "level": "중학필수",
+          "meaning": "논의하다, 이야기하다",
+          "pos": "동사",
+          "tip": "discuss는 타동사라서 뒤에 about을 붙이지 않고 바로 목적어가 와요!",
+          "word": "discuss"
+        },
+        {
+          "lemma": "matter",
+          "level": "중학필수",
+          "meaning": "문제, 일",
+          "pos": "명사",
+          "tip": "동사로는 '중요하다', 명사로는 '일, 문제, 물질' 등 뜻이 다양해요.",
+          "word": "matter"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, look—Mrs. Peter is walking up the path at this very moment!\" cried Mrs. Spencer. She hurried her guests down the hall into the living room. A freezing chill hit them there. It felt as if the air had stayed trapped behind dark green blinds so long that all warmth was gone. \"How lucky! Now we can settle this right away. Take the armchair, Miss Cuthbert. Anne, sit here on the footstool and don't wiggle. Let me take your hats. Flora Jane, go put the kettle on the stove. Good afternoon, Mrs. Blewett! We were just saying how fortunate it is that you dropped by. Let me introduce you two ladies: Mrs. Blewett, Miss Cuthbert. Please excuse me for just a second. I forgot to tell Flora Jane to take the buns out of the oven.\"",
+      "ko": "\"어머나, 저기 봐요! 마침 딱 맞춰 피터 부인이 길 따라 올라오고 있잖아요!\" 스펜서 부인이 소리치며 손님들을 복도 너머 거실로 바쁘게 안내했어요. 거실 안에는 짙은 초록색 블라인드 뒤에 공기가 너무 오래 갇혀 온기마저 싹 빠져나간 듯, 뼛속까지 파고드는 냉기가 감돌고 있었어요. \"정말 잘됐네요. 당장 이 일을 매듭지을 수 있겠어요. 커스버트 아가씨는 팔걸이의자에 앉으세요. 앤, 넌 여기 보조 의자에 꼼지락거리지 말고 얌전히 앉아 있으렴. 모자는 이리 주세요. 플로라 제인, 나가서 주전자에 물 좀 올려라. 안녕하세요, 블류엣 부인! 마침 들러 주셔서 얼마나 다행인지 막 이야기하던 참이었어요. 두 분 인사 나누시죠. 이쪽은 블류엣 부인, 이쪽은 커스버트 아가씨예요. 잠깐만 실례할게요. 플로라 제인에게 오븐에서 빵을 꺼내라고 말하는 걸 깜빡했네요.\"",
+      "vocab": [
+        {
+          "lemma": "settle",
+          "level": "고1핵심",
+          "meaning": "해결하다, 마무리 짓다",
+          "pos": "동사",
+          "tip": "3문단에서는 '(기분이) 내려앉다'로, 여기서는 '문제를 해결하다'라는 뜻으로 쓰였어요.",
+          "word": "settle"
+        },
+        {
+          "lemma": "fortunate",
+          "level": "고1핵심",
+          "meaning": "운이 좋은, 다행스러운",
+          "pos": "형용사",
+          "tip": "fortune(행운)에서 나온 형용사예요. 반대말은 unfortunate예요.",
+          "word": "fortunate"
+        },
+        {
+          "lemma": "introduce",
+          "level": "중학필수",
+          "meaning": "소개하다",
+          "pos": "동사",
+          "tip": "intro(안으로) + duce(이끌다)가 만나 '서로 알게 이끌다(소개하다)'가 돼요.",
+          "word": "introduce"
+        },
+        {
+          "lemma": "excuse",
+          "level": "중학필수",
+          "meaning": "양해하다, 실례를 용서하다",
+          "pos": "동사",
+          "tip": "Excuse me for a second는 '잠시 실례할게요'라는 자연스러운 표현이에요.",
+          "word": "excuse"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Spencer pulled up the blinds and hurried out of the room. Anne sat silently on the footstool with her hands held tightly in her lap, staring at Mrs. Blewett as if frozen in place. Was she really going to be handed over to this sharp-faced, sharp-eyed woman? A painful lump rose in her throat, and her eyes began to sting. She was just starting to worry that she could not hold back her tears when Mrs. Spencer walked back in, glowing and smiling. She looked completely ready to handle any problem—body, mind, or soul—and solve it on the spot.",
+      "ko": "스펜서 부인은 블라인드를 걷어 올린 뒤 서둘러 방을 나갔어요. 앤은 무릎 위에 두 손을 꽉 쥔 채 보조 의자에 입을 꾹 다물고 앉아, 마치 그 자리에 얼어붙은 듯 블류엣 부인을 빤히 쳐다보았어요. 정말로 이 날카로운 얼굴에 날카로운 눈매를 가진 여자에게 맡겨지게 되는 걸까요? 목구멍이 턱 막히며 덩어리가 치밀어 오르고 눈이 따끔거리기 시작했어요. 이제 도저히 눈물을 참을 수 없겠다 싶어 겁이 나던 바로 그 순간, 얼굴이 발그레하게 달아오른 채 환하게 웃으며 스펜서 부인이 돌아왔어요. 스펜서 부인은 몸이든 마음이든 영혼이든 어떤 어려운 문제라도 척척 처리해서 그 자리에서 해결해 버릴 듯 당당한 기세였어요.",
+      "vocab": [
+        {
+          "lemma": "silently",
+          "level": "중학필수",
+          "meaning": "조용히, 말없이",
+          "pos": "부사",
+          "tip": "silent(조용한)에 -ly를 붙인 부사예요. 명사형은 silence예요.",
+          "word": "silently"
+        },
+        {
+          "lemma": "stare",
+          "level": "고1핵심",
+          "meaning": "빤히 쳐다보다, 응시하다",
+          "pos": "동사",
+          "tip": "stare at은 '눈을 떼지 않고 빤히 바라보다'라는 뜻의 빈출 표현이에요.",
+          "word": "staring"
+        },
+        {
+          "lemma": "hold back",
+          "level": "고1핵심",
+          "meaning": "(눈물·감정을) 참다, 억누르다",
+          "pos": "숙어",
+          "tip": "뒤로 붙잡아 둔다는 이미지로 '눈물이나 감정을 꾹 참다'라는 뜻이 돼요.",
+          "word": "hold back"
+        },
+        {
+          "lemma": "on the spot",
+          "level": "수능빈출",
+          "meaning": "그 자리에서 즉시",
+          "pos": "숙어",
+          "tip": "'바로 그 지점에서'라는 뜻에서 '즉석에서, 곧바로'라는 의미로 쓰여요.",
+          "word": "on the spot"
+        }
+      ]
+    },
+    {
+      "en": "\"It seems there has been a misunderstanding about this little girl, Mrs. Blewett,\" she said. \"I was under the impression that Mr. and Miss Cuthbert wanted to adopt a girl. That is certainly what I was told. However, it turns out they actually wanted a boy. So if you still feel the same way you did yesterday, I think she will be just right for you.\"",
+      "ko": "\"블류엣 부인, 이 작은 여자아이를 두고 좀 오해가 있었던 모양이에요.\" 스펜서 부인이 말했어요. \"저는 커스버트 남매가 여자아이를 입양하고 싶어 하신 줄 알았거든요. 분명히 그렇게 전해 들었으니까요. 그런데 알고 보니 남자아이를 원하셨다는군요. 그러니 부인께서 어제 말씀하신 그대로 여전히 생각이 같으시다면, 이 아이가 부인 댁에 딱 맞을 것 같아요.\"",
+      "vocab": [
+        {
+          "lemma": "misunderstanding",
+          "level": "고1핵심",
+          "meaning": "오해, 착오",
+          "pos": "명사",
+          "tip": "mis(잘못) + understand(이해하다) + -ing가 만나 '오해'가 되었어요.",
+          "word": "misunderstanding"
+        },
+        {
+          "lemma": "impression",
+          "level": "수능빈출",
+          "meaning": "인상, 생각",
+          "pos": "명사",
+          "tip": "be under the impression that ~은 '~라고 생각하다(착각하다)'라는 핵심 표현이에요.",
+          "word": "impression"
+        },
+        {
+          "lemma": "adopt",
+          "level": "수능빈출",
+          "meaning": "입양하다, 채택하다",
+          "pos": "동사",
+          "tip": "아이를 '입양하다'뿐 아니라 방법이나 규칙을 '채택하다'라는 뜻으로도 아주 자주 나와요.",
+          "word": "adopt"
+        }
+      ]
+    },
+    {
+      "en": "Mrs. Blewett glanced sharply over Anne from head to foot. \"How old are you, and what's your name?\" she demanded.",
+      "ko": "블류엣 부인은 머리부터 발끝까지 앤을 매섭게 훑어보았어요. \"몇 살이고 이름이 뭐니?\" 부인이 다그치듯 물었어요.",
+      "vocab": [
+        {
+          "lemma": "glance",
+          "level": "고1핵심",
+          "meaning": "힐끗 보다, 빠르게 훑어보다",
+          "pos": "동사",
+          "tip": "잠깐 스치듯 빠르게 보는 동작이에요. stare(빤히 보다)와 구분해 두세요.",
+          "word": "glanced"
+        },
+        {
+          "lemma": "from head to foot",
+          "level": "중학필수",
+          "meaning": "머리부터 발끝까지",
+          "pos": "숙어",
+          "tip": "from head to toe라고도 하며, 누군가의 모습을 샅샅이 살필 때 써요.",
+          "word": "from head to foot"
+        },
+        {
+          "lemma": "demand",
+          "level": "고1핵심",
+          "meaning": "다그쳐 묻다, 요구하다",
+          "pos": "동사",
+          "tip": "'요구하다'라는 뜻 외에 대화에서는 권위 있게 '따지듯 묻다'라는 뜻으로도 쓰여요.",
+          "word": "demanded"
+        }
+      ]
+    },
+    {
+      "en": "\"Anne Shirley,\" the frightened child answered in a shaky voice. She did not dare make any demands about how to spell it. \"And I'm eleven years old.\"",
+      "ko": "\"앤 셜리예요.\" 잔뜩 겁에 질린 아이가 떨리는 목소리로 겨우 대답했어요. 감히 자기 이름 철자를 어떻게 쓰는지 따져 달라는 말은 꺼내지도 못한 채였지요. \"그리고 열한 살이에요.\"",
+      "vocab": [
+        {
+          "lemma": "frightened",
+          "level": "중학필수",
+          "meaning": "겁먹은, 무서워하는",
+          "pos": "형용사",
+          "tip": "사람이 겁을 먹은 감정을 나타낼 때는 -ed 형태인 frightened를 써요.",
+          "word": "frightened"
+        },
+        {
+          "lemma": "dare",
+          "level": "고1핵심",
+          "meaning": "감히 ~하다",
+          "pos": "동사",
+          "tip": "did not dare ~는 '감히 ~할 엄두도 내지 못했다'라는 뜻이에요.",
+          "word": "dare"
+        },
+        {
+          "lemma": "spell",
+          "level": "중학필수",
+          "meaning": "철자를 쓰다",
+          "pos": "동사",
+          "tip": "명사형 spelling(철자)과 함께 알아두면 좋아요.",
+          "word": "spell"
+        }
+      ]
+    },
+    {
+      "en": "\"Humph! You don't look very strong, do you? Still, you look tough and skinny. Honestly, the tough ones are often the best workers anyway. Well, if I take you, you will have to behave well—be good, quick, and respectful. I will expect you to work hard for your food and shelter, make no mistake about that. Yes, I suppose I might as well take her off your hands, Miss Cuthbert. My baby is terribly cranky, and I am completely exhausted from taking care of him. If you like, I can take her home with me right now.\"",
+      "ko": "\"흥! 별로 힘깨나 쓰게 생기진 않았구나. 그래도 말랐지만 꽤 다부져 보이긴 하네. 솔직히 이렇게 야무진 애들이 일은 제일 잘하긴 하지. 아무튼 내가 널 데려가게 되면 얌전하게 잘 굴어야 할 거야. 착하고, 눈치 빠르고, 어른 말에 공손해야 한다고. 먹고 자는 값만큼은 톡톡히 일하게 될 테니 그리 알고 있으렴. 네, 커스버트 아가씨, 이왕 이렇게 된 거 내가 데려가서 짐을 덜어 드리는 편이 낫겠군요. 우리 막내가 어찌나 보채고 칭얼대는지 돌보느라 완전히 녹초가 되었지 뭡니까. 괜찮으시다면 당장 지금 데리고 갈 수도 있어요.\"",
+      "vocab": [
+        {
+          "lemma": "behave",
+          "level": "중학필수",
+          "meaning": "행동하다, 처신하다",
+          "pos": "동사",
+          "tip": "behave well은 '예의 바르게 행동하다, 말을 잘 듣다'라는 뜻이에요.",
+          "word": "behave"
+        },
+        {
+          "lemma": "respectful",
+          "level": "고1핵심",
+          "meaning": "공손한, 존경심을 보이는",
+          "pos": "형용사",
+          "tip": "respect(존경) + -ful이 붙은 말로, -able이 붙은 respectable(존경할 만한)과 뜻이 달라요!",
+          "word": "respectful"
+        },
+        {
+          "lemma": "exhausted",
+          "level": "고1핵심",
+          "meaning": "기진맥진한, 녹초가 된",
+          "pos": "형용사",
+          "tip": "tired보다 훨씬 심하게 지쳐서 기운이 하나도 없는 상태를 말해요.",
+          "word": "exhausted"
+        },
+        {
+          "lemma": "take care of",
+          "level": "중학필수",
+          "meaning": "~을 돌보다",
+          "pos": "숙어",
+          "tip": "look after, care for와 바꿔 쓸 수 있는 기본 필수 숙어예요.",
+          "word": "taking care of"
+        }
+      ]
+    },
+    {
+      "en": "Marilla looked at Anne and felt her heart soften. The child's pale face showed silent misery, like a helpless little animal caught again in the trap it had just escaped. Marilla had an uncomfortable feeling that if she ignored that sad look, it would haunt her for the rest of her life. Besides, she did not like Mrs. Blewett at all. How could she hand a sensitive, emotional child over to such a harsh woman? No, she could not take the responsibility for that.",
+      "ko": "마릴라는 앤을 바라보다가 마음이 누그러졌어요. 창백한 아이의 얼굴에는 말 못 할 절망감이 가득했거든요. 겨우 빠져나온 덫에 다시 걸린 힘없는 작은 동물 같은 표정이었죠. 마릴라는 그 애절한 눈빛을 외면하면 평생 죄책감에 시달릴 것 같은 불편한 예감이 들었어요. 게다가 블루잇 부인은 영 마음에 들지 않았어요. 이렇게 감수성이 예민하고 섬세한 아이를 그런 까칠한 여자에게 넘기다니! 아니, 도저히 그런 책임은 질 수 없었죠.",
+      "vocab": [
+        {
+          "lemma": "misery",
+          "level": "고1핵심",
+          "meaning": "비참함, 절망감",
+          "pos": "명사",
+          "tip": "miserable(비참한)의 명사형이에요.",
+          "word": "misery"
+        },
+        {
+          "lemma": "sensitive",
+          "level": "고1핵심",
+          "meaning": "예민한, 감수성이 풍부한",
+          "pos": "형용사",
+          "tip": "sensible(분별 있는, 현명한)과 혼동하지 않도록 주의하세요!",
+          "word": "sensitive"
+        },
+        {
+          "lemma": "responsibility",
+          "level": "고1핵심",
+          "meaning": "책임",
+          "pos": "명사",
+          "tip": "take responsibility for ~ (~에 대해 책임을 지다) 형태로 자주 쓰여요.",
+          "word": "responsibility"
+        }
+      ]
+    },
+    {
+      "en": "“Well, I don’t know,” Marilla said slowly. “I never said that Matthew and I had completely decided not to keep her. In fact, Matthew seems quite willing to let her stay. I only came over to find out how this mistake happened. I think I should take her back home and discuss it with Matthew first. I shouldn’t make any big decision without asking him. If we decide not to keep her, we will bring or send her to you tomorrow night. If we don’t, you can assume she is staying with us. Does that work for you, Mrs. Blewett?”",
+      "ko": "“글쎄요, 아직 모르겠네요.” 마릴라가 천천히 입을 열었어요. “매튜와 제가 이 애를 절대 맡지 않겠다고 딱 잘라 말한 적은 없으니까요. 사실 매튜는 꽤 데리고 있고 싶어 하는 눈치예요. 전 그저 어떻게 이런 실수가 생겼는지 알아보러 온 것뿐이에요. 일단 집에 데려가서 매튜와 상의해 보는 게 좋겠어요. 오빠와 의논도 안 하고 혼자 결정할 순 없거든요. 만약 안 맡기로 결론이 나면 내일 밤에 이쪽으로 데려오거나 보내 드릴게요. 연락이 없으면 우리와 함께 살게 된 줄 아시면 됩니다. 그렇게 해도 괜찮으시겠어요, 블루잇 부인?”",
+      "vocab": [
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "complete(완전한)에 -ly가 붙은 부사예요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "willing",
+          "level": "고1핵심",
+          "meaning": "기꺼이 ~하려는",
+          "pos": "형용사",
+          "tip": "be willing to + 동사원형: 기꺼이 ~하다",
+          "word": "willing"
+        },
+        {
+          "lemma": "assume",
+          "level": "수능빈출",
+          "meaning": "당연히 ~라고 생각하다, 추정하다",
+          "pos": "동사",
+          "tip": "수능에서 '추정하다, (책임을) 맡다' 두 가지 뜻으로 자주 나와요.",
+          "word": "assume"
+        }
+      ]
+    },
+    {
+      "en": "“I suppose it will have to,” said Mrs. Blewett coldly.",
+      "ko": "“뭐, 그래야겠죠.” 블루잇 부인이 퉁명스럽게 대답했어요.",
+      "vocab": [
+        {
+          "lemma": "suppose",
+          "level": "중학필수",
+          "meaning": "~라고 생각하다, 짐작하다",
+          "pos": "동사",
+          "tip": "회화에서 'I suppose so(그런가 보죠)'처럼 부드럽게 동의할 때 많이 써요.",
+          "word": "suppose"
+        },
+        {
+          "lemma": "coldly",
+          "level": "중학필수",
+          "meaning": "차갑게, 냉담하게",
+          "pos": "부사",
+          "tip": "감정이 실리지 않고 쌀쌀맞은 태도를 나타내요.",
+          "word": "coldly"
+        }
+      ]
+    },
+    {
+      "en": "While Marilla was speaking, a sunrise seemed to light up Anne’s face. First, the look of despair faded away, and a faint glow of hope appeared. Her eyes grew as deep and bright as morning stars. The child looked completely transformed. A moment later, Mrs. Spencer and Mrs. Blewett stepped out to look for a recipe Mrs. Blewett had come to borrow. Immediately, Anne jumped up and rushed across the room to Marilla.",
+      "ko": "마릴라가 말하는 동안 앤의 얼굴에는 마치 해가 떠오르듯 생기가 돌기 시작했어요. 먼저 절망의 그림자가 스르르 사라지더니, 희미한 희망의 홍조가 피어올랐죠. 두 눈은 샛별처럼 깊고 반짝이게 빛났어요. 아이의 모습이 완전히 달라 보였답니다. 잠시 후 스펜서 부인과 블루잇 부인이 빌리러 온 요리법을 찾으러 잠깐 밖으로 나가자, 앤은 벌떡 일어나 방을 가로질러 마릴라에게 달려갔어요.",
+      "vocab": [
+        {
+          "lemma": "despair",
+          "level": "고1핵심",
+          "meaning": "절망",
+          "pos": "명사",
+          "tip": "앞에 나온 misery(비참함)와 함께 심경 추론 문제 단골 단어예요.",
+          "word": "despair"
+        },
+        {
+          "lemma": "fade away",
+          "level": "고1핵심",
+          "meaning": "서서히 사라지다",
+          "pos": "숙어",
+          "tip": "색이나 기억, 감정이 희미해지며 사라질 때 써요.",
+          "word": "faded away"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "at once, right away와 바꿔 쓸 수 있어요.",
+          "word": "Immediately"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Miss Cuthbert, did you really say that maybe you would let me stay at Green Gables?” Anne whispered breathlessly, as if speaking too loudly might break the wonderful dream. “Did you really say it, or did I just imagine it?”",
+      "ko": "“오, 커스버트 아주머니! 정말 저를 초록 지붕 집에 있게 해 주실지도 모른다고 하셨나요?” 앤은 숨이 가쁜 듯 속삭였어요. 괜히 크게 말했다가는 그 멋진 꿈이 산산조각 날까 봐 조심하는 것 같았죠. “정말 그렇게 말씀하신 거 맞죠? 아니면 제가 혼자 상상한 건가요?”",
+      "vocab": [
+        {
+          "lemma": "whisper",
+          "level": "중학필수",
+          "meaning": "속삭이다",
+          "pos": "동사",
+          "tip": "명사로도 '속삭임'이라는 뜻이 있어요.",
+          "word": "whispered"
+        },
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "명사형은 imagination(상상력), 형용사형은 imaginative(상상력이 풍부한)예요.",
+          "word": "imagine"
+        }
+      ]
+    },
+    {
+      "en": "“You’d better learn to control that imagination of yours, Anne, if you can’t tell the difference between what is real and what isn’t,” Marilla said sharply. “Yes, that is exactly what I said, and nothing more. Nothing is decided yet, and we might still choose to let Mrs. Blewett take you after all. She certainly needs your help much more than I do.”",
+      "ko": "“앤, 현실과 상상을 구별하지 못하겠다면 그 상상력부터 조절하는 법을 배워야겠구나.” 마릴라가 퉁명스럽게 말했어요. “그래, 네가 들은 딱 그 말 그대로야. 그 이상도 이하도 아니고. 아직 아무것도 결정되지 않았고, 결국엔 블루잇 부인에게 너를 보내기로 할 수도 있어. 그분이 나보다 네 일손이 훨씬 더 필요하신 건 확실하니까.”",
+      "vocab": [
+        {
+          "lemma": "control",
+          "level": "중학필수",
+          "meaning": "조절하다, 통제하다",
+          "pos": "동사",
+          "tip": "명사와 동사 형태가 같아요.",
+          "word": "control"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "imagine(상상하다)에서 나온 명사예요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "after all",
+          "level": "고1핵심",
+          "meaning": "결국, 어쨌든",
+          "pos": "숙어",
+          "tip": "문장 끝에 오면 '결국', 문장 앞에 오면 '어쨌든, 무엇보다'라는 뜻으로 잘 쓰여요.",
+          "word": "after all"
+        }
+      ]
+    },
+    {
+      "en": "“I would rather go back to the orphanage than live with her,” Anne said passionately. “She looks exactly like a—like a sharp drill!”",
+      "ko": "“그분이랑 같이 사느니 차라리 고아원으로 돌아가고 말겠어요!” 앤이 열정적으로 외쳤어요. “그분은 꼭… 꼭 날카로운 송곳처럼 생겼단 말이에요!”",
+      "vocab": [
+        {
+          "lemma": "would rather",
+          "level": "고1핵심",
+          "meaning": "차라리 ~하는 편이 낫다",
+          "pos": "숙어",
+          "tip": "would rather A than B: B하느니 차라리 A하겠다",
+          "word": "would rather"
+        },
+        {
+          "lemma": "orphanage",
+          "level": "고1핵심",
+          "meaning": "고아원",
+          "pos": "명사",
+          "tip": "orphan(고아)에 장소를 뜻하는 -age가 붙었어요.",
+          "word": "orphanage"
+        },
+        {
+          "lemma": "passionately",
+          "level": "고1핵심",
+          "meaning": "열정적으로, 격렬하게",
+          "pos": "부사",
+          "tip": "passion(열정) → passionate(열정적인) → passionately",
+          "word": "passionately"
+        }
+      ]
+    },
+    {
+      "en": "Marilla hid a smile because she felt Anne had to be scolded for speaking like that.",
+      "ko": "마릴라는 터져 나오려는 웃음을 꾹 참았어요. 그런 말을 한 앤을 꼭 혼내야 한다는 생각이 들었기 때문이죠.",
+      "vocab": [
+        {
+          "lemma": "scold",
+          "level": "고1핵심",
+          "meaning": "꾸짖다, 야단치다",
+          "pos": "동사",
+          "tip": "be scolded for ~ (~ 때문에 야단맞다)처럼 수동태로도 자주 써요.",
+          "word": "scolded"
+        },
+        {
+          "lemma": "smile",
+          "level": "중학필수",
+          "meaning": "미소",
+          "pos": "명사",
+          "tip": "동사뿐만 아니라 '미소'라는 명사로도 자주 쓰여요.",
+          "word": "smile"
+        }
+      ]
+    },
+    {
+      "en": "“A little girl like you should be ashamed of talking about a lady and a stranger like that,” she said strictly. “Go back, sit down quietly, keep quiet, and behave like a good girl.”",
+      "ko": "“너 같은 어린애가 어른이자 처음 본 분에 대해 함부로 말하다니 부끄러운 줄 알아야지.” 마릴라가 엄격하게 말했어요. “얼른 돌아가서 조용히 앉아 입 다물고 얌전한 여자애답게 굴어.”",
+      "vocab": [
+        {
+          "lemma": "ashamed",
+          "level": "고1핵심",
+          "meaning": "부끄러워하는",
+          "pos": "형용사",
+          "tip": "be ashamed of ~ (~을 부끄러워하다) 구문으로 꼭 외워 두세요.",
+          "word": "ashamed"
+        },
+        {
+          "lemma": "strictly",
+          "level": "고1핵심",
+          "meaning": "엄격하게",
+          "pos": "부사",
+          "tip": "strict(엄격한)의 부사형이에요.",
+          "word": "strictly"
+        },
+        {
+          "lemma": "behave",
+          "level": "중학필수",
+          "meaning": "행동하다, 예의 바르게 굴다",
+          "pos": "동사",
+          "tip": "명사형은 behavior(행동)예요.",
+          "word": "behave"
+        }
+      ]
+    },
+    {
+      "en": "“I’ll try to do anything and become anything you want, if you’ll only keep me,” Anne promised, returning gently to her small chair.",
+      "ko": "“저만 데리고 계셔 주신다면, 아주머니가 원하시는 건 뭐든지 다 하고 원하시는 대로 다 될게요.” 앤은 이렇게 약속하고 얌전히 작은 의자로 돌아갔어요.",
+      "vocab": [
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속하다",
+          "pos": "동사",
+          "tip": "동사와 명사 형태가 같아 문맥으로 구분해야 해요.",
+          "word": "promised"
+        },
+        {
+          "lemma": "gently",
+          "level": "중학필수",
+          "meaning": "온순하게, 부드럽게",
+          "pos": "부사",
+          "tip": "gentle(온화한)에서 -e를 빼고 -y를 붙인 형태예요.",
+          "word": "gently"
+        }
+      ]
+    },
+    {
+      "en": "When they got back to Green Gables that evening, Matthew met them on the path. From a distance, Marilla had noticed him walking back and forth, and she guessed why. She was not surprised by the relief on his face when he saw Anne was still with her. Still, Marilla said nothing about the matter until they were both behind the barn milking the cows. Then she briefly explained Anne’s past and the result of her talk with Mrs. Spencer.",
+      "ko": "그날 저녁 초록 지붕 집에 돌아왔을 때, 매튜가 샛길에서 둘을 마중 나왔어요. 마릴라는 멀리서부터 오빠가 안절부절못하며 서성거리는 모습을 보고 그 이유를 단번에 알아챘죠. 적어도 앤을 다시 데려온 걸 확인한 매튜의 얼굴에 안도감이 스치는 것도 예상한 그대로였어요. 하지만 마릴라는 헛간 뒤 마당에서 둘이 함께 소 젖을 짤 때까지는 그 일에 대해 아무 말도 꺼내지 않았어요. 그러고 나서야 앤의 지난 이야기와 스펜서 부인을 만나고 온 결과를 짧게 들려주었답니다.",
+      "vocab": [
+        {
+          "lemma": "distance",
+          "level": "중학필수",
+          "meaning": "거리, 먼 곳",
+          "pos": "명사",
+          "tip": "from a distance는 '멀리서'라는 뜻의 자주 쓰이는 표현이에요.",
+          "word": "distance"
+        },
+        {
+          "lemma": "relief",
+          "level": "고1핵심",
+          "meaning": "안도, 안심",
+          "pos": "명사",
+          "tip": "relieve(안도시키다, 덜어주다)의 명사형이에요.",
+          "word": "relief"
+        },
+        {
+          "lemma": "briefly",
+          "level": "고1핵심",
+          "meaning": "짧게, 간단히",
+          "pos": "부사",
+          "tip": "brief(짧은, 간단한) + -ly",
+          "word": "briefly"
+        }
+      ]
+    },
+    {
+      "en": "“I wouldn’t even give a dog I liked to that Blewett woman,” Matthew said with unusual energy.",
+      "ko": "“내가 아끼는 개 한 마리도 그 블루잇 여자한테는 못 맡기겠어.” 매튜가 평소답지 않게 힘주어 말했어요.",
+      "vocab": [
+        {
+          "lemma": "unusual",
+          "level": "중학필수",
+          "meaning": "평소와 다른, 특이한",
+          "pos": "형용사",
+          "tip": "un-(아닌) + usual(평소의)",
+          "word": "unusual"
+        },
+        {
+          "lemma": "energy",
+          "level": "중학필수",
+          "meaning": "기운, 활력",
+          "pos": "명사",
+          "tip": "형용사형은 energetic(활기찬)이에요.",
+          "word": "energy"
+        }
+      ]
+    },
+    {
+      "en": "“I don’t like her style myself,” Marilla admitted, “but our only choices are giving her away or keeping her ourselves. Since you seem to want her, I suppose I’m willing—or I have to be. I’ve thought about it so much that I’m getting used to the idea. It feels like a kind of duty. I’ve never raised a child, especially a girl, and I’ll probably make a terrible mess of it. Still, I’ll do my best. As far as I’m concerned, Matthew, she can stay.”",
+      "ko": "“나도 그 여자 스타일은 영 별로예요.” 마릴라가 인정했어요. “하지만 그 집에 보내든지 우리가 키우든지 둘 중 하나잖아요. 오빠가 저 애를 원하는 것 같으니, 나도 그러겠다고 마음먹어야죠 뭐. 계속 생각하다 보니 이제는 그 생각에도 제법 익숙해졌어요. 일종의 의무 같기도 하고요. 난 아이를 키워 본 적이 없어요, 특히 여자애는 더더욱. 아마 엉망진창으로 키울지도 몰라요. 그래도 최선을 다해 볼게요. 매튜, 내 쪽에서는 앤이 여기서 살아도 좋아요.”",
+      "vocab": [
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다",
+          "pos": "동사",
+          "tip": "과거형/과거분사를 만들 때 t를 한 번 더 써서 admitted가 돼요.",
+          "word": "admitted"
+        },
+        {
+          "lemma": "get used to",
+          "level": "고1핵심",
+          "meaning": "~에 익숙해지다",
+          "pos": "숙어",
+          "tip": "여기서 to는 전치사라서 뒤에 명사나 동명사(-ing)가 와요!",
+          "word": "getting used to"
+        },
+        {
+          "lemma": "duty",
+          "level": "중학필수",
+          "meaning": "의무",
+          "pos": "명사",
+          "tip": "obligation(의무)과 비슷한 뜻의 기본 단어예요.",
+          "word": "duty"
+        }
+      ]
+    },
+    {
+      "en": "Matthew’s shy face lit up with pure joy.",
+      "ko": "수줍음 많은 매튜의 얼굴에 순수한 기쁨이 환하게 피어올랐어요.",
+      "vocab": [
+        {
+          "lemma": "shy",
+          "level": "중학필수",
+          "meaning": "수줍어하는, 부끄럼 타는",
+          "pos": "형용사",
+          "tip": "사람의 성격을 묘사할 때 자주 쓰이는 기본 형용사예요.",
+          "word": "shy"
+        },
+        {
+          "lemma": "pure",
+          "level": "중학필수",
+          "meaning": "순수한",
+          "pos": "형용사",
+          "tip": "pure joy는 '순수한 기쁨'이라는 자연스러운 연어(collocation)예요.",
+          "word": "pure"
+        }
+      ]
+    },
+    {
+      "en": "“Well now, I figured you’d come to see it that way, Marilla,” he said. “She’s such an interesting little girl.”",
+      "ko": "“거 봐, 마릴라. 난 네가 결국 그렇게 생각할 줄 알았어.” 매튜가 말했어요. “저 애는 정말이지 아주 흥미로운 꼬마야.”",
+      "vocab": [
+        {
+          "lemma": "figure",
+          "level": "수능빈출",
+          "meaning": "생각하다, 판단하다",
+          "pos": "동사",
+          "tip": "구어체나 수능 독해에서 '생각하다, 알아내다(figure out)'로 정말 자주 쓰여요.",
+          "word": "figured"
+        },
+        {
+          "lemma": "interesting",
+          "level": "중학필수",
+          "meaning": "흥미로운, 재미있는",
+          "pos": "형용사",
+          "tip": "사물이나 사람이 흥미를 유발할 때는 -ing, 내가 흥미를 느낄 때는 interested(-ed)예요.",
+          "word": "interesting"
+        }
+      ]
+    },
+    {
+      "en": "“It would make more sense if you called her a useful little girl,” Marilla replied sharply. “But I’ll make sure she gets trained to be one. And remember, Matthew, don’t interfere with my methods. Maybe an unmarried woman doesn’t know much about raising a child, but I bet she knows more than an unmarried man. So let me handle her. If I fail, then you can step in and give your opinion.”",
+      "ko": "“흥미롭다는 말보다 쓸모 있는 꼬마라고 할 수 있으면 훨씬 나을 텐데요.” 마릴라가 톡 쏘듯 대꾸했어요. “하지만 내가 꼭 쓸모 있는 아이로 훈련시켜 놓을 거예요. 그리고 명심해요, 매튜. 내가 가르치는 방식에 절대 참견하지 마세요. 노처녀가 애 키우는 걸 잘 모를 수도 있지만, 노총각보다는 훨씬 잘 알 거라고요. 그러니까 나한테 맡겨 둬요. 내가 실패하면 그때 와서 한마디 거드시라고요.”",
+      "vocab": [
+        {
+          "lemma": "interfere",
+          "level": "수능빈출",
+          "meaning": "간섭하다, 방해하다",
+          "pos": "동사",
+          "tip": "interfere with ~ (~에 간섭하다/방해하다) 형태로 전치사 with와 짝을 이뤄요.",
+          "word": "interfere"
+        },
+        {
+          "lemma": "method",
+          "level": "고1핵심",
+          "meaning": "방법, 방식",
+          "pos": "명사",
+          "tip": "way나 approach와 비슷한 뜻의 핵심 명사예요.",
+          "word": "methods"
+        },
+        {
+          "lemma": "handle",
+          "level": "고1핵심",
+          "meaning": "다루다, 처리하다",
+          "pos": "동사",
+          "tip": "명사로는 '손잡이', 동사로는 '다루다/해결하다(deal with)'라는 뜻이에요.",
+          "word": "handle"
+        }
+      ]
+    },
+    {
+      "en": "“There, there, Marilla, you can do things your own way,” Matthew said calmly. “Just be as kind and gentle to her as you can without spoiling her. I feel like she’s the type of child who will do anything for you if you just help her love you.”",
+      "ko": "“그래, 그래, 마릴라. 네 뜻대로 다 하렴.” 매튜가 안심시키듯 말했어요. “그저 애 버릇 나빠지지 않는 선에서 최대한 잘해 주고 다정하게만 대해 줘. 내 생각엔, 저 아이는 네가 사랑해 주기만 하면 네 말을 뭐든 다 들을 그런 성격 같아.”",
+      "vocab": [
+        {
+          "lemma": "calmly",
+          "level": "중학필수",
+          "meaning": "차분하게, 침착하게",
+          "pos": "부사",
+          "tip": "calm(차분한)의 l은 묵음이라 [캄리]라고 발음해요.",
+          "word": "calmly"
+        },
+        {
+          "lemma": "spoil",
+          "level": "고1핵심",
+          "meaning": "(아이를) 버릇없게 만들다, 망치다",
+          "pos": "동사",
+          "tip": "음식이 상하거나, 계획·아이의 버릇을 망칠 때 모두 써요.",
+          "word": "spoiling"
+        }
+      ]
+    },
+    {
+      "en": "Marilla let out a small snort to show she didn’t care much for Matthew’s opinions about girls, and walked off to the milk room with the buckets.",
+      "ko": "마릴라는 여자아이에 대한 매튜의 생각 따위는 대수롭지 않다는 듯 코웃음을 킁 치고는, 우유 양동이를 들고 유제품 창고로 걸어갔어요.",
+      "vocab": [
+        {
+          "lemma": "opinion",
+          "level": "중학필수",
+          "meaning": "의견, 생각",
+          "pos": "명사",
+          "tip": "in my opinion은 '내 생각에는'이라는 필수 표현이에요.",
+          "word": "opinions"
+        },
+        {
+          "lemma": "bucket",
+          "level": "중학필수",
+          "meaning": "양동이",
+          "pos": "명사",
+          "tip": "bucket list(죽기 전에 해 보고 싶은 일 목록)의 그 bucket이에요!",
+          "word": "buckets"
+        }
+      ]
+    },
+    {
+      "en": "“I won’t tell her tonight that she can stay,” Marilla thought to herself as she poured the milk into the containers. “She would get so excited that she wouldn’t sleep at all. Marilla Cuthbert, you’ve really gotten yourself into something big now. Did you ever imagine the day would come when you’d adopt an orphan girl? It’s surprising enough, but not nearly as surprising as Matthew being behind it all—Matthew, who always seemed terrified of little girls! Anyway, we’ve decided to try this experiment, and only heaven knows how it will turn out.”",
+      "ko": "“오늘 밤에는 여기서 살아도 된다는 말을 안 해 줘야지.” 마릴라는 우유를 통에 거르며 속으로 생각했어요. “그랬다간 너무 신나서 한숨도 못 잘 테니까. 마릴라 커스버트, 너 이제 정말 큰일 하나 저질렀구나. 네가 고아 여자아이를 입양하는 날이 올 거라고 상상이나 해 봤니? 그것도 놀랍지만, 맨날 여자애라면 질색하던 매튜가 이 일의 배후라니 그건 더 믿기지가 않네! 어쨌든 이 실험을 시작하기로 결정했으니, 앞으로 무슨 일이 벌어질지는 하늘만이 알겠지.”",
+      "vocab": [
+        {
+          "lemma": "adopt",
+          "level": "수능빈출",
+          "meaning": "입양하다, 채택하다",
+          "pos": "동사",
+          "tip": "adapt(적응하다, 각색하다)와 철자가 비슷하니 o와 a를 꼭 구별하세요!",
+          "word": "adopt"
+        },
+        {
+          "lemma": "terrified",
+          "level": "고1핵심",
+          "meaning": "겁에 질린, 몹시 무서워하는",
+          "pos": "형용사",
+          "tip": "be terrified of ~: ~을 몹시 무서워하다",
+          "word": "terrified"
+        },
+        {
+          "lemma": "experiment",
+          "level": "고1핵심",
+          "meaning": "실험, 시도",
+          "pos": "명사",
+          "tip": "수능에서 과학 지문이나 심리 연구 지문에 빠지지 않고 나오는 단어예요.",
+          "word": "experiment"
+        },
+        {
+          "lemma": "turn out",
+          "level": "수능빈출",
+          "meaning": "(결과가) ~로 드러나다, 결국 ~되다",
+          "pos": "숙어",
+          "tip": "결과를 말할 때 정말 자주 쓰이는 핵심 구동사예요.",
+          "word": "turn out"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "마릴라가 앤을 데리고 집으로 돌아온 뒤, 오늘 밤에는 앤에게 초록 지붕 집에 남아도 된다는 말을 하지 않기로 한 이유는 무엇인가요?",
+      "options": [
+        "매튜가 아직 마음을 정하지 못했기 때문에",
+        "블루잇 부인에게 먼저 연락을 해야 하기 때문에",
+        "앤이 너무 신나서 잠을 한숨도 못 잘까 봐",
+        "앤을 조금 더 시험해 보고 싶기 때문에"
+      ],
+      "answer": 2,
+      "explanation": "마릴라는 오늘 밤에 바로 기쁜 소식을 말해 주면 앤이 너무 흥분해서 한숨도 자지 못할 거라고 생각했어요."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어는 무엇인가요? \"Did you ever imagine the day would come when you’d _____ an orphan girl?\"",
+      "options": [
+        "adapt",
+        "adopt",
+        "assume",
+        "admire"
+      ],
+      "answer": 1,
+      "explanation": "adopt는 '(아이를) 입양하다, (방식 등을) 채택하다'라는 뜻이에요. adapt(적응하다)와 철자가 비슷해서 시험에 자주 나와요!"
+    },
+    {
+      "question": "다음 중 마릴라가 매튜에게 당부한 말인 \"don’t interfere with my methods\"의 뜻으로 가장 알맞은 것은 무엇인가요?",
+      "options": [
+        "내 방식을 칭찬하지 마세요.",
+        "내 방식을 따라 하지 마세요.",
+        "내 방식에 간섭하지 마세요.",
+        "내 방식을 포기하지 마세요."
+      ],
+      "answer": 2,
+      "explanation": "interfere with ~는 '~에 간섭하다, 방해하다'라는 뜻의 수능 빈출 표현이에요. 마릴라는 자신이 앤을 가르칠 테니 참견하지 말라고 매튜에게 못 박았죠."
+    }
+  ]
+}

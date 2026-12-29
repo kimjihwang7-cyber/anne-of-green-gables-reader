@@ -1,0 +1,1223 @@
+{
+  "chapter": 36,
+  "title_en": "The Glory and the Dream",
+  "title_ko": "영광과 꿈이 빛나는 순간",
+  "summary_ko": "퀸스 아카데미의 에이버리 장학금을 당당히 거머쥔 앤이 졸업식을 마치고 그리운 초록 지붕 집과 친구 다이애나 품으로 돌아옵니다.",
+  "paragraphs": [
+    {
+      "en": "On the morning when the final exam results were going to be posted on the bulletin board at Queen’s, Anne and Jane walked down the street together. Jane was smiling and cheerful. The exams were over, and she felt confident that she had at least passed. Nothing else worried her at all. She had no big ambitions, so she did not suffer from the stress that comes with them. In this world, we pay a price for everything we achieve. Ambitions are definitely worth having, but you cannot win them easily—they demand hard work, self-control, anxiety, and moments of discouragement. Anne, however, was pale and quiet. In just ten more minutes, she would find out who had won the medal and who had won the Avery Scholarship. At that moment, nothing beyond those ten minutes seemed to matter at all.",
+      "ko": "퀸스 아카데미 게시판에 기말시험 최종 결과가 붙는 날 아침, 앤과 제인은 나란히 길을 걸었다. 제인은 싱글벙글 웃으며 기분이 아주 좋아 보였다. 시험은 끝났고, 적어도 통과는 했으리라는 기분 좋은 확신이 있었으니까. 그 밖의 일은 제인에게 아무런 걱정도 되지 않았다. 거창한 야망이 없으니, 야망에 따라오는 불안감에 시달릴 이유도 없었던 것이다. 사실 이 세상에서 우리가 얻는 모든 것에는 대가가 따른다. 야망은 분명 품을 만한 가치가 있지만 공짜로 얻어지지는 않는다. 피나는 노력과 절제, 불안, 그리고 낙담이라는 값을 치러야만 손에 넣을 수 있는 법이다. 반면 앤은 얼굴이 창백하고 말수가 없었다. 이제 딱 10분 뒤면 누가 메달을 따고, 누가 에이버리 장학금을 받는지 알게 된다. 지금 이 순간 앤에게는 그 10분 너머의 시간은 아예 존재하지 않는 것만 같았다.",
+      "vocab": [
+        {
+          "lemma": "confident",
+          "level": "고1핵심",
+          "meaning": "자신 있는, 확신하는",
+          "pos": "형용사",
+          "tip": "be confident that ~ (~라고 확신하다) 형태로 자주 쓰여요.",
+          "word": "confident"
+        },
+        {
+          "lemma": "achieve",
+          "level": "고1핵심",
+          "meaning": "성취하다, 이루다",
+          "pos": "동사",
+          "tip": "노력을 통해 목표나 결과를 '달성하다'라는 뜻의 수능 필수 동사예요.",
+          "word": "achieve"
+        },
+        {
+          "lemma": "anxiety",
+          "level": "수능빈출",
+          "meaning": "불안, 걱정",
+          "pos": "명사",
+          "tip": "형용사형 anxious(불안해하는)와 짝지어 외워 두세요.",
+          "word": "anxiety"
+        },
+        {
+          "lemma": "discouragement",
+          "level": "수능빈출",
+          "meaning": "낙담, 좌절",
+          "pos": "명사",
+          "tip": "courage(용기)에 반대를 뜻하는 dis-가 붙은 discourage의 명사형이에요.",
+          "word": "discouragement"
+        }
+      ]
+    },
+    {
+      "en": "“Of course you’ll win one of them, anyway,” said Jane. She simply could not imagine the teachers being unfair enough to decide otherwise.",
+      "ko": "“당연히 너는 둘 중 하나는 무조건 탈 거야.” 제인이 말했다. 제인 머릿속에서는 교수진이 그 외의 결정을 내린다는 불공평한 상황 자체가 아예 상상이 되질 않았다.",
+      "vocab": [
+        {
+          "lemma": "imagine",
+          "level": "중학필수",
+          "meaning": "상상하다",
+          "pos": "동사",
+          "tip": "뒤에 동명사(being)가 와서 '~하는 것을 상상하다'로 쓰였어요.",
+          "word": "imagine"
+        },
+        {
+          "lemma": "unfair",
+          "level": "고1핵심",
+          "meaning": "불공평한, 부당한",
+          "pos": "형용사",
+          "tip": "fair(공정한) 앞에 반대 접두사 un-이 붙었어요.",
+          "word": "unfair"
+        },
+        {
+          "lemma": "otherwise",
+          "level": "고1핵심",
+          "meaning": "다르게, 그와 반대로",
+          "pos": "부사",
+          "tip": "문맥에 따라 '그렇지 않으면' 또는 '다르게' 두 가지 뜻으로 쓰이니 주의하세요.",
+          "word": "otherwise"
+        }
+      ]
+    },
+    {
+      "en": "“I have no hope of winning the Avery,” said Anne. “Everybody says Emily Clay will get it. And I am definitely not going to walk up to that bulletin board and check it in front of everyone. I just don’t have the courage. I’m going straight to the girls’ dressing room. Jane, you have to read the announcements and come tell me right away. I beg you, for the sake of our long friendship, do it as quickly as possible. If I failed, just tell me directly instead of trying to soften the blow. And whatever you do, please don’t feel sorry for me. Promise me this, Jane.”",
+      "ko": "“에이버리 장학금은 꿈도 못 꿔.” 앤이 말했다. “다들 에밀리 클레이가 받을 거라고 하잖아. 그리고 난 사람들 앞에서 당당하게 게시판까지 걸어가서 결과를 볼 배짱도 없어. 난 그럴 용기가 안 나. 바로 여학생 탈의실로 갈 테니까, 제인 네가 공고문을 읽고 나한테 와서 바로 알려 줘. 우리 오랜 우정에 걸고 부탁하는데, 최대한 빨리 와 줘야 해. 내가 떨어졌으면 충격을 줄이려 돌려 말하지 말고 그냥 솔직하게 말해 줘. 그리고 제발 날 동정하지는 마. 약속해, 제인.”",
+      "vocab": [
+        {
+          "lemma": "definitely",
+          "level": "고1핵심",
+          "meaning": "분명히, 절대로",
+          "pos": "부사",
+          "tip": "단호한 의지나 확신을 강조할 때 쓰는 부사예요.",
+          "word": "definitely"
+        },
+        {
+          "lemma": "announcement",
+          "level": "고1핵심",
+          "meaning": "발표, 공고문",
+          "pos": "명사",
+          "tip": "announce(발표하다)의 명사형이에요.",
+          "word": "announcements"
+        },
+        {
+          "lemma": "beg",
+          "level": "고1핵심",
+          "meaning": "간청하다, 애원하다",
+          "pos": "동사",
+          "tip": "I beg you는 '제발 부탁이야'라고 간절히 말할 때 씁니다.",
+          "word": "beg"
+        },
+        {
+          "lemma": "directly",
+          "level": "중학필수",
+          "meaning": "직접적으로, 곧장",
+          "pos": "부사",
+          "tip": "돌려 말하지 않고 '단도직입적으로' 말한다는 뜻이에요.",
+          "word": "directly"
+        }
+      ]
+    },
+    {
+      "en": "Jane promised seriously, though as it turned out, there was no need for that promise at all. When they walked up the entrance steps of Queen’s, they found the hallway packed with boys. The boys were carrying Gilbert Blythe around on their shoulders and shouting at the top of their lungs, “Hurrah for Blythe, the Medalist!”",
+      "ko": "제인은 진지하게 약속했다. 하지만 막상 들어가 보니 그런 약속은 전혀 필요가 없었다. 퀸스 아카데미 현관 계단을 올라가자마자, 복도가 남학생들로 발 디딜 틈 없이 꽉 차 있었기 때문이다. 남학생들은 길버트 블라이스를 목말 태우고 돌아다니며 목청껏 소리치고 있었다. “메달리스트 블라이스 만세!”",
+      "vocab": [
+        {
+          "lemma": "seriously",
+          "level": "중학필수",
+          "meaning": "진지하게, 심각하게",
+          "pos": "부사",
+          "tip": "형용사 serious(진지한)에 -ly를 붙인 부사입니다.",
+          "word": "seriously"
+        },
+        {
+          "lemma": "entrance",
+          "level": "중학필수",
+          "meaning": "입구, 현관",
+          "pos": "명사",
+          "tip": "enter(들어가다)의 명사형으로, 출구 exit과 짝지어 기억하세요.",
+          "word": "entrance"
+        },
+        {
+          "lemma": "packed with",
+          "level": "고1핵심",
+          "meaning": "~로 꽉 찬, 붐비는",
+          "pos": "숙어",
+          "tip": "be packed with ~는 be full of ~보다 훨씬 빽빽하게 들어찬 느낌을 줘요.",
+          "word": "packed with"
+        }
+      ]
+    },
+    {
+      "en": "For a moment, Anne felt a sharp wave of defeat and disappointment. So she had failed, and Gilbert had won! Matthew would feel so sorry—he had been completely sure that she would win.",
+      "ko": "그 순간 앤의 가슴에 씁쓸한 패배감과 실망감이 훅 밀려왔다. 결국 자기는 떨어지고 길버트가 1등을 한 거구나! 매슈 아저씨가 정말 아쉬워하시겠네. 아저씨는 내가 꼭 상을 탈 거라고 그렇게 철석같이 믿으셨는데.",
+      "vocab": [
+        {
+          "lemma": "defeat",
+          "level": "고1핵심",
+          "meaning": "패배 (동사: 패배시키다)",
+          "pos": "명사",
+          "tip": "명사와 동사 형태가 같아요. victory(승리)의 반대말입니다.",
+          "word": "defeat"
+        },
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망",
+          "pos": "명사",
+          "tip": "disappoint(실망시키다)의 명사형이에요.",
+          "word": "disappointment"
+        },
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "형용사 sure를 앞에서 강조하는 역할을 합니다.",
+          "word": "completely"
+        }
+      ]
+    },
+    {
+      "en": "And then! Somebody called out: “Three cheers for Miss Shirley, winner of the Avery!”",
+      "ko": "바로 그때였다! 누군가가 큰 소리로 외쳤다. “에이버리 장학금 수상자 셜리 양에게 만세 삼창!”",
+      "vocab": [
+        {
+          "lemma": "call out",
+          "level": "중학필수",
+          "meaning": "큰 소리로 외치다, 부르다",
+          "pos": "숙어",
+          "tip": "주목시키기 위해 목소리를 높여 부르거나 외칠 때 씁니다.",
+          "word": "called out"
+        },
+        {
+          "lemma": "cheer",
+          "level": "고1핵심",
+          "meaning": "환호, 응원, 만세 삼창",
+          "pos": "명사",
+          "tip": "Three cheers for ~는 '~에게 만세 삼창!'이라는 관용적 응원 표현이에요.",
+          "word": "cheers"
+        },
+        {
+          "lemma": "winner",
+          "level": "중학필수",
+          "meaning": "우승자, 수상자",
+          "pos": "명사",
+          "tip": "동사 win에 -er을 붙일 때 n을 한 번 더 써요.",
+          "word": "winner"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Anne!” Jane gasped, as they hurried into the girls’ dressing room in the middle of the warm cheers. “Oh, Anne, I’m so proud of you! Isn’t it wonderful?”",
+      "ko": "“세상에, 앤!” 뜨거운 환호 소리 속에서 서둘러 여학생 탈의실로 몸을 피하며 제인이 숨을 몰아쉬었다. “앤, 네가 너무 자랑스러워! 정말 끝내주지 않니?”",
+      "vocab": [
+        {
+          "lemma": "gasp",
+          "level": "고1핵심",
+          "meaning": "숨을 헐떡이다, 깜짝 놀라 숨을 들이마시며 말하다",
+          "pos": "동사",
+          "tip": "소설에서 놀라거나 벅차서 숨을 헉 내쉬며 말할 때 아주 자주 나와요.",
+          "word": "gasped"
+        },
+        {
+          "lemma": "hurry",
+          "level": "중학필수",
+          "meaning": "서두르다, 급히 가다",
+          "pos": "동사",
+          "tip": "y로 끝나는 동사라 과거형은 hurried로 바뀝니다.",
+          "word": "hurried"
+        },
+        {
+          "lemma": "proud of",
+          "level": "중학필수",
+          "meaning": "~을 자랑스러워하는",
+          "pos": "숙어",
+          "tip": "be proud of ~ 형태로 '~를 자랑스럽게 여기다'라고 씁니다.",
+          "word": "proud of"
+        }
+      ]
+    },
+    {
+      "en": "Soon the other girls surrounded them, and Anne became the center of a laughing, cheering group. Everyone patted her on the back and shook her hands excitedly. She was pushed, pulled, and hugged from every side, and in the middle of all the excitement she managed to whisper to Jane, “Oh, won’t Matthew and Marilla be pleased! I must write home with the news right away.”",
+      "ko": "곧 다른 여학생들이 우르르 몰려들어 앤을 둘러쌌고, 앤은 웃고 축하해 주는 무리의 한가운데 서게 되었다. 친구들이 신이 나서 앤의 어깨를 툭툭 두드리고 손을 잡고 마구 흔들어 댔다. 여기저기서 잡아당기고 껴안는 난리 속에서도, 앤은 간신히 제인에게 속삭였다. “아, 매슈 아저씨랑 마릴라 아주머니가 얼마나 기뻐하실까! 당장 집에 이 소식을 편지로 써 보내야겠어.”",
+      "vocab": [
+        {
+          "lemma": "surround",
+          "level": "고1핵심",
+          "meaning": "둘러싸다, 에워싸다",
+          "pos": "동사",
+          "tip": "능동태(주변을 둘러싸다)와 수동태(be surrounded by ~로 둘러싸이다) 모두 중요해요.",
+          "word": "surrounded"
+        },
+        {
+          "lemma": "excitedly",
+          "level": "중학필수",
+          "meaning": "신이 나서, 흥분해서",
+          "pos": "부사",
+          "tip": "동작을 꾸며 주는 부사 자리라 excited가 아니라 excitedly를 썼어요.",
+          "word": "excitedly"
+        },
+        {
+          "lemma": "manage to",
+          "level": "수능빈출",
+          "meaning": "간신히 ~해내다, 어떻게든 ~하다",
+          "pos": "숙어",
+          "tip": "단순히 '성공하다'가 아니라 어려운 상황 속에서 '겨우 해내다'라는 뉘앙스예요.",
+          "word": "managed to"
+        },
+        {
+          "lemma": "right away",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "숙어",
+          "tip": "immediately나 at once와 바꿔 쓸 수 있는 회화·독해 필수 표현입니다.",
+          "word": "right away"
+        }
+      ]
+    },
+    {
+      "en": "Graduation Day was the next big event. The ceremony took place in the Academy’s large main hall. Speakers gave speeches, students read essays, songs were sung, and diplomas, prizes, and medals were handed out in front of everyone.",
+      "ko": "그다음으로 큰 행사는 졸업식이었다. 졸업식은 아카데미의 커다란 대강당에서 열렸다. 축하 연설이 이어지고, 학생들이 에세이를 낭독하고, 합창도 울려 퍼졌으며, 모두가 지켜보는 앞에서 졸업장과 상장, 메달 수여식이 진행되었다.",
+      "vocab": [
+        {
+          "lemma": "ceremony",
+          "level": "고1핵심",
+          "meaning": "의식, 기념식",
+          "pos": "명사",
+          "tip": "graduation ceremony(졸업식), wedding ceremony(결혼식)처럼 큰 공식 행사에 씁니다.",
+          "word": "ceremony"
+        },
+        {
+          "lemma": "take place",
+          "level": "중학필수",
+          "meaning": "열리다, 개최되다, 일어나다",
+          "pos": "숙어",
+          "tip": "수동태로 쓰지 않고(was taken place ❌) 능동형 그대로 '열리다'라는 뜻이 돼요.",
+          "word": "took place"
+        },
+        {
+          "lemma": "diploma",
+          "level": "수능빈출",
+          "meaning": "졸업장, 수료증",
+          "pos": "명사",
+          "tip": "고등학교나 대학교 등에서 받는 공식 졸업 증서를 말합니다.",
+          "word": "diplomas"
+        }
+      ]
+    },
+    {
+      "en": "Matthew and Marilla were in the audience, focusing all their attention on just one student on the stage. She was a tall girl in a pale green dress, with slightly glowing cheeks and bright, starry eyes. She read the best essay, and people in the crowd pointed her out and whispered that she was the Avery winner.",
+      "ko": "매슈와 마릴라도 객석에 자리 잡고 있었다. 두 사람의 눈과 귀는 단상 위 단 한 명의 학생에게만 온통 쏠려 있었다. 연한 초록색 옷을 입은 키 큰 소녀. 발그레 달아오른 두 뺨에 별처럼 반짝이는 눈을 한 채 가장 훌륭한 에세이를 낭독하자, 객석 여기저기서 사람들이 그녀를 가리키며 에이버리 장학금 수상자라고 수군거렸다.",
+      "vocab": [
+        {
+          "lemma": "audience",
+          "level": "중학필수",
+          "meaning": "청중, 관객, 객석의 사람들",
+          "pos": "명사",
+          "tip": "집합명사로, 공연이나 연설을 보고 듣는 사람들을 가리킵니다.",
+          "word": "audience"
+        },
+        {
+          "lemma": "focus",
+          "level": "고1핵심",
+          "meaning": "집중하다, 초점을 맞추다",
+          "pos": "동사",
+          "tip": "focus A on B (A를 B에 집중시키다) 구조로 쓰였어요.",
+          "word": "focusing"
+        },
+        {
+          "lemma": "attention",
+          "level": "중학필수",
+          "meaning": "주의, 관심, 집중",
+          "pos": "명사",
+          "tip": "pay attention to ~ (~에 주의를 기울이다)와 함께 꼭 알아 두세요.",
+          "word": "attention"
+        },
+        {
+          "lemma": "slightly",
+          "level": "고1핵심",
+          "meaning": "약간, 조금",
+          "pos": "부사",
+          "tip": "a little보다 격식 있고 수능 독해에 자주 등장하는 부사입니다.",
+          "word": "slightly"
+        }
+      ]
+    },
+    {
+      "en": "When Anne finished reading her essay, Matthew leaned over and whispered, “Guess you’re glad we kept her, Marilla?” It was the first time he had spoken since entering the hall.",
+      "ko": "앤이 에세이 낭독을 마치자 매슈가 조용히 속삭였다. “마릴라, 우리가 저 애를 데리고 있길 잘했다고 생각하지 않소?” 강당에 들어온 뒤로 매슈가 처음 꺼낸 말이었다.",
+      "vocab": [
+        {
+          "lemma": "finish",
+          "level": "중학필수",
+          "meaning": "끝내다, 마치다",
+          "pos": "동사",
+          "tip": "finish 뒤에는 to부정사가 아니라 동명사(reading)가 목적어로 와요!",
+          "word": "finished"
+        },
+        {
+          "lemma": "whisper",
+          "level": "고1핵심",
+          "meaning": "속삭이다",
+          "pos": "동사",
+          "tip": "h가 묵음이라 [위스퍼]로 발음합니다.",
+          "word": "whispered"
+        },
+        {
+          "lemma": "enter",
+          "level": "중학필수",
+          "meaning": "들어가다",
+          "pos": "동사",
+          "tip": "enter into를 쓰지 않고 바로 목적어(the hall)를 받는 타동사예요.",
+          "word": "entering"
+        }
+      ]
+    },
+    {
+      "en": "“It’s not the first time I’ve been glad,” Marilla replied sharply. “You really enjoy reminding me of that, Matthew Cuthbert.”",
+      "ko": "“기특하다고 생각한 게 오늘이 처음은 아니야.” 마릴라가 톡 쏘듯 대꾸했다. “매슈 커스버트, 당신은 꼭 예전 일을 들춰내서 사람 민망하게 만드는 걸 좋아하더라.”",
+      "vocab": [
+        {
+          "lemma": "reply",
+          "level": "중학필수",
+          "meaning": "대답하다, 응수하다",
+          "pos": "동사",
+          "tip": "answer와 비슷하지만, 누군가의 말에 맞받아 대꾸하는 느낌을 줄 때 잘 어울려요.",
+          "word": "replied"
+        },
+        {
+          "lemma": "sharply",
+          "level": "고1핵심",
+          "meaning": "날카롭게, 톡 쏘듯이",
+          "pos": "부사",
+          "tip": "sharp(날카로운)에서 온 부사로, 말투나 변화가 급격하거나 따끔할 때 씁니다.",
+          "word": "sharply"
+        },
+        {
+          "lemma": "remind",
+          "level": "고1핵심",
+          "meaning": "상기시키다, 다시 떠올리게 하다",
+          "pos": "동사",
+          "tip": "remind A of B는 'A에게 B를 떠올리게 하다'라는 수능 필수 구문이에요.",
+          "word": "reminding"
+        }
+      ]
+    },
+    {
+      "en": "Miss Barry, who was sitting right behind them, leaned forward and gently poked Marilla in the back with her sun umbrella. “Aren’t you proud of that Anne-girl? I certainly am,” she said.",
+      "ko": "바로 뒷자리에 앉아 있던 배리 양이 몸을 앞으로 숙이더니 양산 끝으로 마릴라의 등을 쿡 찔렀다. “저 앤이란 아이가 정말 자랑스럽지 않아요? 난 아주 자랑스러워 죽겠네.” 배리 양이 말했다.",
+      "vocab": [
+        {
+          "lemma": "lean",
+          "level": "고1핵심",
+          "meaning": "몸을 기울이다, 기대다",
+          "pos": "동사",
+          "tip": "lean forward(몸을 앞으로 숙이다), lean against(기대다)처럼 방향 전치사와 잘 어울립니다.",
+          "word": "leaned"
+        },
+        {
+          "lemma": "forward",
+          "level": "중학필수",
+          "meaning": "앞으로",
+          "pos": "부사",
+          "tip": "반대말은 backward(뒤로)입니다.",
+          "word": "forward"
+        },
+        {
+          "lemma": "certainly",
+          "level": "중학필수",
+          "meaning": "확실히, 틀림없이",
+          "pos": "부사",
+          "tip": "앞의 말에 강하게 동의하며 '물론이지, 틀림없이 그래'라고 답할 때 자주 써요.",
+          "word": "certainly"
+        }
+      ]
+    },
+    {
+      "en": "Anne went home to Avonlea with Matthew and Marilla that evening. She had not been back since April, and she felt she could not wait even one more day. The apple blossoms were in full bloom, and the whole world looked fresh and young. Diana was waiting at Green Gables to greet her. Back in her own white bedroom, where Marilla had placed a blooming rose on the windowsill, Anne looked around and took a deep breath of pure happiness.",
+      "ko": "그날 저녁, 앤은 매슈, 마릴라와 함께 에이번리의 집으로 돌아갔다. 4월 이후로 한 번도 집에 오지 못했기에 하루도 더 기다릴 수가 없었던 것이다. 사과나무 꽃이 활짝 피어나 온 세상이 싱그럽고 풋풋해 보였다. 초록 지붕 집에는 다이애나가 마중 나와 기다리고 있었다. 마릴라가 창턱에 예쁘게 꽃핀 장미 화분을 놓아둔 자신의 하얀 방으로 들어선 앤은 사방을 둘러보며 행복에 젖은 깊은 숨을 내쉬었다.",
+      "vocab": [
+        {
+          "lemma": "blossom",
+          "level": "고1핵심",
+          "meaning": "(과일나무 등의) 꽃, 개화",
+          "pos": "명사",
+          "tip": "주로 사과꽃, 벚꽃(cherry blossom)처럼 나무에 피는 꽃을 가리켜요.",
+          "word": "blossoms"
+        },
+        {
+          "lemma": "greet",
+          "level": "중학필수",
+          "meaning": "반갑게 맞이하다, 인사하다",
+          "pos": "동사",
+          "tip": "명사형은 greeting(인사)입니다.",
+          "word": "greet"
+        },
+        {
+          "lemma": "place",
+          "level": "중학필수",
+          "meaning": "놓다, 두다",
+          "pos": "동사",
+          "tip": "명사로 '장소'라는 뜻 말고 동사로 '배치하다, 두다'라는 뜻도 매우 중요해요.",
+          "word": "placed"
+        },
+        {
+          "lemma": "pure",
+          "level": "중학필수",
+          "meaning": "순수한, 순전한",
+          "pos": "형용사",
+          "tip": "pure happiness처럼 감정의 순수함과 깊이를 강조할 때 씁니다.",
+          "word": "pure"
+        }
+      ]
+    },
+    {
+      "en": "“Oh, Diana, it feels so good to be back! It’s wonderful to see those pointed fir trees standing against the pink sky, the white orchard, and the old Snow Queen. Doesn’t the fresh scent of the mint feel amazing? And that tea rose—it’s like a song, a hope, and a prayer all rolled into one. Most of all, it’s so good to see you again, Diana!”",
+      "ko": "“아, 다이애나, 다시 돌아오니 정말 너무 좋아! 분홍빛 하늘을 배경으로 우뚝 솟은 저 뾰족한 전나무들도, 하얗게 꽃핀 과수원도, 정든 ‘눈의 여왕’ 나무도 다 너무 반가워. 박하 향기가 어쩜 이렇게 상쾌할까? 그리고 저 장미 좀 봐. 마치 노래와 희망과 기도가 하나로 합쳐진 것만 같아. 무엇보다 네 얼굴을 다시 보니 정말 너무너무 좋아, 다이애나!”",
+      "vocab": [
+        {
+          "lemma": "pointed",
+          "level": "고1핵심",
+          "meaning": "뾰족한, 끝이 뾰족하게 난",
+          "pos": "형용사",
+          "tip": "point(끝, 점)에서 나와 '끝이 뾰족한'이라는 뜻의 형용사로 쓰였어요.",
+          "word": "pointed"
+        },
+        {
+          "lemma": "orchard",
+          "level": "수능빈출",
+          "meaning": "과수원",
+          "pos": "명사",
+          "tip": "농장(farm) 중에서 과일나무를 키우는 곳을 특별히 orchard라고 부릅니다.",
+          "word": "orchard"
+        },
+        {
+          "lemma": "scent",
+          "level": "고1핵심",
+          "meaning": "향기, 내음",
+          "pos": "명사",
+          "tip": "smell보다 기분 좋고 은은한 꽃·풀 향기를 묘사할 때 잘 어울려요.",
+          "word": "scent"
+        },
+        {
+          "lemma": "prayer",
+          "level": "고1핵심",
+          "meaning": "기도",
+          "pos": "명사",
+          "tip": "동사 pray(기도하다)에 -er이 붙어 '기도'라는 추상명사가 됐어요.",
+          "word": "prayer"
+        }
+      ]
+    },
+    {
+      "en": "“I thought you liked that Stella Maynard better than me,” said Diana in an upset tone. “Josie Pye told me you did. Josie said you were completely crazy about her.”",
+      "ko": "“난 네가 나보다 그 스텔라 메이너드라는 애를 더 좋아하는 줄 알았어.” 다이애나가 서운한 말투로 말했다. “조시 파이가 나한테 그랬단 말이야. 네가 그 애한테 완전히 홀딱 빠져 있다고 했어.”",
+      "vocab": [
+        {
+          "lemma": "upset",
+          "level": "중학필수",
+          "meaning": "속상한, 서운한, 기분이 상한",
+          "pos": "형용사",
+          "tip": "화나거나 실망해서 마음이 어지럽고 상한 상태를 말해요.",
+          "word": "upset"
+        },
+        {
+          "lemma": "tone",
+          "level": "고1핵심",
+          "meaning": "말투, 어조, 분위기",
+          "pos": "명사",
+          "tip": "수능 글의 분위기/심경 문제나 어조 파악 문제에서 자주 나오는 핵심 단어예요.",
+          "word": "tone"
+        },
+        {
+          "lemma": "crazy about",
+          "level": "중학필수",
+          "meaning": "~에 푹 빠진, ~를 엄청나게 좋아하는",
+          "pos": "숙어",
+          "tip": "be crazy about ~는 일상 대화에서 누군가나 취미를 열광적으로 좋아할 때 씁니다.",
+          "word": "crazy about"
+        }
+      ]
+    },
+    {
+      "en": "Anne laughed and playfully tossed the faded “June lilies” from her bouquet at Diana. “Stella Maynard is the sweetest girl in the world—except for one, and you are that one, Diana,” she said. “I love you more than ever, and I have so many stories to tell you. Right now, though, just sitting here and looking at you feels like enough happiness. I think I’m tired—tired of always studying hard and chasing big goals. Tomorrow, I plan to spend at least two hours lying out in the orchard grass, thinking about absolutely nothing.”",
+      "ko": "앤은 까르르 웃더니 꽃다발에서 시든 ‘6월의 백합’을 꺼내 다이애나에게 장난스럽게 던졌다. “스텔라 메이너드는 이 세상에서 제일 사랑스러운 아이야—딱 한 명만 빼고. 그 한 명이 바로 너야, 다이애나.” 앤이 말했다. “난 예전보다 네가 훨씬 더 좋아. 너한테 들려줄 이야기도 산더미처럼 쌓였는걸. 하지만 지금은 그냥 여기 앉아서 네 얼굴을 바라보는 것만으로도 충분히 행복해. 내가 좀 지쳤나 봐. 늘 열심히 공부하고 큰 목표를 쫓아 달리는 게 좀 피곤하네. 내일은 적어도 두 시간 동안은 과수원 풀밭에 누워서 아무 생각도 안 하고 멍때릴 거야.”",
+      "vocab": [
+        {
+          "lemma": "faded",
+          "level": "고1핵심",
+          "meaning": "시든, 빛바랜",
+          "pos": "형용사",
+          "tip": "동사 fade(색이 바래다, 시들다, 서서히 사라지다)의 분사형입니다.",
+          "word": "faded"
+        },
+        {
+          "lemma": "except for",
+          "level": "중학필수",
+          "meaning": "~을 제외하고는",
+          "pos": "숙어",
+          "tip": "여러 대상 중 예외 하나를 콕 집어 뺄 때 사용하는 전치사구예요.",
+          "word": "except for"
+        },
+        {
+          "lemma": "at least",
+          "level": "중학필수",
+          "meaning": "적어도, 최소한",
+          "pos": "숙어",
+          "tip": "반대 표현은 at most(기껏해야, 많아야)입니다.",
+          "word": "at least"
+        },
+        {
+          "lemma": "absolutely",
+          "level": "수능빈출",
+          "meaning": "완전히, 절대적으로",
+          "pos": "부사",
+          "tip": "nothing, no 같은 부정어 앞에 붙어 '전혀 아무것도'라는 강한 부정을 만듭니다.",
+          "word": "absolutely"
+        }
+      ]
+    },
+    {
+      "en": "“You did an amazing job, Anne. Now that you’ve won the Avery, I guess you won’t be teaching next year?”",
+      "ko": "“넌 정말 대단한 일을 해냈어, 앤. 이제 에이버리 장학금도 탔으니 내년에 선생님은 안 하겠구나?”",
+      "vocab": [
+        {
+          "lemma": "amazing",
+          "level": "중학필수",
+          "meaning": "놀라운, 대단한",
+          "pos": "형용사",
+          "tip": "사물이나 일(job)이 놀랍도록 멋지다는 뜻이라 -ing형을 씁니다.",
+          "word": "amazing"
+        },
+        {
+          "lemma": "now that",
+          "level": "수능빈출",
+          "meaning": "이제 ~이므로, ~했으니",
+          "pos": "숙어",
+          "tip": "시간의 변화와 함께 이유를 나타내는 접속사 구문으로 독해에 아주 중요해요!",
+          "word": "now that"
+        },
+        {
+          "lemma": "guess",
+          "level": "중학필수",
+          "meaning": "추측하다, ~라고 생각하다",
+          "pos": "동사",
+          "tip": "회화에서 I think보다 가볍게 '내 생각엔 ~인 것 같아'라고 할 때 자주 씁니다.",
+          "word": "guess"
+        }
+      ]
+    },
+    {
+      "en": "“No, I’m going to Redmond College in September. Doesn’t that sound wonderful? After three bright, golden months of summer vacation, I’ll be ready with a fresh supply of ambition. Jane and Ruby are both going to teach. Isn’t it great to think that every single one of us passed—even Moody Spurgeon and Josie Pye?”",
+      "ko": "“응. 9월에 레드먼드 대학교에 입학할 거야. 생각만 해도 멋지지 않니? 황금빛 여름방학을 석 달이나 푹 쉬고 나면, 그때쯤엔 또 새로운 열정이 가득 차오르겠지. 제인이랑 루비는 선생님이 되기로 했어. 무디 스퍼전이랑 조시 파이까지 포함해서 우리 반 모두가 무사히 졸업 시험을 통과했다니 정말 대단하지 않아?”",
+      "vocab": [
+        {
+          "lemma": "supply",
+          "level": "고1핵심",
+          "meaning": "공급, 비축분, 보급량",
+          "pos": "명사",
+          "tip": "여기서는 의욕과 야망이 새로 '충전된 비축분'이라는 재치 있는 비유로 쓰였어요.",
+          "word": "supply"
+        },
+        {
+          "lemma": "vacation",
+          "level": "중학필수",
+          "meaning": "방학, 휴가",
+          "pos": "명사",
+          "tip": "미국·캐나다에서는 주로 vacation을, 영국에서는 holiday를 많이 씁니다.",
+          "word": "vacation"
+        },
+        {
+          "lemma": "pass",
+          "level": "중학필수",
+          "meaning": "(시험에) 합격하다, 통과하다",
+          "pos": "동사",
+          "tip": "반대말은 fail(떨어지다, 낙제하다)입니다.",
+          "word": "passed"
+        }
+      ]
+    },
+    {
+      "en": "“The school board in Newbridge has already offered Jane a job,” said Diana. “Gilbert Blythe is going to teach, too. He has no choice. His father can’t afford to send him to college next year after all, so Gilbert plans to earn his own tuition. I expect he’ll get the teaching job here in Avonlea if Miss Ames decides to leave.”",
+      "ko": "“뉴브리지 학교 위원회에서는 벌써 제인에게 교사 자리를 제안했대.” 다이애나가 말했다. “길버트 블라이스도 선생님을 할 거래. 그럴 수밖에 없나 봐. 결국 아버지 형편이 안 돼서 내년에 대학에 보내 줄 수가 없대. 그래서 스스로 학비를 벌어서 대학에 가기로 결심했나 봐. 만약 에임스 선생님이 그만두시기로 결정하면, 아마 길버트가 여기 에이번리 학교를 맡게 될 것 같아.”",
+      "vocab": [
+        {
+          "lemma": "offer",
+          "level": "고1핵심",
+          "meaning": "제안하다, 제의하다, 제공하다",
+          "pos": "동사",
+          "tip": "offer + 사람 + 물건/자리 형태로 '누구에게 무엇을 제안하다'라고 씁니다.",
+          "word": "offered"
+        },
+        {
+          "lemma": "afford",
+          "level": "수능빈출",
+          "meaning": "~할 여유가 있다 (경제적·시간적)",
+          "pos": "동사",
+          "tip": "거의 항상 can/can't + afford to V 형태로 '~할 여력이 있다/없다'로 쓰여요.",
+          "word": "afford"
+        },
+        {
+          "lemma": "earn",
+          "level": "중학필수",
+          "meaning": "(돈·신뢰 등을) 벌다, 얻다",
+          "pos": "동사",
+          "tip": "일해서 대가로 돈을 벌거나 명성을 얻을 때 쓰는 동사입니다.",
+          "word": "earn"
+        },
+        {
+          "lemma": "expect",
+          "level": "고1핵심",
+          "meaning": "예상하다, 기대하다",
+          "pos": "동사",
+          "tip": "여기서는 '기대하다'보다 '~일 거라고 예상하다/생각하다'라는 뜻이에요.",
+          "word": "expect"
+        }
+      ]
+    },
+    {
+      "en": "Anne felt a strange little wave of shocked disappointment. She had not known this at all. She had always expected Gilbert to go to Redmond, too. What would she do without their motivating rivalry? Even at a college for both men and women, with a real degree ahead, studying might feel rather dull without her friend the enemy.",
+      "ko": "앤은 당황스럽고 실망스러운 묘한 기분에 휩싸였다. 전혀 몰랐던 사실이었다. 당연히 길버트도 레드먼드 대학에 갈 줄 알았는데. 서로 자극을 주던 라이벌이 없으면 앞으로 무슨 재미로 공부하지? 남녀가 함께 다니는 대학에서 진짜 학위를 딴다고 해도, '적 같은 친구'가 없다면 공부가 꽤 김빠질 것 같았다.",
+      "vocab": [
+        {
+          "lemma": "disappointment",
+          "level": "고1핵심",
+          "meaning": "실망, 낙담",
+          "pos": "명사",
+          "tip": "disappoint(실망시키다) + -ment(명사형)",
+          "word": "disappointment"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "예상하다, 기대하다",
+          "pos": "동사",
+          "tip": "expect A to V: A가 ~할 거라 예상하다",
+          "word": "expected"
+        },
+        {
+          "lemma": "rivalry",
+          "level": "고1핵심",
+          "meaning": "경쟁 관계, 라이벌 의식",
+          "pos": "명사",
+          "tip": "rival(경쟁자)에서 나온 명사형",
+          "word": "rivalry"
+        },
+        {
+          "lemma": "degree",
+          "level": "수능빈출",
+          "meaning": "학위",
+          "pos": "명사",
+          "tip": "'온도(도)', '정도', '학위' 3가지 뜻이 수능 단골!",
+          "word": "degree"
+        }
+      ]
+    },
+    {
+      "en": "The next morning at breakfast, Anne suddenly noticed that Matthew did not look well. His hair seemed much grayer than it had been a year ago.",
+      "ko": "다음 날 아침 식사 자리에서 앤은 문득 매슈 아저씨의 안색이 좋지 않다는 걸 알아차렸다. 1년 전보다 머리카락이 훨씬 더 하얗게 센 것 같았다.",
+      "vocab": [
+        {
+          "lemma": "notice",
+          "level": "중학필수",
+          "meaning": "알아차리다, 눈치채다",
+          "pos": "동사",
+          "tip": "notice + that절: ~라는 것을 알아차리다",
+          "word": "noticed"
+        },
+        {
+          "lemma": "suddenly",
+          "level": "중학필수",
+          "meaning": "갑자기, 문득",
+          "pos": "부사",
+          "tip": "sudden(갑작스러운) + -ly",
+          "word": "suddenly"
+        }
+      ]
+    },
+    {
+      "en": "“Marilla,” Anne asked hesitantly after Matthew went outside, “is Matthew completely well?”",
+      "ko": "매슈 아저씨가 밖으로 나가자 앤이 조심스럽게 물었다. \"마릴라 아주머니, 아저씨 어디 편찮으신 건 아니죠?\"",
+      "vocab": [
+        {
+          "lemma": "hesitantly",
+          "level": "고1핵심",
+          "meaning": "망설이며, 조심스럽게",
+          "pos": "부사",
+          "tip": "hesitate(망설이다)에서 나온 부사형!",
+          "word": "hesitantly"
+        },
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 아주",
+          "pos": "부사",
+          "tip": "complete(완전한) + -ly",
+          "word": "completely"
+        }
+      ]
+    },
+    {
+      "en": "“No, he isn’t,” Marilla replied in a worried voice. “He has had some bad trouble with his heart this spring, yet he refuses to slow down at all. I have been very worried about him. Thankfully, he has felt a little better lately, and we hired a good farm worker. I hope Matthew can finally rest and recover his strength. Maybe he will get better now that you are home. You always cheer him up.”",
+      "ko": "\"응, 좋지 않아.\" 마릴라가 걱정스러운 목소리로 대답했다. \"올봄에 심장이 꽤 안 좋아서 고생을 좀 했거든. 그런데도 몸을 아낄 줄을 모른다니까. 내가 얼마나 마음을 졸였는지 몰라. 그래도 요새는 좀 나아졌고 일 잘하는 일꾼도 들였으니, 이제 좀 쉬면서 기운을 차렸으면 좋겠구나. 네가 집에 돌아왔으니 좀 나아질지도 모르지. 넌 언제나 매슈 기분을 풀어 주니까.\"",
+      "vocab": [
+        {
+          "lemma": "refuse",
+          "level": "중학필수",
+          "meaning": "거부하다, ~하려 하지 않다",
+          "pos": "동사",
+          "tip": "refuse + to V: ~하기를 거부하다",
+          "word": "refuses"
+        },
+        {
+          "lemma": "lately",
+          "level": "중학필수",
+          "meaning": "최근에, 요즘",
+          "pos": "부사",
+          "tip": "late(늦은)와 달리 lately는 '최근에'라는 뜻!",
+          "word": "lately"
+        },
+        {
+          "lemma": "recover",
+          "level": "고1핵심",
+          "meaning": "회복하다, 되찾다",
+          "pos": "동사",
+          "tip": "re-(다시) + cover(보호하다) → 기운을 되찾다",
+          "word": "recover"
+        }
+      ]
+    },
+    {
+      "en": "Anne leaned across the table and gently held Marilla’s face in her hands.",
+      "ko": "앤은 식탁 너머로 몸을 기울여 두 손으로 마릴라의 얼굴을 다정하게 감쌌다.",
+      "vocab": [
+        {
+          "lemma": "lean",
+          "level": "고1핵심",
+          "meaning": "몸을 기울이다, 기대다",
+          "pos": "동사",
+          "tip": "lean across/over: ~ 너머로 몸을 숙이다",
+          "word": "leaned"
+        },
+        {
+          "lemma": "gently",
+          "level": "중학필수",
+          "meaning": "부드럽게, 다정하게",
+          "pos": "부사",
+          "tip": "gentle(부드러운)에서 e가 빠지고 -y만 붙음",
+          "word": "gently"
+        }
+      ]
+    },
+    {
+      "en": "“You don’t look as healthy as I hoped, either, Marilla. You look exhausted. I’m afraid you have been working too hard. Now that I’m back, you really need to rest. Today, I’m just going to take one day off to visit all my favorite old places and find my old dreams again. After that, it will be your turn to relax while I do the work.”",
+      "ko": "\"아주머니도 제가 생각했던 것만큼 안색이 좋아 보이지 않아요. 많이 지쳐 보이세요. 그동안 일을 너무 무리해서 하신 것 같아요. 이제 제가 왔으니 푹 쉬셔야 해요. 오늘은 하루만 딱 쉬면서 정든 옛 장소들도 둘러보고 옛날 꿈들도 찾아볼게요. 내일부터는 제가 일할 테니 아주머니가 게으름 피우실 차례예요.\"",
+      "vocab": [
+        {
+          "lemma": "exhausted",
+          "level": "수능빈출",
+          "meaning": "기진맥진한, 완전히 지친",
+          "pos": "형용사",
+          "tip": "tired보다 훨씬 강한 '녹초가 된' 느낌!",
+          "word": "exhausted"
+        },
+        {
+          "lemma": "now that",
+          "level": "수능빈출",
+          "meaning": "이제 ~이니(까)",
+          "pos": "숙어",
+          "tip": "접속사 구문! '지금 ~한 이상, ~이므로'",
+          "word": "Now that"
+        },
+        {
+          "lemma": "turn",
+          "level": "중학필수",
+          "meaning": "차례, 순번",
+          "pos": "명사",
+          "tip": "It is one's turn to V: ~할 차례다",
+          "word": "turn"
+        }
+      ]
+    },
+    {
+      "en": "Marilla smiled warmly at her dear girl.",
+      "ko": "마릴라는 사랑스러운 제 아이를 보며 따뜻하게 미소 지었다.",
+      "vocab": [
+        {
+          "lemma": "warmly",
+          "level": "중학필수",
+          "meaning": "따뜻하게, 다정하게",
+          "pos": "부사",
+          "tip": "warm(따뜻한) + -ly",
+          "word": "warmly"
+        },
+        {
+          "lemma": "dear",
+          "level": "중학필수",
+          "meaning": "소중한, 사랑하는",
+          "pos": "형용사",
+          "tip": "편지 인사뿐 아니라 '소중한'이라는 뜻으로 자주 쓰임",
+          "word": "dear"
+        }
+      ]
+    },
+    {
+      "en": "“It’s not the housework—it’s my head. I get a sharp pain behind my eyes so often now. Doctor Spencer has been trying different glasses for me, but none of them help. A famous eye specialist is visiting the Island at the end of June, and the doctor says I must see him. I suppose I will have to go. I can’t read or sew comfortably anymore. Anyway, Anne, you did wonderfully at Queen’s. Earning a First Class License in just one year and winning the Avery scholarship is amazing. Mrs. Lynde says pride comes before a fall, and she doesn’t support higher education for women at all. She claims it makes women unfit for their proper role in life. I don’t believe a word of that nonsense. Speaking of Rachel, that reminds me—have you heard anything about the Abbey Bank recently, Anne?”",
+      "ko": "\"일 때문이 아니야, 머리가 아파서 그래. 요즘 눈 뒤쪽이 자주 욱신거리거든. 스펜서 선생님이 안경을 이리저리 맞춰 보셨는데도 영 소용이 없구나. 6월 말에 아주 유명한 안과 전문의가 섬에 오신다는데, 의사 선생님이 꼭 진찰을 받아 보라더군. 가 봐야겠지. 이제는 책도 읽고 바느질도 편하게 하기가 힘들어. 그나저나 앤, 퀸스 학원에서 정말 잘했더구나. 1년 만에 1급 교원 자격증을 따고 에이버리 장학금까지 받다니 대단해. 린드 부인은 교만이 패망의 앞잡이라면서 여자들의 고등 교육을 아예 못마땅해하더군. 여자가 본래 맡아야 할 자리에서 벗어나게 만든다나 뭐라나. 난 그 말 한마디도 안 믿는다. 레이철 얘기가 나와서 말인데, 혹시 요즘 애비 은행에 대해 무슨 소식 들은 거 있니?\"",
+      "vocab": [
+        {
+          "lemma": "specialist",
+          "level": "고1핵심",
+          "meaning": "전문의, 전문가",
+          "pos": "명사",
+          "tip": "special(특별한) + -ist(사람)",
+          "word": "specialist"
+        },
+        {
+          "lemma": "scholarship",
+          "level": "수능빈출",
+          "meaning": "장학금, 학문",
+          "pos": "명사",
+          "tip": "scholar(학자) + -ship(지위·지원금)",
+          "word": "scholarship"
+        },
+        {
+          "lemma": "claim",
+          "level": "수능빈출",
+          "meaning": "주장하다",
+          "pos": "동사",
+          "tip": "확실한 증거 없이 자기 의견을 내세울 때 자주 씀",
+          "word": "claims"
+        },
+        {
+          "lemma": "remind",
+          "level": "고1핵심",
+          "meaning": "생각나게 하다, 상기시키다",
+          "pos": "동사",
+          "tip": "remind A of B: A에게 B를 떠올리게 하다",
+          "word": "reminds"
+        }
+      ]
+    },
+    {
+      "en": "“I heard it was unstable,” Anne answered. “Why do you ask?”",
+      "ko": "\"경영이 좀 위태롭다는 얘기는 들었어요.\" 앤이 대답했다. \"왜요?\"",
+      "vocab": [
+        {
+          "lemma": "unstable",
+          "level": "수능빈출",
+          "meaning": "불안정한, 위태로운",
+          "pos": "형용사",
+          "tip": "un-(아닌) + stable(안정된)",
+          "word": "unstable"
+        },
+        {
+          "lemma": "answer",
+          "level": "중학필수",
+          "meaning": "대답하다",
+          "pos": "동사",
+          "tip": "answer는 전치사 없이 바로 목적어를 취할 수 있음",
+          "word": "answered"
+        }
+      ]
+    },
+    {
+      "en": "“That is exactly what Rachel said. She came by last week and told us people were talking about it. Matthew got very worried. Every single penny we have saved is in that bank. I wanted Matthew to put our money in the Savings Bank from the start. However, old Mr. Abbey was a close friend of our father’s, and Matthew had always trusted his bank. Matthew said any bank with Mr. Abbey in charge was safe enough for anyone.”",
+      "ko": "\"레이철 말도 딱 그렇더구나. 지난주에 여기 들러서 사람들이 수군거린다고 하잖니. 매슈가 걱정을 많이 했어. 우리가 평생 모은 돈이 전부 그 은행에 들어 있거든. 단 한 푼도 빠짐없이 말이야. 난 애초에 저축은행에 넣자고 했었는데, 늙으신 애비 어르신이 아버지랑 절친한 친구 사이여서 매슈가 줄곧 거기만 거래했거든. 애비 어르신이 맡고 있는 은행이면 누구에게나 믿을 만하다고 하면서.\"",
+      "vocab": [
+        {
+          "lemma": "exactly",
+          "level": "중학필수",
+          "meaning": "정확히, 바로",
+          "pos": "부사",
+          "tip": "exact(정확한) + -ly",
+          "word": "exactly"
+        },
+        {
+          "lemma": "trust",
+          "level": "중학필수",
+          "meaning": "신뢰하다, 믿다",
+          "pos": "동사",
+          "tip": "명사(신뢰)와 동사(신뢰하다) 형태가 같음",
+          "word": "trusted"
+        },
+        {
+          "lemma": "in charge",
+          "level": "고1핵심",
+          "meaning": "책임을 맡고 있는, 담당하는",
+          "pos": "전치사구",
+          "tip": "be in charge of ~: ~을 책임지고 있다",
+          "word": "in charge"
+        }
+      ]
+    },
+    {
+      "en": "“I think he has been the leader in name only for many years,” said Anne. “He is very old now, so his nephews actually run the institution.”",
+      "ko": "\"그분은 꽤 오래전부터 이름만 대표로 올려두신 걸로 알아요.\" 앤이 말했다. \"연세가 아주 많으시잖아요. 실제로는 조카들이 그 은행을 운영하고 있어요.\"",
+      "vocab": [
+        {
+          "lemma": "in name only",
+          "level": "수능빈출",
+          "meaning": "이름뿐인, 명목상의",
+          "pos": "전치사구",
+          "tip": "실권은 없고 이름만 걸려 있을 때 쓰는 표현",
+          "word": "in name only"
+        },
+        {
+          "lemma": "nephew",
+          "level": "중학필수",
+          "meaning": "남자 조카",
+          "pos": "명사",
+          "tip": "여자 조카는 niece, 남자 조카는 nephew!",
+          "word": "nephews"
+        },
+        {
+          "lemma": "institution",
+          "level": "수능빈출",
+          "meaning": "기관, 단체, 제도",
+          "pos": "명사",
+          "tip": "은행·학교·병원 같은 큰 기관을 가리킬 때 자주 씀",
+          "word": "institution"
+        }
+      ]
+    },
+    {
+      "en": "“Well, when Rachel told us that, I wanted Matthew to withdraw our money right away, and he promised to think about it. However, Mr. Russell told him yesterday that the bank was completely fine.”",
+      "ko": "\"어쨌든 레이철한테 그 얘기를 듣고 나서 내가 돈을 당장 다 빼자고 했더니, 매슈가 생각해 보겠다고 하더구나. 그런데 어제 러셀 씨가 은행은 아무 문제 없다고 말해 줬대.\"",
+      "vocab": [
+        {
+          "lemma": "withdraw",
+          "level": "수능빈출",
+          "meaning": "(돈을) 인출하다, 물러나다",
+          "pos": "동사",
+          "tip": "with(뒤로) + draw(끌어내다) → 은행에서 돈을 빼내다",
+          "word": "withdraw"
+        },
+        {
+          "lemma": "right away",
+          "level": "중학필수",
+          "meaning": "즉시, 당장",
+          "pos": "숙어",
+          "tip": "= immediately, at once",
+          "word": "right away"
+        },
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속하다",
+          "pos": "동사",
+          "tip": "promise + to V: ~하겠다고 약속하다",
+          "word": "promised"
+        }
+      ]
+    },
+    {
+      "en": "Anne spent a wonderful day enjoying the company of nature. She never forgot that day. Everything was bright, golden, and clear, free from shadows and bursting with flowers. She spent peaceful hours in the orchard and visited Dryad’s Bubble, Willowmere, and Violet Vale. She also stopped by the minister’s house and had a warm, satisfying talk with Mrs. Allan. Finally, in the evening, she walked with Matthew through Lovers’ Lane to the back pasture to bring in the cows. The woods glowed with sunset light, and a warm golden shine streamed through the western hills. Matthew walked slowly with his head bent. Tall and upright, Anne matched her lively steps to his slow pace.",
+      "ko": "앤은 대자연과 어울리며 꿈같은 하루를 보냈다. 그날은 평생 잊지 못할 날이었다. 햇살은 눈부시고 황금빛으로 반짝였으며, 그늘 하나 없이 온통 꽃이 흐드러지게 피어 있었다. 앤은 과수원에서 여유로운 시간을 보낸 뒤 드라이어드의 샘물, 버드나무 연못, 제비꽃 골짜기를 차례로 찾았다. 목사관에 들러 앨런 사모님과도 마음이 꽉 차는 대화를 나누었다. 마침내 저녁이 되자, 앤은 매슈 아저씨와 함께 소를 몰고 오려고 '연인들의 오솔길'을 지나 뒤쪽 목초지로 향했다. 숲은 온통 노을빛으로 물들었고, 서쪽 언덕 사이로 따뜻한 황금빛이 쏟아져 내렸다. 매슈는 고개를 숙인 채 천천히 걸었다. 키가 훌쩍 크고 꼿꼿한 앤은 가벼운 발걸음을 아저씨의 느린 보폭에 맞추어 걸었다.",
+      "vocab": [
+        {
+          "lemma": "company",
+          "level": "고1핵심",
+          "meaning": "함께 있음, 동행",
+          "pos": "명사",
+          "tip": "'회사' 말고도 '함께 어울리는 상대/동행'이라는 뜻이 중요!",
+          "word": "company"
+        },
+        {
+          "lemma": "satisfying",
+          "level": "고1핵심",
+          "meaning": "만족스러운",
+          "pos": "형용사",
+          "tip": "satisfy(만족시키다)에서 나온 분사형 형용사",
+          "word": "satisfying"
+        },
+        {
+          "lemma": "pasture",
+          "level": "고1핵심",
+          "meaning": "목초지, 방목장",
+          "pos": "명사",
+          "tip": "소나 양이 풀을 뜯는 넓은 들판",
+          "word": "pasture"
+        },
+        {
+          "lemma": "upright",
+          "level": "수능빈출",
+          "meaning": "똑바로 선, 꼿꼿한",
+          "pos": "형용사",
+          "tip": "up(위로) + right(곧게) → 허리를 펴고 꼿꼿이",
+          "word": "upright"
+        }
+      ]
+    },
+    {
+      "en": "“You have been working too hard today, Matthew,” Anne said with gentle concern. “Why don’t you take things easier?”",
+      "ko": "\"오늘 일을 너무 무리해서 하셨죠, 아저씨.\" 앤이 걱정 어린 타박을 했다. \"왜 좀 편하게 일하지 않으세요?\"",
+      "vocab": [
+        {
+          "lemma": "concern",
+          "level": "고1핵심",
+          "meaning": "걱정, 염려, 관심",
+          "pos": "명사",
+          "tip": "with concern: 걱정스러운 마음으로",
+          "word": "concern"
+        },
+        {
+          "lemma": "take things easy",
+          "level": "중학필수",
+          "meaning": "무리하지 않고 편하게 하다",
+          "pos": "숙어",
+          "tip": "Take it easy!(무리하지 마)의 비교급 표현",
+          "word": "take things easier"
+        }
+      ]
+    },
+    {
+      "en": "“Well, I just don’t know how to slow down,” Matthew replied as he opened the yard gate for the cows. “I’m simply getting old, Anne, and I keep forgetting it. Anyway, I have always worked hard, and I would rather keep working right up to the end.”",
+      "ko": "\"글쎄다, 그게 마음처럼 잘 안 되네그려.\" 매슈는 소들이 들어오도록 마당 문을 열며 대답했다. \"그저 내가 나이를 먹어 가는 건데, 앤, 그걸 자꾸 잊어버려. 어허, 난 평생을 부지런히 일하며 살았으니 끝까지 일하다가 눈을 감는 편이 낫지.\"",
+      "vocab": [
+        {
+          "lemma": "simply",
+          "level": "중학필수",
+          "meaning": "그저, 단순히",
+          "pos": "부사",
+          "tip": "simple(단순한) + -ly",
+          "word": "simply"
+        },
+        {
+          "lemma": "would rather",
+          "level": "수능빈출",
+          "meaning": "차라리 ~하는 편이 낫겠다",
+          "pos": "숙어",
+          "tip": "would rather + 동사원형: 조동사처럼 뒤에 동사원형이 옴",
+          "word": "would rather"
+        }
+      ]
+    },
+    {
+      "en": "“If I had been the boy you originally asked for,” Anne said softly with regret, “I could help you so much now and save you from hard work in a hundred ways. Just for your sake, I almost wish I had been a boy.”",
+      "ko": "\"만약 제가 아저씨네가 원래 데려오려던 남자아이였다면,\" 앤이 아쉬운 듯 나지막이 말했다. \"지금 훨씬 더 많이 도와드리고 여러모로 아저씨 수고를 덜어 드릴 수 있었을 텐데요. 딱 그 이유 하나만으로도 남자아이였으면 하고 바랄 때가 있어요.\"",
+      "vocab": [
+        {
+          "lemma": "originally",
+          "level": "고1핵심",
+          "meaning": "원래, 본래",
+          "pos": "부사",
+          "tip": "origin(기원) → original(원래의) → originally",
+          "word": "originally"
+        },
+        {
+          "lemma": "regret",
+          "level": "고1핵심",
+          "meaning": "아쉬움, 후회",
+          "pos": "명사",
+          "tip": "명사와 동사('후회하다') 형태가 같음",
+          "word": "regret"
+        },
+        {
+          "lemma": "for one's sake",
+          "level": "수능빈출",
+          "meaning": "~을 위해서",
+          "pos": "전치사구",
+          "tip": "for the sake of ~ 와 같은 뜻!",
+          "word": "for your sake"
+        }
+      ]
+    },
+    {
+      "en": "“Well now, I’d rather have you than a dozen boys, Anne,” Matthew said, gently patting her hand. “Remember that—you mean more to me than twelve boys. Besides, it wasn’t a boy who won the Avery scholarship, was it? It was a girl—my girl—my girl that I’m so proud of.”",
+      "ko": "\"허허, 난 사내아이 열둘보다 너 하나가 훨씬 더 좋다, 앤.\" 매슈가 앤의 손을 토닥이며 말했다. \"그건 꼭 기억하거라. 열두 명의 사내아이보다 네가 더 소중해. 그리고 생각해 보렴, 에이버리 장학금을 탄 건 남자애가 아니었잖니, 그렇지? 바로 여자애였어. 내 딸, 내가 정말 자랑스러워하는 우리 딸이었지.\"",
+      "vocab": [
+        {
+          "lemma": "dozen",
+          "level": "중학필수",
+          "meaning": "12개(한 다스)",
+          "pos": "명사",
+          "tip": "a dozen boys = 12명의 남자아이",
+          "word": "dozen"
+        },
+        {
+          "lemma": "pat",
+          "level": "고1핵심",
+          "meaning": "가볍게 토닥이다, 쓰다듬다",
+          "pos": "동사",
+          "tip": "단모음+단자음이라 -ing를 붙일 때 t를 한 번 더 씀(patting)",
+          "word": "patting"
+        },
+        {
+          "lemma": "be proud of",
+          "level": "중학필수",
+          "meaning": "~을 자랑스러워하는",
+          "pos": "숙어",
+          "tip": "명사 pride(자랑)의 형용사형이 proud!",
+          "word": "proud of"
+        }
+      ]
+    },
+    {
+      "en": "Matthew gave her his shy smile as he walked into the yard. Anne carried that warm memory with her up to her room that night. She sat by her open window for a long time, thinking about the past and dreaming of the future. Outside, the Snow Queen cherry tree looked misty white in the moonlight. Frogs were singing in the wetland beyond Orchard Slope. Anne always remembered the silvery, peaceful beauty and sweet, calm air of that night. It was the last night before deep sorrow touched her life. Once a person feels that cold, life-changing touch of grief, life is never quite the same again.",
+      "ko": "매슈는 마당으로 들어가며 수줍은 미소를 지어 보였다. 그날 밤 앤은 그 미소를 가슴에 품고 방으로 올라갔다. 창문을 활짝 열어 둔 채 한참이나 앉아 지나온 날들을 떠올리고 다가올 미래를 꿈꾸었다. 창밖에는 '눈의 여왕' 벚나무가 달빛을 받아 안개처럼 하얗게 빛나고 있었고, 과수원 비탈 너머 늪지에서는 개구리들이 노래하고 있었다. 앤은 그날 밤의 은빛처럼 평화로운 아름다움과 향기로운 고요함을 평생 잊지 못했다. 그것은 깊은 슬픔이 그녀의 삶을 찾아오기 전 마지막 밤이었다. 그 차갑고도 사람을 깊어지게 만드는 슬픔의 손길이 한 번 스치고 나면, 삶은 결코 예전과 같을 수 없는 법이다.",
+      "vocab": [
+        {
+          "lemma": "memory",
+          "level": "중학필수",
+          "meaning": "기억, 추억",
+          "pos": "명사",
+          "tip": "memorize(외우다), memorial(기념의)과 같은 어원!",
+          "word": "memory"
+        },
+        {
+          "lemma": "wetland",
+          "level": "고1핵심",
+          "meaning": "습지, 늪지",
+          "pos": "명사",
+          "tip": "wet(젖은) + land(땅) = 습지",
+          "word": "wetland"
+        },
+        {
+          "lemma": "sorrow",
+          "level": "수능빈출",
+          "meaning": "슬픔, 비애",
+          "pos": "명사",
+          "tip": "sorry(미안한/가여운)의 명사형!",
+          "word": "sorrow"
+        },
+        {
+          "lemma": "grief",
+          "level": "수능빈출",
+          "meaning": "깊은 슬픔, 비통",
+          "pos": "명사",
+          "tip": "사랑하는 이를 잃었을 때 느끼는 큰 슬픔",
+          "word": "grief"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "마릴라가 애비 은행(Abbey Bank)이 위태롭다는 소문을 듣고 돈을 빼자고 했을 때, 매슈가 그러지 않고 계속 맡겨 둔 주된 이유는 무엇인가요?",
+      "options": [
+        "다른 은행보다 이자가 훨씬 높았기 때문에",
+        "애비 씨가 아버지의 오랜 친구라서 그를 믿었기 때문에",
+        "적금 만기가 아직 남아서 돈을 뺄 수 없었기 때문에",
+        "앤의 에이버리 장학금이 그 은행에 묶여 있었기 때문에"
+      ],
+      "answer": 1,
+      "explanation": "매슈는 애비 씨가 아버지의 절친한 친구였다며, 그분이 대표로 있는 은행은 누구에게나 믿을 만하다고 생각했습니다. (러셀 씨도 은행이 괜찮다고 말해 주었죠.)"
+    },
+    {
+      "question": "다음 문장에서 굵게 표시된 withdraw의 뜻으로 가장 알맞은 것은? \"I wanted Matthew to **withdraw** our money right away.\"",
+      "options": [
+        "저축하다",
+        "인출하다 (빼내다)",
+        "빌리다",
+        "기부하다"
+      ],
+      "answer": 1,
+      "explanation": "`withdraw`는 `with(뒤로) + draw(끌어내다)`가 합쳐져 은행에서 돈을 '인출하다, 빼내다'라는 뜻이 됩니다."
+    },
+    {
+      "question": "다음 문장에서 굵게 표시된 **in name only**의 의미로 가장 자연스러운 것은? \"I think he has been the leader **in name only** for many years.\"",
+      "options": [
+        "이름을 숨긴 채",
+        "이름뿐인, 명목상의",
+        "아주 유명한 이름으로",
+        "단독으로 책임지는"
+      ],
+      "answer": 1,
+      "explanation": "`in name only`는 실제 권한이나 역할 없이 '이름만 걸려 있는, 명목상의'라는 뜻의 수능 빈출 표현입니다."
+    }
+  ]
+}

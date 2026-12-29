@@ -1,0 +1,1453 @@
+{
+  "chapter": 33,
+  "title_en": "The Hotel Concert",
+  "title_ko": "화이트샌즈 호텔 음악회",
+  "summary_ko": "화이트샌즈 호텔 자선 음악회에서 시를 낭송하게 된 앤이 다이애나의 손길로 한껏 단장하고 두근거리는 마음으로 첫 무대를 향해 떠납니다.",
+  "paragraphs": [
+    {
+      "en": "\"Definitely wear your white organdy dress, Anne,\" Diana advised firmly.",
+      "ko": "\"무조건 하얀 오간디 드레스를 입어, 앤.\" 다이애나가 단호하게 조언했다.",
+      "vocab": [
+        {
+          "lemma": "definitely",
+          "level": "고1핵심",
+          "meaning": "분명히, 꼭",
+          "pos": "부사",
+          "tip": "강조할 때 쓰며 definite(확실한)에 -ly가 붙은 형태예요.",
+          "word": "Definitely"
+        },
+        {
+          "lemma": "advise",
+          "level": "중학필수",
+          "meaning": "조언하다, 충고하다",
+          "pos": "동사",
+          "tip": "명사형은 advice(c), 동사형은 advise(s)로 철자가 달라요!",
+          "word": "advised"
+        },
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 굳게",
+          "pos": "부사",
+          "tip": "firm(단단한, 확고한)에서 나온 부사예요.",
+          "word": "firmly"
+        }
+      ]
+    },
+    {
+      "en": "They were together in the east gable room. Outside, it was still twilight—a lovely greenish-gold dusk under a clear, cloudless blue sky. A big round moon hung over the Haunted Wood, slowly turning from pale light into shining silver. The evening air was full of sweet summer sounds: sleepy birds chirping, playful breezes, and distant voices and laughter. Inside Anne's room, however, the curtain was pulled down and the lamp was lit, because she was getting dressed for a very special event.",
+      "ko": "두 사람은 동쪽 박공방에 함께 있었다. 창밖은 구름 한 점 없는 맑고 푸른 하늘 아래 노란빛과 초록빛이 감도는 아름다운 해 질 녘이었다. 크고 둥근 달이 유령의 숲 위로 떠올라, 창백한 빛에서 서서히 반짝이는 은빛으로 물들어가고 있었다. 여름밤 공기는 졸린 새들의 지저귐, 장난치듯 불어오는 산들바람, 멀리서 들려오는 말소리와 웃음소리 같은 달콤한 소리로 가득했다. 하지만 앤의 방 안은 커튼이 내려지고 램프가 환하게 켜져 있었는데, 아주 중요한 외출 준비가 한창이었기 때문이다.",
+      "vocab": [
+        {
+          "lemma": "twilight",
+          "level": "고1핵심",
+          "meaning": "해 질 녘, 황혼",
+          "pos": "명사",
+          "tip": "해가 진 뒤 어스름하게 밝은 시간대를 가리켜요.",
+          "word": "twilight"
+        },
+        {
+          "lemma": "distant",
+          "level": "고1핵심",
+          "meaning": "먼, 멀리 떨어진",
+          "pos": "형용사",
+          "tip": "명사형은 distance(거리)예요.",
+          "word": "distant"
+        },
+        {
+          "lemma": "however",
+          "level": "중학필수",
+          "meaning": "하지만, 그러나",
+          "pos": "부사",
+          "tip": "문장 중간에 콤마(,)와 함께 들어가 앞 내용과 분위기를 전환해요.",
+          "word": "however"
+        }
+      ]
+    },
+    {
+      "en": "The east gable room looked completely different from that first night four years ago. Back then, its empty, cold walls had made Anne feel deeply lonely. Slowly, changes had arrived, and Marilla had quietly accepted them. Now, it had become a cozy and charming little room that any teenage girl would love.",
+      "ko": "동쪽 박공방은 4년 전 그 첫날 밤과는 완전히 다른 공간이 되어 있었다. 그때 앤은 텅 비고 썰렁한 방의 냉기가 마음속 깊이 파고드는 것만 같아 몹시 외로웠다. 하지만 마릴라가 못 이기는 척 조금씩 허락해 준 덕분에 방은 서서히 바뀌었고, 이제는 여느 소녀라도 부러워할 만큼 포근하고 아기자기한 보금자리가 되었다.",
+      "vocab": [
+        {
+          "lemma": "completely",
+          "level": "중학필수",
+          "meaning": "완전히, 전적으로",
+          "pos": "부사",
+          "tip": "different 앞에서 '완전히 다르다'처럼 정도를 강조해요.",
+          "word": "completely"
+        },
+        {
+          "lemma": "accept",
+          "level": "중학필수",
+          "meaning": "받아들이다, 수락하다",
+          "pos": "동사",
+          "tip": "except(~을 제외하고)와 헷갈리지 않게 주의하세요!",
+          "word": "accepted"
+        },
+        {
+          "lemma": "charming",
+          "level": "고1핵심",
+          "meaning": "매력적인, 아기자기한",
+          "pos": "형용사",
+          "tip": "charm(매력)에 -ing가 붙어 형용사처럼 쓰여요.",
+          "word": "charming"
+        }
+      ]
+    },
+    {
+      "en": "Of course, the pink-rose velvet carpet and pink silk curtains from Anne's childhood imagination had never become real. Still, her dreams had grown up along with her, so she probably did not miss them. The floor was covered with a pretty woven mat. Pale-green cotton curtains softened the tall window and fluttered gently in the breeze. Instead of gold and silver tapestries, delicate apple-blossom wallpaper covered the walls, decorated with several lovely pictures from Mrs. Allan. Miss Stacy's photograph sat in the spot of honor, and Anne always kept fresh flowers on the shelf below it. Tonight, a stem of white lilies filled the room with a soft scent, like a dream of fragrance. There was no expensive mahogany furniture, yet the room felt complete. It held a white bookcase packed with books, a cushioned rocking chair, and a dressing table trimmed with white cloth. Above it hung an old gold-framed mirror from the guest room, painted with chubby pink Cupids and purple grapes along its curved top, beside a low white bed.",
+      "ko": "물론 앤이 어릴 적에 상상하던 분홍 장미 무늬 벨벳 카펫이나 분홍 비단 커튼이 실제로 생긴 건 아니었다. 하지만 앤의 꿈도 키가 크듯 함께 자라났기 때문에, 아마 옛날 꿈을 아쉬워하지는 않았을 것이다. 바닥에는 예쁜 돗자리가 깔려 있었고, 높은 창문을 부드럽게 가린 연초록색 면 커튼이 산들바람에 살랑거렸다. 벽에는 금실 은실로 짠 태피스트리 대신 화사한 사과꽃 무늬 벽지가 발라져 있었고, 앨런 사모님이 선물해 준 멋진 그림 몇 점이 걸려 있었다. 스테이시 선생님의 사진은 가장 좋은 자리에 모셔져 있었는데, 앤은 그 아래 선반에 늘 생화를 꽂아 두었다. 오늘 밤에는 하얀 백합 한 줄기가 꿈속의 향기처럼 방 안에 은은하게 퍼져 나갔다. 값비싼 마호가니 가구는 없었지만, 책이 가득 꽂힌 하얀 책장, 쿠션이 놓인 흔들의자, 하얀 천으로 주름 장식을 두른 화장대가 있었다. 손님방에 걸려 있던 낡은 금테 거울도 옮겨져 있었는데, 아치형 꼭대기에는 통통한 분홍 큐피드와 보라색 포도가 그려져 있었고, 그 옆에는 나지막한 하얀 침대가 놓여 있었다.",
+      "vocab": [
+        {
+          "lemma": "imagination",
+          "level": "고1핵심",
+          "meaning": "상상력, 상상",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)에서 나온 명사형이에요.",
+          "word": "imagination"
+        },
+        {
+          "lemma": "delicate",
+          "level": "수능빈출",
+          "meaning": "섬세한, 우아한",
+          "pos": "형용사",
+          "tip": "작고 섬세해서 깨지기 쉬울 듯 고급스러운 느낌을 줄 때 자주 써요.",
+          "word": "delicate"
+        },
+        {
+          "lemma": "decorate",
+          "level": "중학필수",
+          "meaning": "장식하다, 꾸미다",
+          "pos": "동사",
+          "tip": "'~으로 장식되다'는 be decorated with로 자주 나와요.",
+          "word": "decorated"
+        },
+        {
+          "lemma": "fragrance",
+          "level": "수능빈출",
+          "meaning": "향기, 방향",
+          "pos": "명사",
+          "tip": "단순한 냄새(smell)보다 기분 좋은 은은한 향기를 뜻해요.",
+          "word": "fragrance"
+        }
+      ]
+    },
+    {
+      "en": "Anne was getting ready for a charity concert at the White Sands Hotel. The hotel guests had organized the event to raise money for the Charlottetown hospital. They had searched nearby towns to find every talented local performer they could. Bertha Sampson and Pearl Clay from the White Sands Baptist choir were invited to sing a duet. Milton Clark of Newbridge would play a violin solo, and Winnie Adella Blair of Carmody was going to sing a Scottish ballad. Finally, Laura Spencer of Spencervale and Anne Shirley of Avonlea were chosen to recite poetry.",
+      "ko": "앤은 화이트샌즈 호텔에서 열리는 자선 음악회에 갈 채비를 하고 있었다. 호텔 투숙객들이 샬럿타운 병원을 돕기 위해 모금 행사를 열면서, 근처 마을에서 재능 있는 아마추어 출연자들을 샅샅이 찾아 섭외한 것이다. 화이트샌즈 침례교회 성가대의 버사 샘프슨과 펄 클레이는 듀엣 노래를, 뉴브리지의 밀턴 클라크는 바이올린 독주를 맡았다. 카모디의 위니 아델라 블레어는 스코틀랜드 발라드를 부르기로 했고, 스펜서베일의 로라 스펜서와 에이번리의 앤 셜리는 시 낭송을 하기로 되어 있었다.",
+      "vocab": [
+        {
+          "lemma": "charity",
+          "level": "고1핵심",
+          "meaning": "자선, 자선 단체",
+          "pos": "명사",
+          "tip": "charity concert, charity event처럼 명사 앞에 붙어 '자선 ~'으로 쓰여요.",
+          "word": "charity"
+        },
+        {
+          "lemma": "organize",
+          "level": "수능빈출",
+          "meaning": "조직하다, 기획하다",
+          "pos": "동사",
+          "tip": "행사를 계획하고 준비할 때도 organize를 즐겨 써요.",
+          "word": "organized"
+        },
+        {
+          "lemma": "performer",
+          "level": "고1핵심",
+          "meaning": "공연자, 연주자",
+          "pos": "명사",
+          "tip": "perform(공연하다)에 -er이 붙어 '무대에 서는 사람'을 뜻해요.",
+          "word": "performer"
+        },
+        {
+          "lemma": "recite",
+          "level": "수능빈출",
+          "meaning": "(시 등을) 암송하다, 낭송하다",
+          "pos": "동사",
+          "tip": "명사형은 recitation(낭송)이에요.",
+          "word": "recite"
+        }
+      ]
+    },
+    {
+      "en": "As Anne used to say, this was a major turning point in her life, and she was thrilled with excitement. Matthew was overflowing with pride over the honor given to his Anne. Marilla felt almost just as proud, though she would never admit it. Instead, she grumbled that it wasn't very proper for a group of young people to wander off to a hotel without a responsible adult.",
+      "ko": "예전 앤의 말투대로라면 그야말로 '인생의 한 획을 긋는 날'이었기에, 앤은 설렘으로 가슴이 두근거렸다. 매튜는 자신의 앤이 이런 영광을 안았다며 하늘을 날 듯이 자랑스러워했다. 마릴라도 매튜 못지않게 뿌듯해했지만, 죽어도 그 속마음을 인정할 리가 없었다. 그저 어른 보호자도 없이 젊은 애들끼리 호텔까지 우르르 몰려가는 게 영 마땅치 않다며 투덜거릴 뿐이었다.",
+      "vocab": [
+        {
+          "lemma": "turning point",
+          "level": "고1핵심",
+          "meaning": "전환점, 중요한 고비",
+          "pos": "명사",
+          "tip": "삶이나 사건의 흐름이 크게 바뀌는 순간을 말해요.",
+          "word": "turning point"
+        },
+        {
+          "lemma": "thrilled",
+          "level": "고1핵심",
+          "meaning": "아주 신난, 황홀한",
+          "pos": "형용사",
+          "tip": "사람의 감정을 나타낼 때 과거분사(-ed) 형태인 thrilled를 써요.",
+          "word": "thrilled"
+        },
+        {
+          "lemma": "admit",
+          "level": "고1핵심",
+          "meaning": "인정하다, 시인하다",
+          "pos": "동사",
+          "tip": "사실이나 감정을 마지못해 인정할 때 자주 쓰이는 동사예요.",
+          "word": "admit"
+        },
+        {
+          "lemma": "responsible",
+          "level": "중학필수",
+          "meaning": "책임감 있는, 믿을 만한",
+          "pos": "형용사",
+          "tip": "be responsible for(~에 책임이 있다) 표현도 꼭 함께 알아두세요.",
+          "word": "responsible"
+        }
+      ]
+    },
+    {
+      "en": "Anne and Diana were going to ride over with Jane Andrews and her brother Billy in their two-seated carriage, and several other boys and girls from Avonlea were joining them. A group of visitors from town was also expected to attend, and a special dinner would be served for the performers after the concert.",
+      "ko": "앤과 다이애나는 제인 앤드루스와 오빠 빌리가 모는 2인승 좌석이 두 개 달린 마차를 타고 가기로 했고, 다른 에이번리 친구들도 여럿 함께 갈 예정이었다. 시내에서도 손님들이 꽤 올 것으로 보였고, 음악회가 끝난 뒤에는 출연자들을 위한 특별한 저녁 만찬도 마련되어 있었다.",
+      "vocab": [
+        {
+          "lemma": "carriage",
+          "level": "고1핵심",
+          "meaning": "마차",
+          "pos": "명사",
+          "tip": "carry(실어 나르다)와 어원이 같은 단어예요.",
+          "word": "carriage"
+        },
+        {
+          "lemma": "expect",
+          "level": "중학필수",
+          "meaning": "예상하다, 기대하다",
+          "pos": "동사",
+          "tip": "be expected to V는 '~할 것으로 예상되다'라는 뜻의 빈출 구문이에요.",
+          "word": "expected"
+        },
+        {
+          "lemma": "attend",
+          "level": "고1핵심",
+          "meaning": "참석하다, 출석하다",
+          "pos": "동사",
+          "tip": "어디에 참석할 때 전치사 없이 바로 목적어를 취하는 타동사예요.",
+          "word": "attend"
+        }
+      ]
+    },
+    {
+      "en": "\"Do you really think the organdy dress is the best choice?\" Anne asked nervously. \"I don't think it's as pretty as my blue-flowered cotton dress—and it's definitely not as fashionable.\"",
+      "ko": "\"정말 이 오간디 드레스가 제일 나을까?\" 앤이 불안한 듯 물었다. \"아무리 봐도 내 파란 꽃무늬 면 드레스만큼 예쁘진 않은 것 같아. 유행에도 한참 뒤처지고 말이야.\"",
+      "vocab": [
+        {
+          "lemma": "nervously",
+          "level": "중학필수",
+          "meaning": "초조하게, 불안한 듯이",
+          "pos": "부사",
+          "tip": "긴장한 마음을 담아 말할 때 동사 뒤를 꾸며줘요.",
+          "word": "nervously"
+        },
+        {
+          "lemma": "definitely",
+          "level": "고1핵심",
+          "meaning": "분명히, 확실히",
+          "pos": "부사",
+          "tip": "부정어 not과 함께 쓰면 '절대 ~아니다'라는 강한 부정이 돼요.",
+          "word": "definitely"
+        },
+        {
+          "lemma": "fashionable",
+          "level": "고1핵심",
+          "meaning": "유행에 맞는, 세련된",
+          "pos": "형용사",
+          "tip": "fashion(유행) + -able(할 수 있는/알맞은) 형태예요.",
+          "word": "fashionable"
+        }
+      ]
+    },
+    {
+      "en": "\"But it suits you so much better,\" said Diana. \"It's so soft, frilly, and light. The cotton dress is stiff and makes you look too formal. This organdy fits you so naturally, like it was made just for you.\"",
+      "ko": "\"하지만 이게 너한테 훨씬 더 잘 어울려.\" 다이애나가 말했다. \"엄청 부드럽고 프릴도 예쁘고 하늘하늘하잖아. 면 드레스는 뻣뻣해서 너무 힘준 것처럼 보여. 반면에 이 오간디는 마치 원래 네 옷인 것처럼 자연스럽다고.\"",
+      "vocab": [
+        {
+          "lemma": "suit",
+          "level": "중학필수",
+          "meaning": "(옷·색깔 등이) ~에게 어울리다",
+          "pos": "동사",
+          "tip": "옷의 '크기'가 맞는 건 fit, 디자인이나 색이 '어울리는' 건 suit를 써요.",
+          "word": "suits"
+        },
+        {
+          "lemma": "stiff",
+          "level": "고1핵심",
+          "meaning": "뻣뻣한, 경직된",
+          "pos": "형용사",
+          "tip": "천이 뻣뻣할 때뿐 아니라 태도가 딱딱할 때도 써요.",
+          "word": "stiff"
+        },
+        {
+          "lemma": "formal",
+          "level": "고1핵심",
+          "meaning": "격식을 차린, 공식적인",
+          "pos": "형용사",
+          "tip": "반대말은 informal(편안한, 비공식적인)이에요.",
+          "word": "formal"
+        }
+      ]
+    },
+    {
+      "en": "Anne sighed and gave in. Diana was gaining a reputation for great fashion sense, and everyone valued her advice about clothes. Tonight, Diana looked very pretty herself in a lovely wild-rose pink dress—a color Anne could never wear with her red hair. Since Diana wasn't performing in the concert, how she looked was only a minor concern. Instead, she poured all her effort into styling Anne. She insisted that for Avonlea's pride, Anne had to look absolutely stunning from head to toe.",
+      "ko": "앤은 한숨을 쉬며 결국 다이애나의 말에 따랐다. 다이애나는 요즘 옷을 잘 입는다는 소문이 나기 시작해서, 패션에 관한 조언을 구하는 사람이 많았다. 오늘 밤 다이애나 자신도 앤에게는 평생 그림의 떡인 사랑스러운 들장미빛 분홍 드레스를 입어 무척 예뻤다. 하지만 자기는 무대에 오르지 않으니 자기 차림새는 별로 중요하지 않다며, 온 정성을 앤에게 쏟아부었다. 에이번리의 명예를 걸고 앤을 머리부터 발끝까지 눈부시게 완벽히 꾸며 놓겠다고 단단히 벼르고 있었다.",
+      "vocab": [
+        {
+          "lemma": "give in",
+          "level": "고1핵심",
+          "meaning": "결국 따르다, 양보하다",
+          "pos": "숙어",
+          "tip": "상대의 설득이나 압박에 못 이겨 굽힐 때 쓰는 구동사예요.",
+          "word": "gave in"
+        },
+        {
+          "lemma": "reputation",
+          "level": "수능빈출",
+          "meaning": "평판, 명성",
+          "pos": "명사",
+          "tip": "gain a reputation for(~로 명성을 얻다) 덩어리로 외우면 좋아요.",
+          "word": "reputation"
+        },
+        {
+          "lemma": "minor",
+          "level": "고1핵심",
+          "meaning": "사소한, 별로 중요하지 않은",
+          "pos": "형용사",
+          "tip": "반대말은 major(중대한, 주요한)예요.",
+          "word": "minor"
+        },
+        {
+          "lemma": "insist",
+          "level": "고1핵심",
+          "meaning": "주장하다, 고집하다",
+          "pos": "동사",
+          "tip": "뒤에 that절이 오면서 강한 의견을 말할 때 쓰여요.",
+          "word": "insisted"
+        }
+      ]
+    },
+    {
+      "en": "\"Pull out that ruffle a little more—like this. Here, let me tie your ribbon belt, and now put on your slippers. I'm going to braid your hair into two thick braids and tie them halfway up with big white bows. No, don't pull out a single curl over your forehead—just keep that soft center part. No other hairstyle suits you this well, Anne. Mrs. Allan even says you look like a painting of the Madonna when you part it like that. Now I'll pin this little white rose just behind your ear. It was the only flower on my bush, and I saved it especially for you.\"",
+      "ko": "\"그 프릴을 조금만 더 빼 봐. 바로 그렇게. 자, 내가 허리 리본 매 줄게. 이제 구두 신자. 머리는 굵게 양 갈래로 땋아서 중간쯤에 커다란 하얀 리본을 묶어 줄 거야. 안 돼, 이마 위로 앞머리는 한 가닥도 빼지 마. 그냥 부드럽게 가르마만 타는 게 제일 예뻐, 앤. 앨런 사모님도 네가 이렇게 가르마를 타면 성모 마리아 그림처럼 보인다고 하셨잖아. 이 작은 하얀 장미도 귀 바로 뒤에 꽂아 줄게. 우리 집 장미 덤불에 딱 한 송이 핀 건데, 너 주려고 아껴 뒀지.\"",
+      "vocab": [
+        {
+          "lemma": "single",
+          "level": "중학필수",
+          "meaning": "단 하나의, 낱개의",
+          "pos": "형용사",
+          "tip": "not a single ~는 '단 하나의 ~도 아니다'라는 강조 표현이에요.",
+          "word": "single"
+        },
+        {
+          "lemma": "forehead",
+          "level": "중학필수",
+          "meaning": "이마",
+          "pos": "명사",
+          "tip": "fore(앞쪽) + head(머리)가 합쳐져서 '이마'가 됐어요.",
+          "word": "forehead"
+        },
+        {
+          "lemma": "especially",
+          "level": "중학필수",
+          "meaning": "특히, 특별히",
+          "pos": "부사",
+          "tip": "someone이나 for you 앞을 꾸며 특별한 대상을 강조해요.",
+          "word": "especially"
+        }
+      ]
+    },
+    {
+      "en": "\"Should I wear my pearl necklace?\" asked Anne. \"Matthew brought me a strand from town last week, and I know he'd love to see me wearing it.\"",
+      "ko": "\"진주 목걸이도 할까?\" 앤이 물었다. \"매튜 아저씨가 지난주에 시내에서 사 오신 건데, 내가 하고 나가는 걸 보시면 좋아하실 것 같아서.\"",
+      "vocab": [
+        {
+          "lemma": "pearl",
+          "level": "중학필수",
+          "meaning": "진주",
+          "pos": "명사",
+          "tip": "보석 이름인 진주, 또는 진주빛 색깔을 뜻해요.",
+          "word": "pearl"
+        },
+        {
+          "lemma": "necklace",
+          "level": "중학필수",
+          "meaning": "목걸이",
+          "pos": "명사",
+          "tip": "neck(목) + lace(끈, 레이스)가 합쳐진 단어예요.",
+          "word": "necklace"
+        },
+        {
+          "lemma": "strand",
+          "level": "고1핵심",
+          "meaning": "(실·구슬 등의) 한 가닥, 한 줄",
+          "pos": "명사",
+          "tip": "진주 목걸이나 머리카락 한 줄기를 셀 때 쓰는 명사예요.",
+          "word": "strand"
+        }
+      ]
+    },
+    {
+      "en": "Diana pressed her lips together, tilted her dark head to one side carefully, and finally agreed to the pearls. Soon, the necklace was fastened around Anne's slim, pale neck.",
+      "ko": "다이애나는 입술을 꾹 다물고 까만 머리를 한쪽으로 갸웃하며 진지하게 살펴보더니, 마침내 목걸이를 하는 게 좋겠다고 판정을 내렸다. 진주 목걸이는 곧장 앤의 가늘고 우윳빛처럼 하얀 목에 채워졌다.",
+      "vocab": [
+        {
+          "lemma": "tilt",
+          "level": "고1핵심",
+          "meaning": "기울이다, 갸웃하다",
+          "pos": "동사",
+          "tip": "고개나 물건을 한쪽으로 살짝 기울일 때 써요.",
+          "word": "tilted"
+        },
+        {
+          "lemma": "slim",
+          "level": "중학필수",
+          "meaning": "날씬한, 가느다란",
+          "pos": "형용사",
+          "tip": "thin보다 건강하고 보기 좋게 날씬한 느낌을 줘요.",
+          "word": "slim"
+        },
+        {
+          "lemma": "pale",
+          "level": "고1핵심",
+          "meaning": "창백한, 옅은 색의",
+          "pos": "형용사",
+          "tip": "안색이 하얗거나 색깔이 연할 때 모두 쓸 수 있어요.",
+          "word": "pale"
+        }
+      ]
+    },
+    {
+      "en": "\"There's something so stylish about you, Anne,\" said Diana, admiring her without a hint of jealousy. \"You hold your head up with such grace. I suppose it's because of your slim build. Meanwhile, I'm built just like a little dumpling. I've always worried about it, and now I know it's true. Well, I guess I'll just have to accept it.\"",
+      "ko": "\"앤, 넌 어딘가 참 세련된 분위기가 있어.\" 다이애나가 부러움 섞인 시샘 하나 없이 순수하게 감탄하며 말했다. \"고개를 딱 들고 있는 모습부터 남다르다니까. 아무래도 네가 날씬해서 그런가 봐. 난 그냥 통통한 만두 같은데. 늘 그럴까 봐 걱정했더니 진짜 그렇네 뭐. 어쩔 수 없지, 그냥 받아들이고 살아야지.\"",
+      "vocab": [
+        {
+          "lemma": "admire",
+          "level": "고1핵심",
+          "meaning": "감탄하다, 존경하다",
+          "pos": "동사",
+          "tip": "동명사나 분사구문 형태로 '감탄하면서'라는 뜻을 나타냈어요.",
+          "word": "admiring"
+        },
+        {
+          "lemma": "jealousy",
+          "level": "고1핵심",
+          "meaning": "질투, 시샘",
+          "pos": "명사",
+          "tip": "형용사는 jealous(질투하는)예요. without a hint of jealousy는 '질투심이라곤 조금도 없이'란 뜻이에요.",
+          "word": "jealousy"
+        },
+        {
+          "lemma": "grace",
+          "level": "고1핵심",
+          "meaning": "우아함, 품위",
+          "pos": "명사",
+          "tip": "동작이나 태도가 부드럽고 품격 있을 때 써요.",
+          "word": "grace"
+        },
+        {
+          "lemma": "meanwhile",
+          "level": "고1핵심",
+          "meaning": "한편, 그에 반해",
+          "pos": "부사",
+          "tip": "수능 독해에서 대조되는 상황을 연결할 때 아주 자주 나와요.",
+          "word": "Meanwhile"
+        }
+      ]
+    },
+    {
+      "en": "\"But you have such adorable dimples!\" said Anne, smiling warmly at Diana's bright, lively face right beside hers. \"Lovely dimples, like little dents in fresh cream. I've given up all hope of ever having dimples. My dimple dream will never come true, but so many of my other dreams have come true that I shouldn't complain. Am I completely ready now?\"",
+      "ko": "\"대신 넌 사랑스러운 보조개가 있잖아!\" 앤이 바로 옆에 있는 다이애나의 환하고 생기 넘치는 얼굴을 다정하게 바라보며 미소 지었다. \"생크림을 살짝 눌러 놓은 것처럼 예쁜 보조개 말이야. 난 보조개 생길 희망은 진작 접었어. 보조개 꿈은 평생 못 이루겠지만, 이미 이루어진 꿈이 너무 많아서 불평하면 안 되지. 이제 다 준비된 거지?\"",
+      "vocab": [
+        {
+          "lemma": "lively",
+          "level": "중학필수",
+          "meaning": "생기 넘치는, 발랄한",
+          "pos": "형용사",
+          "tip": "-ly로 끝나지만 부사가 아니라 형용사예요!",
+          "word": "lively"
+        },
+        {
+          "lemma": "give up",
+          "level": "중학필수",
+          "meaning": "포기하다",
+          "pos": "숙어",
+          "tip": "have given up처럼 현재완료로 '이미 포기했다'를 나타냈어요.",
+          "word": "given up"
+        },
+        {
+          "lemma": "complain",
+          "level": "고1핵심",
+          "meaning": "불평하다, 투덜대다",
+          "pos": "동사",
+          "tip": "명사형은 complaint(불평, 항의)예요.",
+          "word": "complain"
+        }
+      ]
+    },
+    {
+      "en": "\"All ready,\" Diana promised, just as Marilla appeared in the doorway. Marilla was still tall and thin, with grayer hair than before, but her face looked much gentler now. \"Come on in and see our star speaker, Marilla. Doesn't she look lovely?\"",
+      "ko": "\"완벽해.\" 마릴라가 방문 앞에 모습을 드러내자 다이애나가 장담하듯 말했다. 마릴라는 예전보다 머리가 더 희끗희끗해지고 여전히 마르고 꼿꼿한 체격이었지만, 표정만큼은 한결 온화해져 있었다. \"들어와서 우리 시 낭송가 좀 보세요, 마릴라 아주머니. 앤 정말 사랑스럽지 않아요?\"",
+      "vocab": [
+        {
+          "lemma": "promise",
+          "level": "중학필수",
+          "meaning": "약속하다, 장담하다",
+          "pos": "동사",
+          "tip": "대화문 뒤에서는 '틀림없다고 단언하다'라는 느낌으로도 쓰여요.",
+          "word": "promised"
+        },
+        {
+          "lemma": "appear",
+          "level": "중학필수",
+          "meaning": "나타나다, 모습을 드러내다",
+          "pos": "동사",
+          "tip": "반대말은 disappear(사라지다)예요.",
+          "word": "appeared"
+        },
+        {
+          "lemma": "gentle",
+          "level": "중학필수",
+          "meaning": "온화한, 부드러운",
+          "pos": "형용사",
+          "tip": "비교급 gentler는 '한층 더 부드러운'이라는 뜻이에요.",
+          "word": "gentler"
+        }
+      ]
+    },
+    {
+      "en": "Marilla let out a sound somewhere between a sniff and a grunt.",
+      "ko": "마릴라는 콧방귀와 끙 하는 신음 사이쯤 되는 묘한 소리를 냈다.",
+      "vocab": [
+        {
+          "lemma": "let out",
+          "level": "중학필수",
+          "meaning": "(소리·숨 등을) 내다, 내뱉다",
+          "pos": "숙어",
+          "tip": "한숨이나 감탄사를 내뱉을 때 let out a sigh/cry처럼 써요.",
+          "word": "let out"
+        },
+        {
+          "lemma": "somewhere",
+          "level": "중학필수",
+          "meaning": "어딘가, ~쯤",
+          "pos": "부사",
+          "tip": "somewhere between A and B는 'A와 B 사이 어딘가'라는 유용한 표현이에요.",
+          "word": "somewhere"
+        }
+      ]
+    },
+    {
+      "en": "\"She looks neat and proper. I like how you did her hair. Still, I'm sure she'll ruin that dress riding through the dust and night dew, and it looks way too thin for these damp evenings. Organdy is the least practical fabric in the world anyway, and I told Matthew that when he bought it. Nowadays, though, there's no point talking to Matthew. He used to listen to my advice, but now he buys whatever he wants for Anne without thinking twice. The store clerks in Carmody know they can sell him anything. They just tell him an item is pretty and fashionable, and Matthew immediately puts his money down for it. Make sure you keep your skirt away from the carriage wheel, Anne, and put your warm jacket on.\"",
+      "ko": "\"단정하고 깔끔하구나. 머리도 참 예쁘게 땋았네. 그래도 마차 타고 먼지랑 밤이슬 맞으며 가다 보면 저 드레스는 금방 망가질 테고, 요즘처럼 축축한 밤에는 너무 얇아 보인다. 어차피 오간디라는 게 세상에서 제일 실용성 없는 천이라고 매튜가 사 올 때부터 내가 말했잖니. 요즘은 매튜한테 무슨 말을 해도 소용이 없다니까. 예전에는 내 충고를 듣기라도 했는데, 이제는 앤 줄 거라면 앞뒤 안 가리고 사 대는 통에 카모디 가게 점원들도 매튜한테는 아무거나 팔아넘길 수 있다는 걸 다 알아. 예쁘고 유행하는 거라고 한마디만 하면 매튜는 그 자리에서 바로 돈을 내버린단다. 앤, 마차 바퀴에 치마 스치지 않게 조심하고, 따뜻한 겉옷 꼭 챙겨 입어라.\"",
+      "vocab": [
+        {
+          "lemma": "ruin",
+          "level": "고1핵심",
+          "meaning": "망치다, 망가뜨리다",
+          "pos": "동사",
+          "tip": "계획이나 물건을 완전히 망쳐 놓을 때 써요.",
+          "word": "ruin"
+        },
+        {
+          "lemma": "practical",
+          "level": "고1핵심",
+          "meaning": "실용적인, 현실적인",
+          "pos": "형용사",
+          "tip": "the least practical은 '가장 덜 실용적인'이라는 최상급 표현이에요.",
+          "word": "practical"
+        },
+        {
+          "lemma": "immediately",
+          "level": "중학필수",
+          "meaning": "즉시, 곧바로",
+          "pos": "부사",
+          "tip": "right away, at once와 비슷한 뜻이에요.",
+          "word": "immediately"
+        }
+      ]
+    },
+    {
+      "en": "Then Marilla marched downstairs. Secretly, she felt deeply proud of how sweet Anne looked—like a beam of moonlight shining across her hair—and wished she could go to the concert herself to hear her girl recite.",
+      "ko": "그러고는 마릴라는 성큼성큼 아래층으로 내려갔다. 겉으로는 무뚝뚝했지만 속으로는 이마에서 정수리까지 달빛 한 줄기가 내려앉은 듯 사랑스러운 앤의 모습에 가슴 벅찬 자부심을 느꼈고, 우리 딸 같은 앤이 시 낭송하는 걸 직접 보러 가지 못해 내심 아쉬워했다.",
+      "vocab": [
+        {
+          "lemma": "secretly",
+          "level": "중학필수",
+          "meaning": "몰래, 속으로",
+          "pos": "부사",
+          "tip": "겉으로 드러내지 않고 혼자 마음속으로 느낄 때도 써요.",
+          "word": "Secretly"
+        },
+        {
+          "lemma": "deeply",
+          "level": "중학필수",
+          "meaning": "깊이, 몹시",
+          "pos": "부사",
+          "tip": "feel deeply proud처럼 감정의 깊이를 강조해요.",
+          "word": "deeply"
+        },
+        {
+          "lemma": "proud",
+          "level": "중학필수",
+          "meaning": "자랑스러워하는, 뿌듯한",
+          "pos": "형용사",
+          "tip": "be/feel proud of ~는 '~을 자랑스러워하다'라는 필수 숙어예요.",
+          "word": "proud"
+        }
+      ]
+    },
+    {
+      "en": "\"I wonder if it really is too damp for my dress,\" Anne said anxiously.",
+      "ko": "\"정말 이 드레스 입기엔 날씨가 너무 축축한 걸까?\" 앤이 걱정스레 말했다.",
+      "vocab": [
+        {
+          "lemma": "wonder",
+          "level": "중학필수",
+          "meaning": "궁금해하다, ~인가 생각하다",
+          "pos": "동사",
+          "tip": "I wonder if ~는 '~인지 궁금하다/혹시 ~일까?' 할 때 자주 써요.",
+          "word": "wonder"
+        },
+        {
+          "lemma": "damp",
+          "level": "고1핵심",
+          "meaning": "축축한, 습한",
+          "pos": "형용사",
+          "tip": "물에 푹 젖은(wet) 게 아니라 공기나 옷이 살짝 눅눅한 상태예요.",
+          "word": "damp"
+        },
+        {
+          "lemma": "anxiously",
+          "level": "고1핵심",
+          "meaning": "불안해하며, 걱정스럽게",
+          "pos": "부사",
+          "tip": "형용사는 anxious(불안해하는), 명사형은 anxiety예요.",
+          "word": "anxiously"
+        }
+      ]
+    },
+    {
+      "en": "\"Not at all,\" said Diana, pulling up the window shade. \"It's a perfect night, and there won't be any dew. Just look at the moonlight.\"",
+      "ko": "\"전혀 아니야.\" 다이애나가 창문 블라인드를 올리며 말했다. \"완벽한 밤인걸, 이슬 따윈 내리지 않을 거야. 저 달빛 좀 봐.\"",
+      "vocab": [
+        {
+          "lemma": "not at all",
+          "level": "중학필수",
+          "meaning": "전혀 아니다, 조금도 ~아니다",
+          "pos": "숙어",
+          "tip": "상대의 걱정을 강하게 부인하며 안심시킬 때도 딱 좋은 표현이에요.",
+          "word": "Not at all"
+        },
+        {
+          "lemma": "perfect",
+          "level": "중학필수",
+          "meaning": "완벽한, 더할 나위 없는",
+          "pos": "형용사",
+          "tip": "빈틈없이 알맞은 상태를 나타내요.",
+          "word": "perfect"
+        }
+      ]
+    },
+    {
+      "en": "\"I'm so glad my window faces east toward the sunrise,\" said Anne, walking over to Diana. \"It's wonderful to watch the morning rise over those long hills and shine through the pointed fir trees. Every morning feels brand-new, as if I wash my soul in that first warm bath of sunlight. Oh, Diana, I love this little room so much. I don't know how I'll manage without it when I leave for town next month.\"",
+      "ko": "\"내 창문이 해가 뜨는 동쪽을 향하고 있어서 얼마나 좋은지 몰라.\" 앤이 다이애나 곁으로 다가가며 말했다. \"저 긴 언덕 위로 아침 해가 떠오르며 뾰족한 전나무 꼭대기 사이로 반짝이는 걸 보면 정말 황홀하거든. 매일 아침이 완전히 새롭게 느껴지고, 마치 가장 먼저 쏟아지는 햇살로 내 영혼까지 씻어 내는 기분이 들어. 아, 다이애나, 난 이 작은 방을 정말 너무 사랑해. 다음 달에 시내로 떠나면 이 방 없이 어떻게 지낼지 막막해.\"",
+      "vocab": [
+        {
+          "lemma": "sunrise",
+          "level": "중학필수",
+          "meaning": "일출, 해돋이",
+          "pos": "명사",
+          "tip": "반대말인 일몰(해넘이)은 sunset이에요.",
+          "word": "sunrise"
+        },
+        {
+          "lemma": "wonderful",
+          "level": "중학필수",
+          "meaning": "멋진, 훌륭한",
+          "pos": "형용사",
+          "tip": "It is wonderful to V 형태로 감탄을 나타내기 좋아요.",
+          "word": "wonderful"
+        },
+        {
+          "lemma": "manage",
+          "level": "고1핵심",
+          "meaning": "어떻게든 해내다, 지내다",
+          "pos": "동사",
+          "tip": "목적어 없이 혼자 쓰이면 '어떻게든 버티다/지내다'라는 뜻이 돼요.",
+          "word": "manage"
+        }
+      ]
+    },
+    {
+      "en": "\"Please don't talk about leaving tonight,\" Diana begged. \"I don't want to think about it because it makes me feel awful, and I really want to enjoy this evening. What poem are you going to recite, Anne? Are you nervous?\"",
+      "ko": "\"오늘 밤엔 떠난다는 얘기 꺼내지 마.\" 다이애나가 애원했다. \"생각만 해도 너무 우울해진단 말이야. 난 오늘 저녁을 신나게 즐기고 싶단 말이지. 앤, 넌 무슨 시를 낭송할 거야? 떨리지 않아?\"",
+      "vocab": [
+        {
+          "lemma": "beg",
+          "level": "고1핵심",
+          "meaning": "애원하다, 간청하다",
+          "pos": "동사",
+          "tip": "과거형을 쓸 때 g를 하나 더 붙여 begged가 돼요.",
+          "word": "begged"
+        },
+        {
+          "lemma": "awful",
+          "level": "중학필수",
+          "meaning": "끔찍한, 기분이 아주 나쁜",
+          "pos": "형용사",
+          "tip": "감정이나 상황이 매우 안 좋을 때 회화에서도 정말 자주 써요.",
+          "word": "awful"
+        },
+        {
+          "lemma": "nervous",
+          "level": "중학필수",
+          "meaning": "긴장되는, 불안한",
+          "pos": "형용사",
+          "tip": "무대나 시험을 앞두고 떨릴 때 쓰는 대표적인 형용사예요.",
+          "word": "nervous"
+        }
+      ]
+    },
+    {
+      "en": "\"Not one bit. I've performed in public so often that I'm completely used to it now. I've decided to recite 'The Maiden's Vow.' It's so deeply sad and moving. Laura Spencer is doing a funny piece, but I'd much rather make people cry than laugh.\"",
+      "ko": "\"조금도 안 떨려. 사람들 앞에서 낭송을 하도 많이 해 봐서 이제는 전혀 신경 쓰이지 않아. 나는 <소녀의 맹세>를 낭송하기로 했어. 얼마나 애절하고 슬픈지 몰라. 로라 스펜서는 웃긴 낭송을 할 거라는데, 난 사람들을 웃기는 것보다 울리는 게 훨씬 좋더라.\"",
+      "vocab": [
+        {
+          "lemma": "in public",
+          "level": "고1핵심",
+          "meaning": "대중 앞에서, 공공장소에서",
+          "pos": "전치사구",
+          "tip": "반대 표현은 in private(사적으로, 은밀히)이에요.",
+          "word": "in public"
+        },
+        {
+          "lemma": "be used to",
+          "level": "고1핵심",
+          "meaning": "~에 익숙하다",
+          "pos": "숙어",
+          "tip": "여기서 to는 전치사라서 뒤에 명사나 동명사(-ing)가 와요.",
+          "word": "used to"
+        },
+        {
+          "lemma": "moving",
+          "level": "고1핵심",
+          "meaning": "감동적인, 마음을 움직이는",
+          "pos": "형용사",
+          "tip": "move가 '마음을 움직이다(감동시키다)'라는 뜻으로도 쓰여서 나온 형용사예요.",
+          "word": "moving"
+        }
+      ]
+    },
+    {
+      "en": "\"What will you recite if the audience asks for an encore?\"",
+      "ko": "\"만약 관객들이 앙코르를 외치면 뭘 낭송할 건데?\"",
+      "vocab": [
+        {
+          "lemma": "audience",
+          "level": "고1핵심",
+          "meaning": "관객, 청중",
+          "pos": "명사",
+          "tip": "공연이나 연설을 보는 '사람들 전체'를 묶어서 가리켜요.",
+          "word": "audience"
+        },
+        {
+          "lemma": "encore",
+          "level": "고1핵심",
+          "meaning": "앙코르(재청)",
+          "pos": "명사",
+          "tip": "프랑스어에서 온 단어로, 공연 후 다시 한 번을 외칠 때 써요.",
+          "word": "encore"
+        }
+      ]
+    },
+    {
+      "en": "\"They wouldn't even dream of calling me back for an encore,\" Anne laughed lightly. Still, she secretly hoped they would, and she could already picture herself telling Matthew all about it at breakfast tomorrow morning. \"There are Billy and Jane now—I hear the carriage wheels. Let's go!\"",
+      "ko": "\"나한테 앙코르를 청할 리가 있겠어?\" 앤이 짐짓 대수롭지 않다는 듯 웃어넘겼다. 하지만 속으로는 은근히 앙코르를 받길 바랐고, 벌써 내일 아침 식탁에서 매튜 아저씨에게 그 이야기를 신나게 들려주는 모습까지 머릿속에 그려 보고 있었다. \"어, 빌리랑 제인이 왔나 봐. 마차 바퀴 소리가 들려. 가자!\"",
+      "vocab": [
+        {
+          "lemma": "secretly",
+          "level": "중학필수",
+          "meaning": "은밀히, 속으로",
+          "pos": "부사",
+          "tip": "겉으로 말은 안 해도 마음속으로 바랄 때 잘 어울려요.",
+          "word": "secretly"
+        },
+        {
+          "lemma": "picture",
+          "level": "고1핵심",
+          "meaning": "(머릿속에) 그려보다, 상상하다",
+          "pos": "동사",
+          "tip": "명사 '그림'뿐 아니라 동사로 '상상하다'라는 뜻도 아주 중요해요.",
+          "word": "picture"
+        }
+      ]
+    },
+    {
+      "en": "Billy Andrews insisted that Anne sit in the front seat beside him, so she climbed up unwillingly. She would have much preferred sitting in the back with the girls, where she could laugh and chat as much as she wanted. There wasn't much laughter or lively talk from Billy. He was a big, heavy, quiet twenty-year-old with a round, blank face and almost no skill at making conversation. Still, he admired Anne deeply, and he felt bursting with pride at the thought of driving to White Sands with such a slim, graceful girl beside him.",
+      "ko": "빌리 앤드루스가 자기 옆 앞좌석에 타라고 고집을 피우는 바람에, 앤은 내키지 않았지만 마차에 올라탔다. 뒤쪽 자리에 여자애들과 함께 앉아 실컷 웃고 수다를 떨 수 있었다면 훨씬 좋았을 텐데 말이다. 빌리에게는 웃음기도 수다스러움도 별로 없었다. 스무 살쯤 된 덩치 크고 퉁퉁한 청년이었는데, 둥글넙적하고 무표정한 얼굴에 대화를 이어 가는 재주라고는 눈곱만큼도 없었다. 그래도 앤을 무척 좋아해서, 날씬하고 우아한 앤을 옆에 태우고 화이트샌즈까지 마차를 몰고 간다는 생각에 어깨가 잔뜩 으쓱해져 있었다.",
+      "vocab": [
+        {
+          "lemma": "unwillingly",
+          "level": "고1핵심",
+          "meaning": "마지못해, 내키지 않게",
+          "pos": "부사",
+          "tip": "willing(기꺼이 하는)에 반대 접두사 un-과 부사 어미 -ly가 붙었어요.",
+          "word": "unwillingly"
+        },
+        {
+          "lemma": "prefer",
+          "level": "고1핵심",
+          "meaning": "더 좋아하다, 선호하다",
+          "pos": "동사",
+          "tip": "과거형을 만들 때 r을 한 번 더 써서 preferred가 돼요.",
+          "word": "preferred"
+        },
+        {
+          "lemma": "conversation",
+          "level": "중학필수",
+          "meaning": "대화, 담소",
+          "pos": "명사",
+          "tip": "make conversation은 '대화를 나누다, 말을 이어가다'라는 뜻이에요.",
+          "word": "conversation"
+        },
+        {
+          "lemma": "pride",
+          "level": "중학필수",
+          "meaning": "자부심, 뿌듯함",
+          "pos": "명사",
+          "tip": "burst with pride는 '자랑스러워서 가슴이 터질 듯하다'라는 생생한 표현이에요.",
+          "word": "pride"
+        }
+      ]
+    },
+    {
+      "en": "Anne managed to enjoy the carriage ride in spite of everything. She kept chatting over her shoulder to the girls and occasionally said something polite to Billy, who only grinned and laughed because he never thought of a reply until it was too late. It was a wonderful night. The road was crowded with carriages heading to the hotel, and clear laughter echoed all along the way. When they arrived, the hotel glowed with bright lights from top to bottom. Ladies from the concert committee welcomed them and led Anne to the performers' dressing room. It was packed with members of a Charlottetown Symphony Club, and Anne suddenly felt shy, nervous, and like a simple country girl. Her dress, which had looked so delicate and pretty in the east gable, now felt far too plain beside all the shining silks and laces around her. What were her pearl beads compared to the diamonds on the large, elegant woman beside her? How poor her one small white rose looked next to the fancy greenhouse flowers the others wore! Anne put away her hat and jacket, shrank miserably into a corner, and wished she were back in her white room at Green Gables.",
+      "ko": "앤은 그런 상황 속에서도 마차 타는 시간을 꽤 즐겼다. 뒤돌아 친구들과 수다를 떨면서 가끔 빌리에게도 예의상 한마디씩 건넸는데, 빌리는 그저 히죽히죽 웃기만 할 뿐 언제나 한 박자 늦게야 대답이 떠올랐다. 정말 근사한 밤이었다. 호텔로 향하는 길에는 마차가 가득했고, 맑은 웃음소리가 길 위를 따라 울려 퍼졌다. 도착해 보니 호텔은 꼭대기부터 아래층까지 환한 불빛으로 반짝였다. 공연 준비 위원회 여성들이 일행을 맞이했고, 그중 한 명이 앤을 출연자 대기실로 안내했다. 대기실에는 샬럿타운 심포니 클럽 단원들이 가득했고, 앤은 갑자기 부끄럽고 주눅이 들면서 자신이 촌스러운 시골 소녀처럼 느껴졌다. 동쪽 박공방에서는 그렇게 곱고 예뻐 보이던 드레스가, 주위에서 반짝이고 바스락거리는 비단과 레이스 옷들 사이에 서니 너무나 소박하고 밋밋해 보였다. 옆에 선 덩치 크고 우아한 부인의 다이아몬드에 비하면 자신의 진주 목걸이가 대체 무엇이란 말인가? 다른 사람들이 꽂은 화려한 온실 꽃들 옆에서 작은 흰 장미 한 송이가 얼마나 초라해 보일까! 앤은 모자와 재킷을 내려놓고 구석으로 비참하게 숨어들며, 초록 지붕 집의 하얀 방으로 돌아가고 싶다고 간절히 바랐다.",
+      "vocab": [
+        {
+          "lemma": "occasionally",
+          "level": "고1핵심",
+          "meaning": "가끔, 때때로",
+          "pos": "부사",
+          "tip": "occasion(경우/기회) + -ally. sometimes보다 빈도가 조금 덜한 느낌!",
+          "word": "occasionally"
+        },
+        {
+          "lemma": "delicate",
+          "level": "수능빈출",
+          "meaning": "섬세한, 우아한",
+          "pos": "형용사",
+          "tip": "예술품, 옷, 감정 등이 섬세하고 가냘플 때 자주 쓰여요.",
+          "word": "delicate"
+        },
+        {
+          "lemma": "compared to",
+          "level": "중학필수",
+          "meaning": "~와 비교하면",
+          "pos": "숙어",
+          "tip": "A compared to B = B와 비교했을 때 A는. 독해에서 대조할 때 단골 표현!",
+          "word": "compared to"
+        }
+      ]
+    },
+    {
+      "en": "Things felt even worse when she reached the stage of the large concert hall. Bright electric lights hurt her eyes, and the mix of perfume and crowd noise confused her. She wished she could sit in the audience with Diana and Jane, who seemed to be having a great time near the back. On stage, Anne sat squeezed between a plump lady in pink silk and a tall, proud-looking girl in a white-lace dress. Every now and then, the plump lady turned her head and stared at Anne through her glasses. Being examined so closely made Anne feel like screaming. Meanwhile, the girl in white lace kept whispering loudly to her neighbor about the \"country folks\" in the crowd and how funny the local performers would be. Anne felt sure she would dislike that girl for the rest of her life.",
+      "ko": "커다란 콘서트홀 무대 위에 올라서자 상황은 더 나빠졌다. 환한 전등 불빛에 눈이 부셨고, 향수 냄새와 웅성거리는 소리에 정신이 어지러웠다. 앤은 저 뒤쪽 객석에서 신나게 구경하고 있는 다이애나와 제인 옆에 앉고 싶었다. 무대 위에서 앤은 분홍색 비단 드레스를 입은 통통한 부인과 하얀 레이스 드레스를 입고 거만하게 보이는 키 큰 소녀 사이에 끼어 앉았다. 분홍 드레스 부인은 이따금 고개를 홱 돌려 안경 너머로 앤을 뚫어지게 쳐다보았고, 누군가 자신을 그렇게 샅샅이 훑어본다는 느낌에 앤은 소리를 지르고 싶을 지경이었다. 그사이 하얀 레이스 소녀는 옆 사람에게 들릴 듯 말 듯 큰 목소리로 객석의 '시골뜨기'들을 흉보며, 동네 출연자들이 얼마나 웃길지 기대된다고 비아냥거렸다. 앤은 평생 저 소녀를 미워할 것만 같았다.",
+      "vocab": [
+        {
+          "lemma": "audience",
+          "level": "중학필수",
+          "meaning": "관객, 청중",
+          "pos": "명사",
+          "tip": "aud-(듣다)에서 온 단어! audio(오디오)와 같은 어근이에요.",
+          "word": "audience"
+        },
+        {
+          "lemma": "confuse",
+          "level": "고1핵심",
+          "meaning": "혼란스럽게 하다",
+          "pos": "동사",
+          "tip": "confusing(헷갈리게 하는) vs confused(혼란스러워하는) 구분 주의!",
+          "word": "confused"
+        },
+        {
+          "lemma": "examine",
+          "level": "수능빈출",
+          "meaning": "유심히 살피다, 조사하다",
+          "pos": "동사",
+          "tip": "시험(exam)도 지식을 '조사'하는 것에서 나왔어요.",
+          "word": "examined"
+        }
+      ]
+    },
+    {
+      "en": "Unfortunately for Anne, a professional speaker was staying at the hotel and had agreed to perform. She was a graceful, dark-eyed woman wearing a shimmering gray gown that looked like woven moonlight, with sparkling jewels at her neck and in her dark hair. She had an amazingly rich voice and a wonderful gift for expression. The audience went wild over her performance. For a little while, Anne forgot all about her worries and watched with thrilled, shining eyes. When the performance ended, however, she suddenly hid her face in her hands. She could never get up and recite after that—never! How had she ever imagined she was good enough? Oh, if only she were back at Green Gables!",
+      "ko": "앤에게 불운하게도, 그 호텔에 머물던 전문 낭송가 한 분이 무대에 서기로 되어 있었다. 그녀는 달빛을 짜서 만든 듯 은은하게 빛나는 회색 드레스를 입고 목과 검은 머리에 보석을 장식한, 날씬하고 검은 눈동자의 우아한 여인이었다. 자유자재로 변하는 목소리와 놀라운 표현력에 객석은 열광의 도가니가 되었다. 잠시 동안 앤은 자기 걱정거리도 싹 잊은 채, 황홀하게 빛나는 눈으로 그 모습을 지켜보았다. 하지만 낭송이 끝나자 앤은 갑자기 두 손으로 얼굴을 감싸 쥐었다. 저 무대 뒤에 이어서 나가 낭송을 하다니, 절대로 할 수 없을 것 같았다. 내가 낭송을 좀 한다고 생각했던 적이 있긴 했을까? 아, 제발 지금 당장 초록 지붕 집에 돌아가 있었으면!",
+      "vocab": [
+        {
+          "lemma": "professional",
+          "level": "중학필수",
+          "meaning": "전문적인, 프로의",
+          "pos": "형용사",
+          "tip": "반대말은 amateur(아마추어)예요.",
+          "word": "professional"
+        },
+        {
+          "lemma": "expression",
+          "level": "고1핵심",
+          "meaning": "표현력, 표정",
+          "pos": "명사",
+          "tip": "동사 express(표현하다)의 명사형. 글이나 얼굴 표정 모두에 쓰여요.",
+          "word": "expression"
+        },
+        {
+          "lemma": "thrilled",
+          "level": "수능빈출",
+          "meaning": "황홀해하는, 몹시 신난",
+          "pos": "형용사",
+          "tip": "excited보다 훨씬 짜릿하고 벅찬 감동을 뜻해요.",
+          "word": "thrilled"
+        }
+      ]
+    },
+    {
+      "en": "At that terrible moment, Anne's name was called. She did not notice the guilty look of surprise on the white-lace girl's face—and even if she had, she would not have understood the hidden compliment in it. Somehow, Anne stood up and walked dizzily to the front of the stage. She looked so pale that Diana and Jane, sitting down in the audience, grabbed each other's hands in nervous sympathy.",
+      "ko": "바로 그 최악의 순간에 앤의 이름이 불렸다. 하얀 레이스 소녀가 순간 찔린 듯 놀라는 표정을 지었지만 앤은 보지 못했고, 보았다 해도 그 속에 담긴 은근한 칭찬의 뜻을 알아채지 못했을 것이다. 앤은 어찌어찌 자리에서 일어나 어지러운 걸음으로 무대 앞까지 걸어 나갔다. 얼굴이 하도 창백해서 객석에 있던 다이애나와 제인은 안쓰럽고 조마조마한 마음에 서로의 손을 꽉 맞잡았다.",
+      "vocab": [
+        {
+          "lemma": "guilty",
+          "level": "고1핵심",
+          "meaning": "죄책감을 느끼는, 찔리는",
+          "pos": "형용사",
+          "tip": "feel guilty about ~ (~에 대해 죄책감을 느끼다). 반대말은 innocent!",
+          "word": "guilty"
+        },
+        {
+          "lemma": "compliment",
+          "level": "수능빈출",
+          "meaning": "칭찬",
+          "pos": "명사",
+          "tip": "complement(보충하다)와 철자 헷갈림 주의! i가 들어간 compliment가 '칭찬'!",
+          "word": "compliment"
+        },
+        {
+          "lemma": "pale",
+          "level": "중학필수",
+          "meaning": "창백한, 옅은",
+          "pos": "형용사",
+          "tip": "look pale = 창백해 보이다. 색깔이 연할 때도 쓰여요.",
+          "word": "pale"
+        },
+        {
+          "lemma": "sympathy",
+          "level": "수능빈출",
+          "meaning": "안쓰러움, 동정, 공감",
+          "pos": "명사",
+          "tip": "sym-(함께) + pathy(느낌). 남의 아픔을 함께 느끼는 마음이에요.",
+          "word": "sympathy"
+        }
+      ]
+    },
+    {
+      "en": "Anne was hit by a terrible wave of stage fright. Although she had recited in public many times, she had never faced an audience like this before, and the sight of them froze her completely. Everything felt strange, dazzling, and overwhelming: the rows of ladies in evening gowns, the judging faces, and the whole atmosphere of wealth and high society. This was nothing like the simple wooden benches at the Debating Club, filled with the warm, friendly faces of neighbors. These people, Anne thought, would be harsh critics. Maybe, just like the girl in white lace, they were waiting to laugh at her \"country\" performance. She felt hopelessly embarrassed and miserable. Her knees shook, her heart raced, and a wave of dizziness washed over her. Not a single word came out. Another second, and she would have run right off the stage, no matter how deeply ashamed she would feel afterward.",
+      "ko": "앤은 지독한 무대 공포증에 휩싸였다. 사람들 앞에서 낭송을 해 본 적이 한두 번이 아니었지만 이런 관객은 난생처음이라, 그 모습을 보자 온몸의 힘이 쫙 빠져 버렸다. 화려한 이브닝드레스를 차려입은 부인들의 줄, 날카롭게 평가하는 듯한 표정들, 부와 교양이 넘실대는 분위기까지 모든 것이 낯설고 눈부시며 압도적이었다. 친근하고 다정한 이웃들이 앉아 있던 토론회장의 투박한 나무 벤치와는 하늘과 땅 차이였다. 이 사람들은 인정사정없는 비평가들일 게 분명했다. 어쩌면 하얀 레이스 소녀처럼, '시골뜨기'의 어설픈 재주를 비웃으려고 기다리고 있는지도 몰랐다. 앤은 가망이 없을 만큼 부끄럽고 비참했다. 무릎이 떨리고 심장이 미친 듯이 뛰었으며, 끔찍한 현기증이 밀려왔다. 입에서 단 한 마디도 나오지 않았다. 일 초만 더 있었더라면, 그 뒤에 밀려올 수치심 따위는 아랑곳하지 않고 무대 밖으로 도망쳐 버렸을 것이다.",
+      "vocab": [
+        {
+          "lemma": "overwhelming",
+          "level": "수능빈출",
+          "meaning": "압도적인, 감당하기 힘든",
+          "pos": "형용사",
+          "tip": "overwhelm(압도하다)에서 파생. 규모나 감정이 너무 커서 정신이 없을 때 써요.",
+          "word": "overwhelming"
+        },
+        {
+          "lemma": "atmosphere",
+          "level": "고1핵심",
+          "meaning": "분위기, 대기",
+          "pos": "명사",
+          "tip": "지구의 '대기'라는 뜻과 공간의 '분위기'라는 뜻 둘 다 수능 필수!",
+          "word": "atmosphere"
+        },
+        {
+          "lemma": "embarrassed",
+          "level": "고1핵심",
+          "meaning": "당황한, 민망한",
+          "pos": "형용사",
+          "tip": "철자 주의: r 두 개, s 두 개(rr, ss)!",
+          "word": "embarrassed"
+        },
+        {
+          "lemma": "ashamed",
+          "level": "중학필수",
+          "meaning": "부끄러운, 수치스러운",
+          "pos": "형용사",
+          "tip": "be ashamed of ~ (~을 부끄러워하다). 명사 앞을 직접 꾸미지 않고 서술어로만 쓰여요.",
+          "word": "ashamed"
+        }
+      ]
+    },
+    {
+      "en": "Then suddenly, as her wide, frightened eyes searched the crowd, she spotted Gilbert Blythe at the back of the hall. He was leaning forward with a smile—a smile that looked both proud and teasing to Anne. In truth, it was nothing like that. Gilbert was simply smiling because he was enjoying the evening and admiring how graceful Anne looked in white against the green palm plants. Josie Pye, who had come with him, sat right beside him, and her face really was both proud and teasing. Still, Anne did not see Josie, and she wouldn't have cared if she had. She took a deep breath and lifted her head proudly, as courage and determination shot through her like lightning. She would not fail in front of Gilbert Blythe! He would never get the chance to laugh at her—never, never! All her fear and nervousness disappeared. She began her recitation, and her clear, sweet voice reached the farthest corner of the room without a single shake or pause. Her confidence fully returned, and rising above that awful moment of helplessness, she recited better than she had ever done in her life. When she finished, genuine applause burst through the hall. Anne stepped back to her seat, blushing with shyness and joy, and the plump lady in pink silk grabbed her hand and shook it warmly.",
+      "ko": "바로 그때, 겁에 질려 커진 눈으로 객석을 훑던 앤의 시선에 저 뒤쪽의 길버트 블라이스가 들어왔다. 길버트는 몸을 앞으로 숙인 채 미소를 짓고 있었는데, 앤의 눈에는 그 미소가 우쭐대며 비웃는 것처럼 보였다. 사실은 전혀 그렇지 않았다. 길버트는 그저 오늘 밤 공연이 즐겁기도 했고, 특히 초록빛 야자나무 잎을 배경으로 흰 드레스를 입은 앤의 가냘프고 고운 모습이 보기 좋아서 미소 짓고 있었을 뿐이었다. 함께 마차를 타고 온 조시 파이가 길버트 옆에 앉아 있었는데, 조시의 얼굴이야말로 정말로 의기양양하고 약 올리는 표정이었다. 하지만 앤은 조시를 보지도 못했고, 보았더라도 신경 쓰지 않았을 것이다. 앤은 길게 숨을 들이마시고 당당하게 고개를 번쩍 들었다. 전기가 흐른 듯 용기와 투지가 온몸에 찌릿하게 퍼져 나갔다. 길버트 블라이스 앞에서만큼은 절대 망신당할 수 없어! 그 애가 나를 비웃게 둘 순 없어, 절대, 절대로! 두려움과 긴장이 눈 녹듯 사라졌다. 앤이 낭송을 시작하자, 맑고 고운 목소리가 조금의 떨림이나 끊김도 없이 홀의 가장 먼 구석까지 울려 퍼졌다. 침착함을 완전히 되찾은 앤은, 방금 전까지 아무것도 못 하던 끔찍한 순간을 딛고 일생일대 최고의 낭송을 해냈다. 낭송이 끝나자 객석에서 진심 어린 우레와 같은 박수가 터져 나왔다. 부끄러움과 기쁨으로 두 볼이 발그레해진 앤이 자리로 돌아오자, 분홍 비단 드레스 부인이 앤의 손을 덥석 잡고 힘차게 흔들어 주었다.",
+      "vocab": [
+        {
+          "lemma": "admire",
+          "level": "고1핵심",
+          "meaning": "감탄하며 바라보다, 존경하다",
+          "pos": "동사",
+          "tip": "admiration(감탄, 존경)도 함께 외워 두세요!",
+          "word": "admiring"
+        },
+        {
+          "lemma": "determination",
+          "level": "수능빈출",
+          "meaning": "굳은 결심, 투지",
+          "pos": "명사",
+          "tip": "determine(결심하다, 결정하다)의 명사형이에요.",
+          "word": "determination"
+        },
+        {
+          "lemma": "confidence",
+          "level": "중학필수",
+          "meaning": "자신감, 신뢰",
+          "pos": "명사",
+          "tip": "형용사형은 confident(자신감 있는)!",
+          "word": "confidence"
+        },
+        {
+          "lemma": "genuine",
+          "level": "수능빈출",
+          "meaning": "진심 어린, 진짜의",
+          "pos": "형용사",
+          "tip": "발음 주의: [젠유인]. real, sincere와 비슷한 느낌이에요.",
+          "word": "genuine"
+        }
+      ]
+    },
+    {
+      "en": "\"My dear, you did wonderfully,\" she puffed. \"I've been crying like a baby—really, I have! Listen, they're asking for an encore. They definitely want you back up there!\"",
+      "ko": "\"얘야, 정말 멋지게 해냈구나.\" 부인이 숨을 몰아쉬며 말했다. \"내가 아기처럼 엉엉 울었다니까, 정말이야! 저기 봐, 사람들이 앵콜을 외치고 있어. 꼭 다시 무대에 올라오길 바라는 거야!\"",
+      "vocab": [
+        {
+          "lemma": "wonderfully",
+          "level": "중학필수",
+          "meaning": "멋지게, 훌륭하게",
+          "pos": "부사",
+          "tip": "동사 did를 꾸며 주는 부사예요.",
+          "word": "wonderfully"
+        },
+        {
+          "lemma": "definitely",
+          "level": "고1핵심",
+          "meaning": "분명히, 틀림없이",
+          "pos": "부사",
+          "tip": "철자 주의: i가 두 번 들어가는 defi-nite-ly! (a 없음!)",
+          "word": "definitely"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, I can't go back,\" said Anne in a confused voice. \"Wait—yes, I must, or Matthew will be disappointed. He told me they would ask for an encore.\"",
+      "ko": "\"아, 저는 다시 못 나가요.\" 앤이 얼떨떨한 목소리로 말했다. \"하지만… 아니, 나가야 해요. 안 그러면 매슈 아저씨가 실망하실 거예요. 아저씨가 분명 앵콜이 나올 거라고 하셨거든요.\"",
+      "vocab": [
+        {
+          "lemma": "confused",
+          "level": "고1핵심",
+          "meaning": "어리둥절한, 당황한",
+          "pos": "형용사",
+          "tip": "명사 voice를 앞에서 꾸며 '당황한 목소리'라는 뜻이 돼요.",
+          "word": "confused"
+        },
+        {
+          "lemma": "disappointed",
+          "level": "중학필수",
+          "meaning": "실망한",
+          "pos": "형용사",
+          "tip": "주어가 사람일 때는 -ed(disappointed), 원인일 때는 -ing(disappointing)!",
+          "word": "disappointed"
+        }
+      ]
+    },
+    {
+      "en": "\"Then don't disappoint Matthew,\" said the pink lady, laughing.",
+      "ko": "\"그럼 매슈 아저씨를 실망시켜 드리면 안 되지.\" 분홍 드레스 부인이 웃으며 말했다.",
+      "vocab": [
+        {
+          "lemma": "disappoint",
+          "level": "중학필수",
+          "meaning": "실망시키다",
+          "pos": "동사",
+          "tip": "명령문 Don't + 동사원형(~하지 마라)에 쓰였어요.",
+          "word": "disappoint"
+        },
+        {
+          "lemma": "laugh",
+          "level": "중학필수",
+          "meaning": "웃다",
+          "pos": "동사",
+          "tip": "분사구문으로 '~하면서'라는 동시 동작을 나타내요.",
+          "word": "laughing"
+        }
+      ]
+    },
+    {
+      "en": "Smiling and blushing with bright, clear eyes, Anne stepped lightly back onto the stage. She recited a charming, funny little piece that delighted the audience even more. The rest of the evening turned into a wonderful success for her.",
+      "ko": "맑고 반짝이는 눈으로 미소 지으며 볼을 붉힌 채, 앤은 가벼운 발걸음으로 다시 무대에 올랐다. 앤은 재치 있고 사랑스러운 짧은 시를 낭송해 관객들을 한층 더 사로잡았다. 그날 밤의 남은 시간은 온전히 앤의 작은 승리나 다름없었다.",
+      "vocab": [
+        {
+          "lemma": "charming",
+          "level": "고1핵심",
+          "meaning": "매력적인, 사랑스러운",
+          "pos": "형용사",
+          "tip": "charm(매력) + -ing = 남의 마음을 끄는!",
+          "word": "charming"
+        },
+        {
+          "lemma": "delight",
+          "level": "고1핵심",
+          "meaning": "매우 기쁘게 하다",
+          "pos": "동사",
+          "tip": "명사로는 '큰 기쁨'이라는 뜻도 돼요.",
+          "word": "delighted"
+        },
+        {
+          "lemma": "success",
+          "level": "중학필수",
+          "meaning": "성공",
+          "pos": "명사",
+          "tip": "동사는 succeed, 형용사는 successful! 세트 암기 필수예요.",
+          "word": "success"
+        }
+      ]
+    },
+    {
+      "en": "When the concert ended, the plump pink lady—who turned out to be the wife of an American millionaire—took care of Anne and introduced her to everyone. Everybody treated her kindly. The professional speaker, Mrs. Evans, came over to chat with her, saying that Anne had a lovely voice and performed her pieces beautifully. Even the girl in white lace gave her a lazy little compliment. Afterward, they had supper in the large, beautifully decorated dining room. Diana and Jane were invited too because they had come with Anne, though Billy was nowhere to be seen. He had run off in sheer terror of getting an invitation like that. However, he was waiting faithfully outside with the horses and carriage when everything ended, and the three girls stepped cheerfully out into the peaceful, bright moonlight. Anne took a deep breath and gazed up at the clear sky above the dark fir trees.",
+      "ko": "공연이 끝나자 미국인 백만장자의 부인이었던 통통한 분홍 드레스 부인이 앤을 따뜻하게 챙기며 사람들에게 두루 소개해 주었다. 모두들 앤에게 무척 상냥했다. 전문 낭송가인 에번스 부인도 다가와 말을 걸며, 앤의 목소리가 정말 곱고 작품 해석도 훌륭했다고 칭찬했다. 심지어 하얀 레이스 소녀조차 나른한 말투로 짧은 칭찬 한마디를 건넸다. 일행은 근사하게 장식된 넓은 식당에서 저녁 식사를 했다. 앤과 함께 온 다이애나와 제인도 초대받았지만, 빌리는 코빼기도 보이지 않았다. 그런 식사 자리에 불려 들어갈까 봐 질겁을 하고 도망쳐 버린 것이었다. 그래도 모든 순서가 끝나자 빌리는 말과 마차를 세워 두고 얌전히 기다리고 있었고, 세 소녀는 잔잔하고 하얀 달빛 아래로 명랑하게 걸어 나왔다. 앤은 깊게 숨을 들이마시며 어두운 전나무 가지 너머로 펼쳐진 맑은 밤하늘을 올려다보았다.",
+      "vocab": [
+        {
+          "lemma": "introduce",
+          "level": "중학필수",
+          "meaning": "소개하다, 도입하다",
+          "pos": "동사",
+          "tip": "introduce A to B = A를 B에게 소개하다.",
+          "word": "introduced"
+        },
+        {
+          "lemma": "decorate",
+          "level": "고1핵심",
+          "meaning": "장식하다, 꾸미다",
+          "pos": "동사",
+          "tip": "명사형은 decoration(장식)이에요.",
+          "word": "decorated"
+        },
+        {
+          "lemma": "cheerfully",
+          "level": "중학필수",
+          "meaning": "명랑하게, 신나게",
+          "pos": "부사",
+          "tip": "cheerful(명랑한, 쾌활한)에 -ly가 붙은 부사!",
+          "word": "cheerfully"
+        }
+      ]
+    },
+    {
+      "en": "Oh, how wonderful it felt to be back outside in the pure, quiet night! Everything around them seemed huge, peaceful, and magical, with the soft sound of the sea nearby and the dark cliffs rising in the distance like silent giants guarding a fairy-tale coast.",
+      "ko": "아, 티 없이 맑고 고요한 밤공기 속으로 다시 나오니 얼마나 상쾌한지! 저 멀리 잔잔하게 들려오는 파도 소리와 마법 걸린 해안을 지키는 우직한 거인처럼 서 있는 어두운 절벽까지, 주위의 모든 것이 위대하고 평온하며 경이로웠다.",
+      "vocab": [
+        {
+          "lemma": "pure",
+          "level": "중학필수",
+          "meaning": "순수한, 맑은",
+          "pos": "형용사",
+          "tip": "불순물이 섞이지 않고 깨끗한 상태를 말해요.",
+          "word": "pure"
+        },
+        {
+          "lemma": "in the distance",
+          "level": "고1핵심",
+          "meaning": "저 멀리에, 멀리서",
+          "pos": "전치사구",
+          "tip": "비슷한 표현: from a distance(멀리서 바라볼 때).",
+          "word": "in the distance"
+        },
+        {
+          "lemma": "guard",
+          "level": "중학필수",
+          "meaning": "지키다, 경비하다",
+          "pos": "동사",
+          "tip": "명사로는 '경비원, 수비수'라는 뜻도 있어요.",
+          "word": "guarding"
+        }
+      ]
+    },
+    {
+      "en": "\"Wasn't that just the most amazing night?\" sighed Jane as they drove away. \"I really wish I were a rich American so I could spend the summer at a hotel, wear sparkling jewels and fancy dresses, and eat ice cream and chicken salad every single day. I'm sure that would be way more fun than teaching school! Anne, your recitation was awesome, even though at first I worried you might never start. Honestly, I think you were even better than Mrs. Evans.\"",
+      "ko": "\"오늘 밤 정말 꿈만 같지 않았니?\" 마차가 출발하자 제인이 한숨을 폭 쉬며 말했다. \"나도 부자 미국인이었으면 좋겠어. 여름 내내 호텔에서 지내면서 보석이랑 어깨가 드러난 예쁜 드레스도 입고, 매일같이 아이스크림이랑 치킨 샐러드를 배불리 먹는 거지. 학교에서 애들 가르치는 것보다 백 배는 더 재밌을 게 분명해! 앤, 네 낭송 정말 끝내줬어. 처음엔 입이 안 떨어져서 어쩌나 걱정하긴 했지만 말이야. 솔직히 에번스 부인보다 네가 더 잘했다고 생각해.\"",
+      "vocab": [
+        {
+          "lemma": "amazing",
+          "level": "중학필수",
+          "meaning": "놀라운, 굉장한",
+          "pos": "형용사",
+          "tip": "감정을 유발하는 사물(night)을 꾸미니 -ing!",
+          "word": "amazing"
+        },
+        {
+          "lemma": "spend",
+          "level": "중학필수",
+          "meaning": "(시간을) 보내다, (돈을) 쓰다",
+          "pos": "동사",
+          "tip": "spend + 시간/돈 + (in) -ing 패턴이 자주 나와요.",
+          "word": "spend"
+        },
+        {
+          "lemma": "recitation",
+          "level": "수능빈출",
+          "meaning": "낭송, 암송",
+          "pos": "명사",
+          "tip": "동사 recite(낭송하다, 암송하다)의 명사형!",
+          "word": "recitation"
+        }
+      ]
+    },
+    {
+      "en": "\"Oh, no, don't say things like that, Jane,\" said Anne quickly, \"because it sounds silly. I couldn't possibly be better than Mrs. Evans. She's a true professional, and I'm just a schoolgirl with a small talent for reciting. I'm more than happy if people simply enjoyed mine fairly well.\"",
+      "ko": "\"아유, 제인, 그런 말 마.\" 앤이 얼른 말을 끊었다. \"완전 말도 안 되는 소리야. 내가 어떻게 에번스 부인보다 잘해? 그분은 진짜 프로고, 난 그냥 낭송에 재주가 조금 있는 여학생일 뿐인걸. 사람들이 내 낭송을 그럭저럭 괜찮게 들어줬다면 난 그걸로 충분해.\"",
+      "vocab": [
+        {
+          "lemma": "possibly",
+          "level": "중학필수",
+          "meaning": "도저히, 아마도",
+          "pos": "부사",
+          "tip": "couldn't possibly ~ = '도저히 ~할 리가 없다'는 강조 표현!",
+          "word": "possibly"
+        },
+        {
+          "lemma": "talent",
+          "level": "중학필수",
+          "meaning": "재능",
+          "pos": "명사",
+          "tip": "have a talent for ~ = ~에 재능이 있다.",
+          "word": "talent"
+        },
+        {
+          "lemma": "fairly",
+          "level": "고1핵심",
+          "meaning": "꽤, 상당히",
+          "pos": "부사",
+          "tip": "'공정하게(fair)'라는 뜻 외에 '꽤, 어느 정도'라는 정도 부사로 아주 자주 쓰여요!",
+          "word": "fairly"
+        }
+      ]
+    },
+    {
+      "en": "\"I have a compliment for you, Anne,\" said Diana. \"At least I'm pretty sure it was a compliment from the way he said it—well, part of it anyway. There was an American man sitting right behind Jane and me, looking very romantic with jet-black hair and dark eyes. Josie Pye says he's a famous artist, and her mother's cousin in Boston is married to someone who used to go to school with him. Anyway, we heard him say—didn't we, Jane?—'Who is that girl on stage with the gorgeous Titian hair? She has a face I would love to paint.' There you go, Anne! By the way, what does 'Titian hair' mean?\"",
+      "ko": "\"앤, 너한테 전해 줄 칭찬이 하나 있어.\" 다이애나가 말했다. \"적어도 그분이 말한 어조를 보면 칭찬이 분명해. 적어도 절반쯤은 그렇지 뭐. 제인이랑 내 바로 뒷자리에 미국인 신사가 앉아 있었는데, 까만 머리에 까만 눈을 가진 게 어찌나 로맨틱해 보이던지 몰라. 조시 파이 말로는 꽤 유명한 화가라는데, 조시 엄마의 보스턴 사촌이 그 화가랑 같은 학교 다녔던 사람과 결혼했다나 봐. 아무튼 우리가 그분 말을 똑똑히 들었다니까—그렇지, 제인?—'무대 위에 있는 저 멋진 티치아노빛 머리카락을 가진 소녀는 누구죠? 꼭 그림으로 그려 보고 싶은 얼굴이군요.'라고 했어. 어때, 앤! 근데 '티치아노빛 머리'가 무슨 뜻이야?\"",
+      "vocab": [
+        {
+          "lemma": "romantic",
+          "level": "중학필수",
+          "meaning": "낭만적인, 멋스러운",
+          "pos": "형용사",
+          "tip": "로맨스(romance)의 형용사형이에요.",
+          "word": "romantic"
+        },
+        {
+          "lemma": "famous",
+          "level": "중학필수",
+          "meaning": "유명한",
+          "pos": "형용사",
+          "tip": "be famous for ~ (~로 유명하다)와 짝꿍!",
+          "word": "famous"
+        },
+        {
+          "lemma": "gorgeous",
+          "level": "고1핵심",
+          "meaning": "아주 멋진, 화려한",
+          "pos": "형용사",
+          "tip": "beautiful이나 wonderful보다 한 단계 더 화려하고 강렬한 칭찬이에요.",
+          "word": "gorgeous"
+        }
+      ]
+    },
+    {
+      "en": "\"Put simply, I guess it just means plain red,\" laughed Anne. \"Titian was a very famous painter who loved painting red-haired women.\"",
+      "ko": "\"쉽게 풀어서 말하면 그냥 평범한 빨간 머리라는 뜻일 거야.\" 앤이 웃으며 대답했다. \"티치아노는 빨간 머리 여인을 그리는 걸 무척 좋아했던 아주 유명한 화가였거든.\"",
+      "vocab": [
+        {
+          "lemma": "plain",
+          "level": "고1핵심",
+          "meaning": "평범한, 꾸밈없는, 단순한",
+          "pos": "형용사",
+          "tip": "플레인 요거트(plain yogurt)의 그 'plain'! 아무것도 안 섞인 순수한 느낌이에요.",
+          "word": "plain"
+        },
+        {
+          "lemma": "painter",
+          "level": "중학필수",
+          "meaning": "화가",
+          "pos": "명사",
+          "tip": "paint(그리다) + -er(사람) = 화가.",
+          "word": "painter"
+        }
+      ]
+    },
+    {
+      "en": "\"Did you see all the diamonds those ladies were wearing?\" sighed Jane. \"They were simply dazzling. Wouldn't you just love to be rich, girls?\"",
+      "ko": "\"아까 그 부인들이 걸치고 있던 다이아몬드 봤어?\" 제인이 다시 한숨을 쉬었다. \"정말 눈이 부실 지경이더라. 너희도 부자가 되고 싶지 않니?\"",
+      "vocab": [
+        {
+          "lemma": "sigh",
+          "level": "고1핵심",
+          "meaning": "한숨을 쉬다",
+          "pos": "동사",
+          "tip": "철자 주의: gh는 묵음이라 [사이]라고 읽어요!",
+          "word": "sighed"
+        },
+        {
+          "lemma": "dazzling",
+          "level": "수능빈출",
+          "meaning": "눈부신, 찬란한",
+          "pos": "형용사",
+          "tip": "빛이 너무 강하거나 멋져서 눈이 부실 때 쓰여요.",
+          "word": "dazzling"
+        }
+      ]
+    },
+    {
+      "en": "\"We are rich,\" said Anne firmly. \"Think about it: we have sixteen wonderful years behind us, we're as happy as queens, and we all have vivid imaginations. Just look at that sea, girls—all silver light, deep shadows, and dreams of things unseen. Having millions of dollars and endless strings of diamonds couldn't make us enjoy its beauty one bit more. You wouldn't actually trade places with any of those women if you had the chance. Would you really want to be that girl in white lace, wearing a bitter expression all your life as if you were born looking down on the world? Or the pink lady, sweet and kind as she is, with no figure to speak of? Or even Mrs. Evans, with that deep, sad look in her eyes? She must have suffered terribly at some point to carry such sorrow. You know you wouldn't trade, Jane Andrews!\"",
+      "ko": "\"우린 이미 부자야.\" 앤이 단호하게 말했다. \"생각해 봐. 우린 이제 열여섯 살이라는 빛나는 나이에, 여왕 부럽지 않게 행복하고, 다들 풍부한 상상력도 가졌잖아. 저 바다를 좀 봐, 얘들아. 온통 은빛 물결과 짙은 그림자, 그리고 아직 보지 못한 신비로운 꿈으로 가득하잖아. 수백만 달러와 끝도 없이 긴 다이아몬드 목걸이가 있다고 해서 저 아름다움을 지금보다 더 잘 즐길 수 있을 것 같아? 막상 바꿀 수 있다고 해도 너흰 저 부인들 중 누구와도 인생을 맞바꾸지 않을 걸. 태어날 때부터 세상을 우습게 보는 듯 평생 뾰로통하고 삐딱한 표정을 짓고 사는 하얀 레이스 소녀가 되고 싶니? 아니면 마음씨는 착하고 상냥하지만, 몸매라곤 전혀 찾을 수 없는 분홍 드레스 부인? 혹은 두 눈에 그렇게 슬픈, 너무나 슬픈 그늘이 드리운 에번스 부인은 어때? 그런 눈빛을 지닐 정도면 살면서 끔찍하게 불행한 일을 겪었을 게 틀림없어. 제인 앤드류스, 너도 절대 안 바꿀 거라는 걸 스스로 잘 알잖아!\"",
+      "vocab": [
+        {
+          "lemma": "firmly",
+          "level": "고1핵심",
+          "meaning": "단호하게, 굳게",
+          "pos": "부사",
+          "tip": "firm(단단한, 확고한) + -ly. 의견이 흔들리지 않을 때 써요.",
+          "word": "firmly"
+        },
+        {
+          "lemma": "imagination",
+          "level": "중학필수",
+          "meaning": "상상력",
+          "pos": "명사",
+          "tip": "동사 imagine(상상하다)의 명사형!",
+          "word": "imaginations"
+        },
+        {
+          "lemma": "trade",
+          "level": "중학필수",
+          "meaning": "맞바꾸다, 거래하다",
+          "pos": "동사",
+          "tip": "trade places with ~ = ~와 처지/자리를 맞바꾸다.",
+          "word": "trade"
+        },
+        {
+          "lemma": "sorrow",
+          "level": "수능빈출",
+          "meaning": "깊은 슬픔, 비애",
+          "pos": "명사",
+          "tip": "sadness보다 더 깊고 오래가는 슬픔을 문학적으로 표현할 때 쓰여요.",
+          "word": "sorrow"
+        }
+      ]
+    },
+    {
+      "en": "\"I don't know—really,\" said Jane, still unconvinced. \"I think diamonds could comfort a person through quite a lot.\"",
+      "ko": "\"글쎄, 잘 모르겠는데.\" 제인이 아직도 수긍이 안 된다는 듯 말했다. \"다이아몬드가 있으면 인생의 웬만한 힘든 일은 꽤 위로가 될 것 같단 말이지.\"",
+      "vocab": [
+        {
+          "lemma": "unconvinced",
+          "level": "수능빈출",
+          "meaning": "납득하지 못한, 설득되지 않은",
+          "pos": "형용사",
+          "tip": "convince(설득하다) → convinced(설득된) → unconvinced(설득되지 않은)!",
+          "word": "unconvinced"
+        },
+        {
+          "lemma": "comfort",
+          "level": "중학필수",
+          "meaning": "위로하다",
+          "pos": "동사",
+          "tip": "명사로 '편안함, 위로'라는 뜻도 있어요 (comfortable의 어근!).",
+          "word": "comfort"
+        }
+      ]
+    },
+    {
+      "en": "\"Well, I don't want to be anyone else, even if I go without the comfort of diamonds my whole life,\" declared Anne. \"I'm completely content to be Anne of Green Gables, with my own string of pearl beads. I know Matthew put just as much love into giving them to me as ever came with all of the Pink Lady's jewels.\"",
+      "ko": "\"어쨌든 난 평생 다이아몬드의 위로를 못 받더라도 다른 누구도 아닌 나 자신으로 살고 싶어.\" 앤이 당당하게 선언했다. \"난 내 진주 목걸이를 건 '초록 지붕 집의 앤'인 지금 이대로가 정말 만족스러워. 매슈 아저씨가 이 목걸이를 선물해 주시며 담아 주신 사랑은, 저 분홍 드레스 부인의 화려한 보석들에 담긴 사랑에 조금도 뒤지지 않을 테니까.\"",
+      "vocab": [
+        {
+          "lemma": "declare",
+          "level": "수능빈출",
+          "meaning": "선언하다, 단언하다",
+          "pos": "동사",
+          "tip": "단순히 말하는(say) 것보다 힘주어 당당하게 밝힐 때 쓰여요.",
+          "word": "declared"
+        },
+        {
+          "lemma": "content",
+          "level": "고1핵심",
+          "meaning": "만족하는",
+          "pos": "형용사",
+          "tip": "명사로 쓰면 '내용(물)'이지만, 형용사로 be content to ~ 하면 '~에 만족하는'!",
+          "word": "content"
+        },
+        {
+          "lemma": "jewel",
+          "level": "중학필수",
+          "meaning": "보석",
+          "pos": "명사",
+          "tip": "jewels는 개별 보석들, jewelry는 장신구 전체(셀 수 없는 명사)!",
+          "word": "jewels"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "무대 공포증에 얼어붙었던 앤이 다시 용기를 내어 멋지게 낭송을 마칠 수 있었던 결정적인 계기는 무엇인가요?",
+      "options": [
+        "객석 뒤에 있는 다이애나와 제인이 큰 소리로 응원해 주어서",
+        "에번스 부인이 무대 뒤에서 파이팅을 외쳐 주어서",
+        "객석 뒤에 있는 길버트 블라이스가 미소 짓는 모습을 보고 지지 않겠다고 다짐해서",
+        "분홍 드레스 부인이 다이아몬드 반지를 빌려주겠다고 약속해서"
+      ],
+      "answer": 2,
+      "explanation": "앤은 객석 뒤쪽에서 길버트 블라이스가 미소 짓는 모습을 보고 자신을 비웃는다고 생각했고, '길버트 앞에서 절대 망신당할 수 없다'는 투지로 용기를 되찾아 최고의 낭송을 해냈습니다."
+    },
+    {
+      "question": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어는 무엇인가요? \"She took a deep breath and lifted her head proudly, filled with courage and ________.\"",
+      "options": [
+        "sympathy (동정심)",
+        "determination (굳은 결심, 투지)",
+        "sorrow (깊은 슬픔)",
+        "compliment (칭찬)"
+      ],
+      "answer": 1,
+      "explanation": "'determination'은 '굳은 결심, 투지'라는 뜻으로, 무대 공포증을 이겨 내고 다시 일어서는 앤의 마음가짐을 나타내는 수능 빈출 명사입니다."
+    },
+    {
+      "question": "다음 문장에 쓰인 'content'의 뜻으로 가장 알맞은 것은 무엇인가요? \"I'm completely content to be Anne of Green Gables.\"",
+      "options": [
+        "만족하는",
+        "당황한",
+        "질투하는",
+        "실망한"
+      ],
+      "answer": 0,
+      "explanation": "형용사 'content'는 명사 '내용(물)'과 철자는 같지만, 'be content to ~ / with ~' 구문에서 '만족하는'이라는 뜻으로 쓰입니다."
+    }
+  ]
+}

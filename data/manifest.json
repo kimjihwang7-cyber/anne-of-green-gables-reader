@@ -1,0 +1,350 @@
+{
+  "book_en": "Anne of Green Gables",
+  "book_ko": "빨간머리 앤 (중3~고1 수능 브릿지 에디션)",
+  "total_chapters": 38,
+  "ready_chapters": 38,
+  "chapters": [
+    {
+      "chapter": 1,
+      "ready": true,
+      "title_en": "Mrs. Rachel Lynde Is Surprised",
+      "title_ko": "깜짝 놀란 레이철 린드 부인",
+      "summary_ko": "에이번리의 자타 공인 레이더망 레이철 부인이, 집 밖을 절대 안 나가던 수줍은 이웃 매슈가 말쑥한 정장 차림으로 어딘가 떠나는 수상한 모습을 목격하고 진실을 캐내러 초록 지붕 집으로 향한다.",
+      "paragraph_count": 36,
+      "word_count": 2704
+    },
+    {
+      "chapter": 2,
+      "ready": true,
+      "title_en": "Matthew Cuthbert Is Surprised",
+      "title_ko": "매슈 커스버트, 깜짝 놀라다",
+      "summary_ko": "사내아이를 데리러 기차역에 나간 수줍은 노총각 매슈가 뜻밖에도 수다스럽고 상상력 넘치는 빨간 머리 소녀 앤을 만나 집으로 함께 향하는 유쾌하고 따뜻한 첫 만남!",
+      "paragraph_count": 78,
+      "word_count": 4788
+    },
+    {
+      "chapter": 3,
+      "ready": true,
+      "title_en": "Marilla Cuthbert Is Surprised",
+      "title_ko": "깜짝 놀란 마릴라 커스버트",
+      "summary_ko": "초록 지붕 집에 도착한 앤은 남자아이를 원했던 마릴라를 보고 큰 실망에 빠지지만, 자기 이름은 끝을 E로 쓰는 'Anne'이라고 당차게 소개한다.",
+      "paragraph_count": 62,
+      "word_count": 2158
+    },
+    {
+      "chapter": 4,
+      "ready": true,
+      "title_en": "Morning at Green Gables",
+      "title_ko": "초록 지붕 집의 눈부신 아침",
+      "summary_ko": "쫓겨날지도 모른다는 걱정도 잠시, 창밖의 눈부신 6월 아침 풍경에 마음을 빼앗긴 앤이 상상의 날개를 펼치는 첫 아침 식사 이야기입니다.",
+      "paragraph_count": 45,
+      "word_count": 2277
+    },
+    {
+      "chapter": 5,
+      "ready": true,
+      "title_en": "Anne’s History",
+      "title_ko": "앤이 들려주는 자신의 이야기",
+      "summary_ko": "고아원으로 돌아갈지도 모르는 마차 안에서, 앤이 마릴라에게 부모님의 사랑 이야기와 자신의 외로웠던 어린 시절을 쉴 새 없이 들려준다.",
+      "paragraph_count": 29,
+      "word_count": 2054
+    },
+    {
+      "chapter": 6,
+      "ready": true,
+      "title_en": "Marilla Makes Up Her Mind",
+      "title_ko": "마릴라의 결심",
+      "summary_ko": "착오를 바로잡으려 스펜서 부인 댁을 찾은 마릴라와 앤 앞에, 앤을 데려가겠다는 매서운 블류엣 부인이 나타납니다.",
+      "paragraph_count": 37,
+      "word_count": 1890
+    },
+    {
+      "chapter": 7,
+      "ready": true,
+      "title_en": "Anne Says Her Prayers",
+      "title_ko": "앤의 엉뚱하고 사랑스러운 첫 기도",
+      "summary_ko": "기도를 한 번도 해 본 적 없다는 앤이 마릴라 앞에서 편지 끝인사까지 붙여 세상에 하나뿐인 기도를 올린다!",
+      "paragraph_count": 23,
+      "word_count": 1195
+    },
+    {
+      "chapter": 8,
+      "ready": true,
+      "title_en": "Anne’s Bringing-Up Begins",
+      "title_ko": "초록 지붕 집 식구가 된 앤, 본격적인 교육 시작!",
+      "summary_ko": "초록 지붕 집에 머물게 되었다는 기쁜 소식에 눈물까지 터뜨린 앤이, 마릴라의 엄격하지만 따뜻한 가르침 속에서 새로운 생활을 시작한다.",
+      "paragraph_count": 55,
+      "word_count": 2876
+    },
+    {
+      "chapter": 9,
+      "ready": true,
+      "title_en": "Mrs. Rachel Lynde Is Properly Horrified",
+      "title_ko": "제대로 충격받은 레이철 린드 부인",
+      "summary_ko": "독감에서 회복한 레이철 부인이 앤의 외모를 함부로 지적했다가, 참지 못한 앤의 거센 분노 폭발에 초록 지붕 집이 발칵 뒤집힌다.",
+      "paragraph_count": 48,
+      "word_count": 2385
+    },
+    {
+      "chapter": 10,
+      "ready": true,
+      "title_en": "Anne’s Apology",
+      "title_ko": "앤의 눈물겨운 사과",
+      "summary_ko": "방 안에 갇혀 고집을 피우던 앤이 매슈의 조용한 설득 끝에 마음을 돌려, 린드 부인 앞에서 무릎까지 꿇고 눈물겨운 사과를 펼치는 이야기입니다.",
+      "paragraph_count": 54,
+      "word_count": 2477
+    },
+    {
+      "chapter": 11,
+      "ready": true,
+      "title_en": "Anne’s Impressions of Sunday-school",
+      "title_ko": "앤의 엉뚱한 첫 주일학교 방문기",
+      "summary_ko": "퍼프 소매 하나 없는 밋밋한 새 옷에 실망한 앤이 들꽃 화관을 쓰고 난생처음 에이번리 주일학교에 출격해 마릴라의 속마음까지 대변해 버립니다!",
+      "paragraph_count": 15,
+      "word_count": 1655
+    },
+    {
+      "chapter": 12,
+      "ready": true,
+      "title_en": "A Solemn Vow and Promise",
+      "title_ko": "엄숙한 맹세와 약속",
+      "summary_ko": "꽃 장식 모자 소동 끝에 마릴라에게 혼이 난 앤이, 드디어 꿈에 그리던 단짝 다이애나 배리를 만나러 설레는 발걸음을 내딛습니다.",
+      "paragraph_count": 33,
+      "word_count": 2006
+    },
+    {
+      "chapter": 13,
+      "ready": true,
+      "title_en": "The Delights of Anticipation",
+      "title_ko": "기다리는 즐거움",
+      "summary_ko": "주일학교 소풍과 꿈의 아이스크림을 손꼽아 기다리며 들뜬 앤이, 마릴라의 자수정 브로치를 보고 또 어떤 상상을 펼칠까요?",
+      "paragraph_count": 23,
+      "word_count": 1853
+    },
+    {
+      "chapter": 14,
+      "ready": true,
+      "title_en": "Anne’s Confession",
+      "title_ko": "앤의 고백",
+      "summary_ko": "마릴라의 자수정 브로치가 감쪽같이 사라진 날 밤, 결백을 주장하던 앤이 소풍을 가기 위해 결국 충격적인 자백을 내놓는다.",
+      "paragraph_count": 63,
+      "word_count": 3035
+    },
+    {
+      "chapter": 15,
+      "ready": true,
+      "title_en": "A Tempest in the School Teapot",
+      "title_ko": "학교 찻주전자 속의 작은 폭풍",
+      "summary_ko": "아름다운 숲길을 걸어 에이번리 학교에 첫발을 내디딘 앤은 친구들과의 즐거운 시간도 잠시, 곧 학교 최고의 장난꾸러기 길버트 블라이스의 등장을 예고받습니다.",
+      "paragraph_count": 84,
+      "word_count": 5216
+    },
+    {
+      "chapter": 16,
+      "ready": true,
+      "title_en": "Diana Is Invited to Tea with Tragic Results",
+      "title_ko": "다이애나를 차에 초대했다가 벌어진 대참사",
+      "summary_ko": "10월의 어느 날, 앤은 마릴라의 허락을 받아 절친 다이애나를 집으로 초대해 어른스러운 티타임을 준비하며 설레는 오후를 보낸다.",
+      "paragraph_count": 65,
+      "word_count": 3842
+    },
+    {
+      "chapter": 17,
+      "ready": true,
+      "title_en": "A New Interest in Life",
+      "title_ko": "삶에 찾아온 새로운 관심",
+      "summary_ko": "다이애나와 눈물의 작별을 나눈 앤이 학교로 돌아가 반 친구들의 따뜻한 환대를 받으며 새로운 활력을 되찾는다.",
+      "paragraph_count": 35,
+      "word_count": 1986
+    },
+    {
+      "chapter": 18,
+      "ready": true,
+      "title_en": "Anne to the Rescue",
+      "title_ko": "앤, 구출 작전에 나서다",
+      "summary_ko": "어른들이 모두 정치 집회에 간 추운 겨울밤, 앤은 위독한 병에 걸린 다이애나의 동생 미니 메이를 구하기 위해 용감하게 발걸음을 옮긴다.",
+      "paragraph_count": 50,
+      "word_count": 3363
+    },
+    {
+      "chapter": 19,
+      "ready": true,
+      "title_en": "A Concert, a Catastrophe, and a Confession",
+      "title_ko": "음악회, 대참사, 그리고 뜻밖의 고백",
+      "summary_ko": "다이애나의 촛불 신호를 받고 달려간 앤이 꿈에 그리던 음악회 소식을 들고 오지만, 마릴라의 단호한 반대 앞에 매슈 아저씨의 조용한 반란이 시작된다.",
+      "paragraph_count": 72,
+      "word_count": 3919
+    },
+    {
+      "chapter": 20,
+      "ready": true,
+      "title_en": "A Good Imagination Gone Wrong",
+      "title_ko": "상상력이 엉뚱하게 엇나간 날",
+      "summary_ko": "초록 지붕 집에 눈부신 봄이 찾아온 가운데, 끝없이 날개를 뻗는 앤의 상상력 때문에 결국 저녁 식탁과 집안일에 작은 소동이 벌어집니다.",
+      "paragraph_count": 36,
+      "word_count": 2187
+    },
+    {
+      "chapter": 21,
+      "ready": true,
+      "title_en": "A New Departure in Flavorings",
+      "title_ko": "새로운 맛의 도전, 설레는 티타임 준비",
+      "summary_ko": "필립스 선생님이 눈물의 작별을 고한 뒤, 새로 부임한 젊은 알랜 목사님 내외를 집에 초대하기로 하면서 앤이 손수 레이어 케이크를 굽겠다고 설레는 마음을 감추지 못해요.",
+      "paragraph_count": 54,
+      "word_count": 3384
+    },
+    {
+      "chapter": 22,
+      "ready": true,
+      "title_en": "Anne Is Invited Out to Tea",
+      "title_ko": "티타임에 초대받은 앤",
+      "summary_ko": "생애 처음 '앤 셜리 양'이라 불리며 목사님 댁 티타임에 초대받은 앤의 설렘 가득한 하루와 깜짝 소식을 만나 보세요.",
+      "paragraph_count": 12,
+      "word_count": 1428
+    },
+    {
+      "chapter": 23,
+      "ready": true,
+      "title_en": "Anne Comes to Grief in an Affair of Honor",
+      "title_ko": "명예를 지키려다 큰코다친 앤",
+      "summary_ko": "조시 파이의 도발에 넘어가 부엌 지붕 꼭대기 걷기에 도전한 앤은 결국 떨어져 발목을 다치고, 그 모습을 본 마릴라는 자신이 앤을 세상 무엇보다 아낀다는 사실을 깨닫는다.",
+      "paragraph_count": 42,
+      "word_count": 2202
+    },
+    {
+      "chapter": 24,
+      "ready": true,
+      "title_en": "Miss Stacy and Her Pupils Put On a Concert",
+      "title_ko": "스테이시 선생님과 아이들의 크리스마스 콘서트 대작전",
+      "summary_ko": "새 담임 스테이시 선생님의 등장으로 학교생활에 날개를 단 앤이 크리스마스 밤 콘서트 준비에 온몸을 던지며 마릴라의 잔소리와 매슈의 응원 사이를 오가는 이야기!",
+      "paragraph_count": 18,
+      "word_count": 1506
+    },
+    {
+      "chapter": 25,
+      "ready": true,
+      "title_en": "Matthew Insists on Puffed Sleeves",
+      "title_ko": "매슈 아저씨, 퍼프 소매를 고집하다",
+      "summary_ko": "앤의 옷차림이 다른 아이들과 다르다는 걸 눈치챈 매슈 아저씨가 크리스마스 선물로 '퍼프 소매' 드레스를 사 주려다 난관에 부딪혀 린드 아주머니에게 도움을 청하는 좌충우돌 이야기입니다.",
+      "paragraph_count": 63,
+      "word_count": 3287
+    },
+    {
+      "chapter": 26,
+      "ready": true,
+      "title_en": "The Story Club Is Formed",
+      "title_ko": "이야기 클럽이 탄생하다",
+      "summary_ko": "콘서트 후유증으로 시끌벅적한 에이번리 학교와 열세 살이 된 앤의 거침없는 창작 이야기가 펼쳐집니다.",
+      "paragraph_count": 28,
+      "word_count": 2531
+    },
+    {
+      "chapter": 27,
+      "ready": true,
+      "title_en": "Vanity and Vexation of Spirit",
+      "title_ko": "허영심이 부른 초록 머리 대참사",
+      "summary_ko": "빨간 머리를 없애려다 돌이킬 수 없는 초록 머리가 되어 버린 앤과, 어이없어하면서도 뼈 있는 농담을 던지는 마릴라의 유쾌한 소동이 펼쳐집니다.",
+      "paragraph_count": 42,
+      "word_count": 2502
+    },
+    {
+      "chapter": 28,
+      "ready": true,
+      "title_en": "An Unfortunate Lily Maid",
+      "title_ko": "비운의 백합 처녀 엘레인",
+      "summary_ko": "연못 위에서 비극의 여주인공 엘레인 연극을 펼치던 앤이 갑자기 배가 새기 시작하면서 낭만 대신 아찔한 위기에 빠지는 이야기예요.",
+      "paragraph_count": 49,
+      "word_count": 2697
+    },
+    {
+      "chapter": 29,
+      "ready": true,
+      "title_en": "An Epoch in Anne's Life",
+      "title_ko": "앤의 인생에서 가장 빛나는 하루",
+      "summary_ko": "다이애나의 조세핀 고모 댁 초대를 받아 난생처음 시내 박람회에 가게 된 앤이 설레는 마음을 안고 꿈같은 여행을 떠나는 이야기예요.",
+      "paragraph_count": 36,
+      "word_count": 3058
+    },
+    {
+      "chapter": 30,
+      "ready": true,
+      "title_en": "The Queen’s Class Is Organized",
+      "title_ko": "퀸스 진학반이 꾸려지다",
+      "summary_ko": "11월의 어느 저녁, 스테이시 선생님이 다녀가셨다는 마릴라의 말에 앤은 혹시 수업 시간에 몰래 소설책을 읽다가 들킨 일 때문일까 봐 잔뜩 긴장하며 자기만의 고백을 쏟아냅니다.",
+      "paragraph_count": 44,
+      "word_count": 4026
+    },
+    {
+      "chapter": 31,
+      "ready": true,
+      "title_en": "Where the Brook and River Meet",
+      "title_ko": "시냇물과 강물이 만나는 곳에서",
+      "summary_ko": "건강을 되찾은 완벽한 여름방학을 지나, 어른이 되는 고민과 퀸스 입학시험의 그림자가 앤의 새 학기를 찾아온다.",
+      "paragraph_count": 30,
+      "word_count": 2238
+    },
+    {
+      "chapter": 32,
+      "ready": true,
+      "title_en": "The Pass List Is Out",
+      "title_ko": "합격자 명단이 나오던 날",
+      "summary_ko": "에이번리 학교를 졸업하고 퀸스 학원 입학시험을 치르기 위해 도시로 떠난 앤이, 두근거리는 긴장 속에서 시험 주간을 헤쳐 나가는 이야기.",
+      "paragraph_count": 47,
+      "word_count": 2615
+    },
+    {
+      "chapter": 33,
+      "ready": true,
+      "title_en": "The Hotel Concert",
+      "title_ko": "화이트샌즈 호텔 음악회",
+      "summary_ko": "화이트샌즈 호텔 자선 음악회에서 시를 낭송하게 된 앤이 다이애나의 손길로 한껏 단장하고 두근거리는 마음으로 첫 무대를 향해 떠납니다.",
+      "paragraph_count": 47,
+      "word_count": 3260
+    },
+    {
+      "chapter": 34,
+      "ready": true,
+      "title_en": "A Queen’s Girl",
+      "title_ko": "퀸스 아카데미의 소녀",
+      "summary_ko": "새 연녹색 드레스를 차려입고 가족과 애틋한 이별을 나눈 앤이, 그리움과 설렘 그리고 길버트와의 여전한 라이벌 의식을 품은 채 퀸스 아카데미의 첫날을 맞이합니다.",
+      "paragraph_count": 28,
+      "word_count": 2481
+    },
+    {
+      "chapter": 35,
+      "ready": true,
+      "title_en": "The Winter at Queen’s",
+      "title_ko": "퀸스 학원에서 보낸 겨울",
+      "summary_ko": "새 친구들과의 우정과 길버트를 향한 한층 성숙해진 경쟁심, 그리고 기말시험을 앞둔 봄날의 설렘 속에서 앤은 빛나는 미래를 꿈꾸며 성장해 갑니다.",
+      "paragraph_count": 18,
+      "word_count": 1509
+    },
+    {
+      "chapter": 36,
+      "ready": true,
+      "title_en": "The Glory and the Dream",
+      "title_ko": "영광과 꿈이 빛나는 순간",
+      "summary_ko": "퀸스 아카데미의 에이버리 장학금을 당당히 거머쥔 앤이 졸업식을 마치고 그리운 초록 지붕 집과 친구 다이애나 품으로 돌아옵니다.",
+      "paragraph_count": 38,
+      "word_count": 1980
+    },
+    {
+      "chapter": 37,
+      "ready": true,
+      "title_en": "The Reaper Whose Name Is Death",
+      "title_ko": "죽음이라는 이름의 수확자",
+      "summary_ko": "어느 날 갑작스레 세상을 떠난 매슈 앞에서, 슬픔을 삼키던 앤과 무뚝뚝했던 마릴라가 처음으로 속마음을 털어놓으며 서로의 곁을 지킵니다.",
+      "paragraph_count": 40,
+      "word_count": 2358
+    },
+    {
+      "chapter": 38,
+      "ready": true,
+      "title_en": "The Bend in the Road",
+      "title_ko": "길 모퉁이 너머의 새로운 풍경",
+      "summary_ko": "실명 위기에 놓여 초록 지붕 집을 팔려는 마릴라를 지키기 위해, 앤은 꿈에 그리던 대학 장학금을 내려놓고 꺾인 길 너머의 새로운 내일을 선택한다.",
+      "paragraph_count": 41,
+      "word_count": 2915
+    }
+  ]
+}
